@@ -1311,13 +1311,21 @@ def draw_arrow(dr, x1, y1, x2, y2, w=34):
 def thumb_files(v):
     """Every picture a thumbnail spec uses (panels, case items, glow background/subject/shadow)."""
     parts = (v.get("panels") or []) + (v.get("items") or []) + [v[k] for k in ("bg", "subject", "shadow", "person") if v.get(k)]
-    return [p["file"] for p in parts + [v] if p.get("file")]
+    return [p["file"] for p in parts + [v] if p.get("file")] + ([v["file2"]] if v.get("file2") else [])
 
 
 def thumb_variant(v, got, k):
     from PIL import Image, ImageDraw, ImageFont
     import thumbs
     out = W / ("cover.png" if k == 0 else f"cover_{k + 1}.png")
+    if v.get("style") == "layout":                     # Dec 4 (Andrii: copy the top thumbnails' layouts)
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "tools"))
+        import thumb_layouts
+        o = {k: v[k] for k in v if k not in ("style", "file", "file2", "text", "note", "key_words")}
+        o.update(layout=v["layout"], pic=str(got[v["file"]][0]), out=str(out))
+        if v.get("file2"):
+            o["pic2"] = str(got[v["file2"]][0])
+        return thumb_layouts.render(o)
     if v.get("style") in thumbs.STYLES:                # the clickbait styles (thumbs.py)
         return thumbs.render(v, got, out)
     panels = v.get("panels") or [{"file": v["file"], **{a: v[a] for a in ("x", "y", "zoom", "trim") if a in v}}]
@@ -1415,6 +1423,9 @@ def thumb_specs(d, more=False):
         te = d["thumb_entire"]
         main = [{"style": "entire", **{k: v for k, v in te.items() if k != "variants"}}] + \
             [{"style": "entire", **{k: v for k, v in te.items() if k != "variants"}, **v} for v in te.get("variants") or []]
+    elif (d.get("cover") or {}).get("layout"):         # Dec 4: the niche's top layouts (tools/thumb_layouts.py)
+        c = {k: v for k, v in d["cover"].items() if k != "variants"}
+        main = [{"style": "layout", **c}] + [{"style": "layout", **c, **v} for v in d["cover"].get("variants") or []]
     elif d.get("cover"):
         c = d["cover"]
         main = [thumbs.house_photo(c)] + [thumbs.house_photo(c, v) for v in c.get("variants") or []]

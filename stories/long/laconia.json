@@ -1,0 +1,1747 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Laconia incident",
+ "sources": [
+  "Laconia incident",
+  "RMS Laconia (1921)",
+  "German submarine U-156 (1941)",
+  "Werner Hartenstein",
+  "Laconia Order",
+  "Karl Dönitz",
+  "Otto Kranzbühler",
+  "German submarine U-506",
+  "German submarine U-507",
+  "Italian submarine Comandante Cappellini",
+  "Robert C. Richardson III",
+  "Consolidated B-24 Liberator"
+ ],
+ "title": "The U-Boat Captain Who Rescued the People He Sank: The Laconia Incident",
+ "question": "Was the Laconia Order a war crime, or the only answer to the bombing of a rescue?",
+ "summary": "On 12 September 1942 U-156 sank the British troopship Laconia off West Africa. Her commander, Werner Hartenstein, found two thousand people in the water, most of them Italian prisoners, and began a rescue under the Red Cross flag. Four days later an American B-24 from Ascension Island bombed the U-boat. The result was Dönitz's Laconia Order, which forbade U-boats to rescue survivors, and which came back to haunt the prosecution at Nuremberg.",
+ "tags": [
+  "Laconia incident",
+  "RMS Laconia",
+  "U-156",
+  "Werner Hartenstein",
+  "Laconia Order",
+  "Karl Dönitz",
+  "U-boat",
+  "Red Cross",
+  "B-24 Liberator",
+  "Ascension Island",
+  "Nuremberg trials",
+  "Chester Nimitz",
+  "Battle of the Atlantic",
+  "sea disaster",
+  "WW2 documentary",
+  "World War 2",
+  "history"
+ ],
+ "pronounce": {
+  "Dönitz": "Durr-nits",
+  "Hartenstein": "Har-ten-shtine",
+  "Laconia": "La-co-nia",
+  "Korvettenkapitän": "Kor-vet-ten-kap-ee-tain",
+  "Kranzbühler": "Krants-bue-ler",
+  "Cappellini": "Cap-pel-lee-nee",
+  "Gloire": "Glwar",
+  "Annamite": "Anna-meet",
+  "Saint-Nazaire": "San Na-zair",
+  "Wallsend": "Walls-end",
+  "Raeder": "Ray-der",
+  "Triton Null": "Tree-ton Nool",
+  "Spandau": "Shpan-dow",
+  "Nimitz": "Nim-its",
+  "U-156": "U one-fifty-six",
+  "U-506": "U five-oh-six",
+  "U-507": "U five-oh-seven",
+  "B-24": "B twenty-four",
+  "S-S-S": "S, S, S",
+  "prima facie": "pry-ma fay-shee"
+ },
+ "films": {
+  "lc_628": {
+   "url": "https://archive.org/download/1942-09-16-Die-Deutsche-Wochenschau-628/1942-09-16-DieDeutscheWochenschauNr.62819m08s720x544Auszug.mkv",
+   "crop": "690:388:15:75",
+   "mono": true,
+   "credit": "Die Deutsche Wochenschau 628 (16 September 1942) (public domain in the US, via Internet Archive)"
+  },
+  "lc_630": {
+   "url": "https://archive.org/download/1942-09-30-Die-Deutsche-Wochenschau-630/1942-09-30-DieDeutscheWochenschauNr.63018m38s720x544.mkv",
+   "crop": "690:388:15:75",
+   "mono": true,
+   "credit": "Die Deutsche Wochenschau 630 (30 September 1942) (public domain in the US, via Internet Archive)"
+  },
+  "convoy42": {
+   "url": "https://archive.org/download/428-npc-16081/428-npc-16081.mp4",
+   "mono": true,
+   "crop": "704:360:8:60",
+   "credit": "North Atlantic Convoy (1942): US Navy / NARA 428-NPC-16081 (public domain, via Internet Archive)"
+  },
+  "convoyair": {
+   "url": "https://archive.org/download/NPC-1849b/NPC-1849b.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
+   "credit": "Aerial Views of Convoy (1943): US Navy / NARA 428-NPC-1849 (public domain, via Internet Archive)"
+  },
+  "depth": {
+   "url": "https://archive.org/download/NPC-2667/NPC-2667.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
+   "credit": "Firing Depth Charges (1944): US Navy / NARA 428-NPC-2667 (public domain, via Internet Archive)"
+  },
+  "subbomb": {
+   "url": "https://archive.org/download/NPC-15381/428-NPC-15381%20Planes%20Bomb%20Sub%20Off%20East%20Coast%20Of%20United%20States%201943.mov",
+   "mono": true,
+   "crop": "1120:630:80:20",
+   "credit": "Planes Bomb Sub Off East Coast of United States (1943): US Navy / NARA 428-NPC-15381 (public domain, via Internet Archive)"
+  },
+  "dl_air": {
+   "url": "https://archive.org/download/NPC-12119/NPC-12119.mov",
+   "mono": true,
+   "credit": "Aerial views, German submarine surrenders, May 1945: US Navy / NARA NPC-12119 (public domain, via Internet Archive)"
+  },
+  "dl_858": {
+   "url": "https://archive.org/download/NPC-7962/NPC-7962.mov",
+   "mono": true,
+   "crop": "1088:612:96:0",
+   "credit": "Surrender of U-858, May 1945: US Navy / NARA NPC-7962 (public domain, via Internet Archive)"
+  },
+  "dl_cape": {
+   "url": "https://archive.org/download/NPC-12118/NPC-12118.mov",
+   "mono": true,
+   "credit": "U-858 at Cape May, May 1945: US Navy / NARA NPC-12118 (public domain, via Internet Archive)"
+  },
+  "lb_conv": {
+   "url": "https://archive.org/download/NPC-16082/NPC-16082.mp4",
+   "mono": true,
+   "credit": "Atlantic Convoy Underway (1941): US Navy / NARA 428-NPC-16082 (public domain, via Internet Archive)"
+  },
+  "lb_guard": {
+   "url": "https://archive.org/download/NPC-16151/NPC-16151.mp4",
+   "mono": true,
+   "credit": "Armed Guard on Merchant Ship (December 1941): US Navy / NARA 428-NPC-16151 (public domain, via Internet Archive)"
+  },
+  "pby": {
+   "url": "https://archive.org/download/NPC-16243/NPC-16243.mov",
+   "credit": "WWII PBY on patrol, 1942: Naval Photographic Center film 16243, US National Archives (public domain, via Internet Archive)"
+  },
+  "kl_plea": {
+   "url": "https://archive.org/download/ADC-9930/ADC-9930.mp4",
+   "mono": true,
+   "credit": "Nuremberg Trials, 21 November 1945: US Army / NARA 111-ADC-9930 (public domain, via Internet Archive)"
+  },
+  "kl_sent": {
+   "url": "https://archive.org/download/ADC-10005/ADC-10005.mp4",
+   "mono": true,
+   "credit": "Sentencing of Nazi Leaders at Nuremberg, 1946: US Army / NARA 111-ADC-10005 (public domain, via Internet Archive)"
+  },
+  "wg_silent": {
+   "url": "https://archive.org/download/NPC-3844/428-npc-3844%20Supplements%20Silent%20Service.mp4",
+   "mono": true,
+   "credit": "Supplements to 'Silent Service' (1945): US Navy / NARA 428-NPC-3844 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "doenitz": {
+   "file": "Doenitz Nuremberg Laconia 9 May 1946.mp3",
+   "url": "https://catalog.archives.gov/medialz/mopix/238a/GENERALa/238-2311b.mp3",
+   "speaker": "Karl Dönitz",
+   "date": "9 MAY 1946",
+   "credit": "Karl Dönitz questioned by Otto Kranzbühler at the Nuremberg trial, 9 May 1946: International Military Tribunal / NARA RG 238, 238.2311B (Wikimedia Commons via DPLA, public domain)",
+   "text": "...mit der Entscheidung abschloss: Ich kann die Leute jetzt nicht ins Wasser setzen, ich mache weiter.",
+   "excerpt": "200-260 s of NARA 238-2311b.mp3"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "lc_628",
+   "from": 299.0,
+   "to": 301.8,
+   "stamp": [
+    "12 SEPTEMBER",
+    "1942"
+   ],
+   "sfx": "explosion_far"
+  }
+ ],
+ "tone": [
+  "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz.jpg",
+  "Bundesarchiv Bild 101II-MW-4012-04, Frankreich, Dönitz bei Offizieren.jpg",
+  "Bundesarchiv Bild 101II-MW-0447-08, Wilhelmshaven, Dönitz begrüßt U-Boot-Besatzung.jpg",
+  "Bundesarchiv Bild 101II-MW-3491-06, St. Nazaire, Uboot U 94, Karl Dönitz.jpg",
+  "Bundesarchiv Bild 183-V00538-3, Karl Dönitz, Adolf Hitler.jpg",
+  "Admiral Karl Donitz giving a radio speech after the attempt on Adolf Hitler's life. 21 July 1944.jpg",
+  "Robert C. Richardson III - Cadet Photo.jpg",
+  "Otto Kranzbuehler presenting defense during the Krupp Trial.jpg"
+ ],
+ "whole": [
+  "WW2 1942 Ferry Cmd Air Rtes.jpg",
+  "RMS \"Laconia\" (1921) Saloon Passenger List 1926.jpg"
+ ],
+ "thumb": {
+  "file": "U-156 37-35 Laconia 1942 09 15.jpg"
+ },
+ "cover": {
+  "layout": "nickname",
+  "file": "U-156 37-35 Laconia 1942 09 15.jpg",
+  "file2": "RMS Laconia.jpg",
+  "grade": "tone",
+  "x": 0.3,
+  "y": 0.6,
+  "zoom": 1.0,
+  "y2": 0.45,
+  "sub": "RED CROSS FLAG, THEN",
+  "key": "BOMBED",
+  "words": "U-156 · 16 SEPTEMBER 1942",
+  "text": [
+   "RED CROSS, THEN",
+   "BOMBED"
+  ],
+  "note": "a B-24 bombed U-156 during its Red Cross rescue",
+  "variants": [
+   {
+    "layout": "split",
+    "file": "RMS Laconia.jpg",
+    "file2": "U-156 37-35 Laconia 1942 09 15.jpg",
+    "grade": "ddcolor",
+    "x": 0.42,
+    "y": 0.42,
+    "zoom": 1.25,
+    "grade2": "mono",
+    "x2": 0.3,
+    "y2": 0.6,
+    "plates": "RMS LACONIA|U-156 · 3 DAYS LATER",
+    "words": "SUNK, THEN SAVED",
+    "key": "",
+    "sub": ""
+   },
+   {
+    "layout": "arrow",
+    "file": "U-156 37-35 Laconia 1942 09 15.jpg",
+    "grade": "mono",
+    "words": "SAVED BY|THE U-BOAT",
+    "key": "THE U-BOAT",
+    "circle": [
+     0.27,
+     0.62,
+     0.15,
+     0.23
+    ],
+    "arrow": [
+     0.62,
+     0.36,
+     0.43,
+     0.52
+    ],
+    "sub": ""
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "laconia_order",
+   "chapter": 4,
+   "sentences": [
+    "A German U-boat is rescuing survivors under a Red Cross flag.",
+    "An American bomber finds it, and calls its base.",
+    "The answer: sink the sub."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dl_air",
+     "from": 36,
+     "to": 40
+    },
+    {
+     "s": 2,
+     "film": "dl_air",
+     "from": 121,
+     "to": 125
+    },
+    {
+     "s": 3,
+     "film": "subbomb",
+     "from": 16,
+     "to": 21
+    }
+   ],
+   "top": "RED CROSS ON|A U-BOAT",
+   "key": [
+    "U-BOAT"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "THE ORDER:",
+    "hidden": "SINK THE SUB"
+   },
+   "end": "WHAT WAS THE ORDER?",
+   "name": "A U-boat Rescued 400 Survivors. Then America Bombed It. (Laconia, 1942)"
+  },
+  {
+   "id": "laconia_lifeboat",
+   "chapter": 5,
+   "sentences": [
+    "Sixty-eight people drift in one lifeboat on the Atlantic.",
+    "They set out for Africa on their own.",
+    "Twenty-seven days later, the survivors are counted: sixteen."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 17,
+     "to": 21
+    },
+    {
+     "s": 2,
+     "film": "lc_628",
+     "from": 280,
+     "to": 284
+    },
+    {
+     "s": 3,
+     "film": "convoy42",
+     "from": 314,
+     "to": 319
+    }
+   ],
+   "top": "27 DAYS IN|A LIFEBOAT",
+   "key": [
+    "LIFEBOAT"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "27",
+    "line": "DAYS ADRIFT. WHO SURVIVED?"
+   },
+   "end": "WHO SURVIVED?",
+   "name": "68 People, One Lifeboat, 27 Days: The Laconia Survivors"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "At ten at night, in the South Atlantic, a German U-boat torpedoes a British troopship.",
+    "The ship is the Laconia, and she carries more than 2,700 people, most of them Italian prisoners of war.",
+    "The man who sank her is Werner Hartenstein, the commander of U-156, and when he surfaces, he sees two thousand people in the sea.",
+    "Four days later, an American bomber attacks his U-boat while it flies the Red Cross flag. Why?",
+    "And it all begins with a liner built for cruises."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 12,
+     "to": 15,
+     "stamp": [
+      "SOUTH ATLANTIC"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 303,
+     "to": 305.5
+    },
+    {
+     "s": 2,
+     "file": "RMS Laconia.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5,
+     "note": "2,700 PEOPLE"
+    },
+    {
+     "s": 2,
+     "film": "lc_628",
+     "from": 23,
+     "to": 25.5
+    },
+    {
+     "s": 3,
+     "film": "lc_628",
+     "from": 225,
+     "to": 228,
+     "name": "WERNER HARTENSTEIN",
+     "role": "COMMANDER, U-156"
+    },
+    {
+     "s": 3,
+     "file": "U-156 37-35 Laconia 1942 09 15.jpg",
+     "zoom": 1.15,
+     "x": 0.35,
+     "y": 0.55
+    },
+    {
+     "s": 4,
+     "film": "dl_air",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "s": 4,
+     "film": "subbomb",
+     "from": 16,
+     "to": 19
+    },
+    {
+     "s": 5,
+     "file": "RMS Laconia.jpg",
+     "zoom": 1.0
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "doenitz",
+      "from": 29.45,
+      "to": 37.75
+     },
+     "source": "KARL DÖNITZ · NUREMBERG, 9 MAY 1946 · 'I CANNOT PUT THESE PEOPLE INTO THE WATER NOW. I WILL CARRY ON.'",
+     "shots": [
+      {
+       "dur": 4.2,
+       "file": "Admiral Karl Donitz giving a radio speech after the attempt on Adolf Hitler's life. 21 July 1944.jpg",
+       "source": "KARL DÖNITZ · NUREMBERG, 9 MAY 1946 · 'I CANNOT PUT THESE PEOPLE INTO THE WATER NOW. I WILL CARRY ON.'"
+      },
+      {
+       "dur": 4.1,
+       "film": "lc_628",
+       "from": 193,
+       "to": 197.1,
+       "source": "KARL DÖNITZ · NUREMBERG, 9 MAY 1946 · 'I CANNOT PUT THESE PEOPLE INTO THE WATER NOW. I WILL CARRY ON.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Liner",
+   "mode": "people",
+   "stamp": [
+    "CAPE TOWN"
+   ],
+   "sentences": [
+    "But by 1942, the Laconia sailing from Cape Town is no longer a cruise liner.",
+    "In 1921, she is built at Wallsend, in the north of England, as a civilian ocean liner.",
+    "In 1923, she begins the first cruise around the world: 130 days, 22 ports.",
+    "Then the war comes, and she is taken for the war effort, and turned into a troopship.",
+    "Now she carries 463 officers and crew, and at least 87 civilian women and children.",
+    "She carries 286 British military personnel, including many women and nurses.",
+    "Deep in her holds are 1,809 Italian prisoners of war.",
+    "And guarding them are more than a hundred Polish soldiers.",
+    "Her captain is Rudolph Sharp, and he has lost a ship before.",
+    "Two years earlier, he commanded the Lancastria, sunk by German bombs off Saint-Nazaire, two weeks after Dunkirk.",
+    "The Laconia is on her way from Cape Town to Freetown.",
+    "And she is armed, which in this war makes her a target without warning."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "convoy42",
+     "from": 74,
+     "to": 78
+    },
+    {
+     "s": 2,
+     "file": "RMS Laconia.jpg",
+     "zoom": 1.35,
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "s": 3,
+     "file": "RMS \"Laconia\" (1921) Saloon Passenger List 1926.jpg",
+     "card": true
+    },
+    {
+     "s": 4,
+     "file": "S. S. Laconia boilers 1922.jpg",
+     "zoom": 1.2
+    },
+    {
+     "s": 5,
+     "file": "6 inch gun Laconia March 1942 AWM 028101.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "film": "convoy42",
+     "from": 184,
+     "to": 187
+    },
+    {
+     "s": 6,
+     "film": "lb_conv",
+     "from": 68,
+     "to": 72
+    },
+    {
+     "s": 7,
+     "file": "El Alamein Italian prisoners 1942.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.5,
+     "note": "1,809 PRISONERS"
+    },
+    {
+     "s": 8,
+     "file": "Italian prisoners after capture during an engagement near Agedabia, Libya, January 1942 (37245568285).jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 9,
+     "film": "convoy42",
+     "from": 196,
+     "to": 200
+    },
+    {
+     "s": 10,
+     "film": "lb_conv",
+     "from": 152,
+     "to": 156
+    },
+    {
+     "s": 11,
+     "map": {
+      "places": [
+       {
+        "label": "CAPE TOWN",
+        "lat": -33.92,
+        "lon": 18.42,
+        "side": "blue"
+       },
+       {
+        "label": "FREETOWN",
+        "lat": 8.48,
+        "lon": -13.23,
+        "side": "blue"
+       },
+       {
+        "label": "ASCENSION",
+        "lat": -7.95,
+        "lon": -14.36,
+        "side": "blue"
+       },
+       {
+        "label": "LACONIA",
+        "lat": -5.0,
+        "lon": -11.4,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        3,
+        "blue",
+        0.15
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 12,
+     "film": "lb_guard",
+     "from": 96,
+     "to": 100
+    }
+   ]
+  },
+  {
+   "title": "Two Torpedoes",
+   "mode": "action",
+   "stamp": [
+    "10 P.M."
+   ],
+   "sentences": [
+    "But at 10 p.m. on 12 September, midway between Liberia and Ascension Island, a U-boat is watching her.",
+    "Korvettenkapitän Werner Hartenstein sees a large British ship, and attacks.",
+    "At 10:22, the Laconia's radio sends the code S-S-S: under attack by submarine.",
+    "She sends more messages, but there is no record that anyone receives them.",
+    "The ship lists heavily, and half of her lifeboats cannot be launched.",
+    "By one estimate, even full, the boats could hold only two thirds of the people on board.",
+    "The Italian prisoners are left locked in the cargo holds.",
+    "Most of them escape by breaking down the hatches, or climbing up the ventilation shafts.",
+    "At the few boats, there is panic, and many prisoners are killed by the guards' bayonets.",
+    "At 11:23 p.m., more than an hour after the attack, the Laconia sinks, bow first.",
+    "Hartenstein surfaces to capture her senior officers.",
+    "Instead, he finds more than two thousand people struggling in the water.",
+    "And he realises that most of them are prisoners and civilians."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 198,
+     "to": 202
+    },
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 221,
+     "to": 224
+    },
+    {
+     "s": 2,
+     "film": "lc_628",
+     "from": 252,
+     "to": 254
+    },
+    {
+     "s": 2,
+     "film": "lc_628",
+     "from": 259,
+     "to": 261.5,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 3,
+     "film": "lc_628",
+     "from": 269,
+     "to": 272,
+     "sfx": "ov/morse_code"
+    },
+    {
+     "s": 4,
+     "film": "lc_628",
+     "from": 272,
+     "to": 275
+    },
+    {
+     "s": 5,
+     "film": "lc_628",
+     "from": 306,
+     "to": 308
+    },
+    {
+     "s": 5,
+     "film": "convoy42",
+     "from": 254,
+     "to": 257
+    },
+    {
+     "s": 6,
+     "film": "convoy42",
+     "from": 290,
+     "to": 294
+    },
+    {
+     "s": 7,
+     "film": "lc_628",
+     "from": 76,
+     "to": 79
+    },
+    {
+     "s": 8,
+     "film": "lc_628",
+     "from": 148,
+     "to": 151
+    },
+    {
+     "s": 9,
+     "film": "lb_conv",
+     "from": 236,
+     "to": 240
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 299,
+     "to": 302,
+     "stamp": [
+      "11:23 P.M."
+     ]
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 307,
+     "to": 309
+    },
+    {
+     "s": 11,
+     "film": "lc_628",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "s": 12,
+     "film": "lc_628",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "s": 12,
+     "film": "lc_628",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "s": 13,
+     "film": "lc_628",
+     "from": 28,
+     "to": 31
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "lc_628",
+       "from": 303.5,
+       "to": 306.5,
+       "sfx": "ov/ocean_waves"
+      },
+      {
+       "dur": 3,
+       "film": "lc_628",
+       "from": 17,
+       "to": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Red Cross",
+   "mode": "people",
+   "stamp": [
+    "13 SEPTEMBER"
+   ],
+   "sentences": [
+    "But on 13 September, at 1:25 in the morning, Hartenstein does not run: he radios for orders.",
+    "He has sunk a ship with fifteen hundred Italian prisoners, and pulled ninety out of the water.",
+    "His chief, Admiral Karl Dönitz, at once orders seven U-boats to the scene to pick up survivors.",
+    "In Berlin, Hitler is furious, and orders the rescue abandoned.",
+    "So Admiral Raeder sends only three submarines: U-506, U-507, and the Italian Cappellini.",
+    "And he asks Vichy France to send warships from Dakar and the Ivory Coast.",
+    "The French send a cruiser, the Gloire, and two sloops.",
+    "Meanwhile, U-156 is crammed above and below decks with nearly 200 survivors, five of them women.",
+    "Another 200 sit in four lifeboats on tow behind her.",
+    "At 6 in the morning, Hartenstein broadcasts an uncoded message in English, to every ship in the area.",
+    "The British in Freetown hear it, but they think it is a trick.",
+    "And the message the Americans receive two days later says nothing about a German rescue.",
+    "For two and a half days, U-156 stays on the surface.",
+    "On 15 September, U-506 joins her, and then U-507 and the Cappellini.",
+    "Four submarines, with hundreds of survivors on their decks, head for the African coast."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 269.5,
+     "to": 272.0,
+     "stamp": [
+      "1:25 A.M."
+     ],
+     "sfx": "ov/morse_code"
+    },
+    {
+     "s": 2,
+     "film": "lc_628",
+     "from": 273,
+     "to": 276
+    },
+    {
+     "s": 3,
+     "film": "lc_630",
+     "from": 368,
+     "to": 372,
+     "name": "KARL DÖNITZ",
+     "role": "COMMANDER OF THE U-BOATS"
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 101II-MW-4012-04, Frankreich, Dönitz bei Offizieren.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-V00538-3, Karl Dönitz, Adolf Hitler.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 101II-MW-0447-08, Wilhelmshaven, Dönitz begrüßt U-Boot-Besatzung.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 5,
+     "file": "Cappellini.jpg"
+    },
+    {
+     "s": 6,
+     "map": {
+      "places": [
+       {
+        "label": "DAKAR",
+        "lat": 14.69,
+        "lon": -17.44,
+        "side": "blue"
+       },
+       {
+        "label": "CONAKRY",
+        "lat": 9.64,
+        "lon": -13.58,
+        "side": "blue"
+       },
+       {
+        "label": "COTONOU",
+        "lat": 6.37,
+        "lon": 2.39,
+        "side": "blue"
+       },
+       {
+        "label": "U-156",
+        "lat": -4.9,
+        "lon": -11.4,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        3,
+        "blue",
+        0.15
+       ],
+       [
+        1,
+        3,
+        "blue",
+        -0.1
+       ],
+       [
+        2,
+        3,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 7,
+     "file": "NH 91770 Gloire.tif",
+     "zoom": 1.2,
+     "x": 0.55,
+     "y": 0.55
+    },
+    {
+     "s": 8,
+     "file": "U-156 37-35 Laconia 1942 09 15.jpg",
+     "zoom": 1.0,
+     "note": "NEARLY 200 SURVIVORS"
+    },
+    {
+     "s": 9,
+     "film": "lc_628",
+     "from": 23,
+     "to": 26
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 268.5,
+     "to": 270.0
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 270,
+     "to": 272.5
+    },
+    {
+     "s": 11,
+     "film": "lb_guard",
+     "from": 192,
+     "to": 196
+    },
+    {
+     "s": 12,
+     "film": "convoyair",
+     "from": 28,
+     "to": 32
+    },
+    {
+     "s": 13,
+     "film": "lc_628",
+     "from": 36.5,
+     "to": 39.0
+    },
+    {
+     "s": 13,
+     "film": "lc_628",
+     "from": 280,
+     "to": 283
+    },
+    {
+     "s": 14,
+     "film": "dl_858",
+     "from": 40,
+     "to": 44
+    },
+    {
+     "s": 15,
+     "film": "dl_air",
+     "from": 33,
+     "to": 37
+    }
+   ],
+   "beats": [
+    {
+     "after": 2,
+     "quote": {
+      "text": "Unfortunately with 1,500 Italian POWs; 90 fished out of the water so far. Request orders.",
+      "name": "WERNER HARTENSTEIN",
+      "role": "U-156 TO U-BOAT COMMAND, 13 SEPTEMBER 1942"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 269.2,
+       "to": 273.7
+      },
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 272.2,
+       "to": 276.7
+      }
+     ]
+    },
+    {
+     "after": 10,
+     "quote": {
+      "text": "If any ship will assist the shipwrecked Laconia crew I will not attack her, providing I am not being attacked by ship or air force.",
+      "name": "WERNER HARTENSTEIN",
+      "role": "UNCODED, IN ENGLISH, 13 SEPTEMBER 1942"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 12.2,
+       "to": 16.7
+      },
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 23.3,
+       "to": 27.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ascension",
+   "mode": "action",
+   "stamp": [
+    "16 SEPTEMBER"
+   ],
+   "sentences": [
+    "But at 11:25 a.m. on 16 September, an American B-24 Liberator finds U-156.",
+    "It flies from a secret airbase on Ascension Island.",
+    "A Red Cross flag is draped across the U-boat's gun deck.",
+    "Hartenstein signals the plane in Morse code and in English, asking for help.",
+    "Then a British officer on the submarine sends his own message.",
+    "The pilot, Lieutenant James Harden, does not answer, turns away, and calls his base.",
+    "The senior officer on duty, Captain Robert Richardson, gives the order: sink the sub.",
+    "Richardson will say he did not know it was a Red Cross rescue.",
+    "He believes the rules of war do not let a combat ship fly the Red Cross flag.",
+    "And he fears the U-boat will find his secret airfield, a vital air route to the British in Egypt and the Soviets in Russia.",
+    "At 12:32, Harden comes back and attacks with bombs and depth charges.",
+    "One lands among the lifeboats on tow, and kills dozens of survivors.",
+    "Hartenstein casts the lifeboats adrift, and orders everyone on his deck into the sea.",
+    "He dives slowly, to give them a chance to get clear.",
+    "Of about fifty British civilians on his deck, a survivor counts only six others who reach the boats and live.",
+    "The bomber crew report that they have sunk U-156."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Maxwell B-24.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 1,
+     "film": "dl_air",
+     "from": 98,
+     "to": 101
+    },
+    {
+     "s": 2,
+     "file": "WW2 1942 Ferry Cmd Air Rtes.jpg",
+     "card": true,
+     "note": "ASCENSION ISLAND"
+    },
+    {
+     "s": 3,
+     "file": "U-156 37-35 Laconia 1942 09 15.jpg",
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.6
+    },
+    {
+     "s": 4,
+     "film": "lc_628",
+     "from": 28.5,
+     "to": 31.0
+    },
+    {
+     "s": 4,
+     "film": "lc_628",
+     "from": 270.5,
+     "to": 273.0,
+     "sfx": "ov/morse_code"
+    },
+    {
+     "s": 5,
+     "film": "lc_628",
+     "from": 36,
+     "to": 38.5
+    },
+    {
+     "s": 6,
+     "file": "Aafsc-b-24D-42-40483.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "dl_air",
+     "from": 121,
+     "to": 124
+    },
+    {
+     "s": 7,
+     "file": "Robert C. Richardson III - Cadet Photo.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "ROBERT C. RICHARDSON III",
+     "role": "CAPTAIN, ASCENSION ISLAND"
+    },
+    {
+     "s": 8,
+     "film": "pby",
+     "from": 185,
+     "to": 189
+    },
+    {
+     "s": 9,
+     "film": "pby",
+     "from": 200,
+     "to": 204
+    },
+    {
+     "s": 10,
+     "film": "pby",
+     "from": 250,
+     "to": 254
+    },
+    {
+     "s": 11,
+     "file": "Consolidated B-24D Liberators of the 93rd Bomb Group flying in formation, circa in 1943 (6365079).jpg",
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.5,
+     "stamp": [
+      "12:32 P.M."
+     ]
+    },
+    {
+     "s": 11,
+     "film": "subbomb",
+     "from": 22,
+     "to": 25,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 12,
+     "film": "subbomb",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "s": 12,
+     "film": "depth",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "s": 13,
+     "film": "subbomb",
+     "from": 38,
+     "to": 41
+    },
+    {
+     "s": 14,
+     "film": "lc_628",
+     "from": 100,
+     "to": 104
+    },
+    {
+     "s": 15,
+     "film": "lc_628",
+     "from": 17,
+     "to": 20
+    },
+    {
+     "s": 15,
+     "film": "lc_628",
+     "from": 20,
+     "to": 23
+    },
+    {
+     "s": 16,
+     "film": "dl_air",
+     "from": 145,
+     "to": 149
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "quote": {
+      "text": "RAF officer speaking from German submarine, Laconia survivors on board, soldiers, civilians, women, children.",
+      "name": "A BRITISH OFFICER",
+      "role": "SIGNAL FROM U-156 TO THE B-24, 16 SEPTEMBER 1942"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "dl_air",
+       "from": 40,
+       "to": 44.5
+      },
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 37,
+       "to": 41.5
+      }
+     ]
+    },
+    {
+     "after": 13,
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "subbomb",
+       "from": 16.5,
+       "to": 20.0,
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 3,
+       "film": "depth",
+       "from": 52.5,
+       "to": 55.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lifeboat Nine",
+   "mode": "people",
+   "stamp": [
+    "AFRICA"
+   ],
+   "sentences": [
+    "But two of the lifeboats do not wait for the French ships: they set out for Africa.",
+    "One of them starts with 68 people, among them two women.",
+    "One is Doris Hawkins, a missionary nurse, going home to England after five years in Palestine.",
+    "In the sinking, she lost the baby in her care, fourteen-month-old Sally, when their boat overturned.",
+    "Twenty-seven days later, her lifeboat comes ashore on the coast of Liberia.",
+    "Of the 68, only 16 are still alive.",
+    "The other boat is found by a British trawler after forty days at sea, with four of its fifty-two still alive.",
+    "Meanwhile, the other submarines go on rescuing.",
+    "U-507 has 491 survivors on board, women and children among them.",
+    "Headquarters orders them to cast the British and Polish survivors adrift.",
+    "The commanders choose not to.",
+    "On 17 September, Harden's B-24 finds U-506, with 151 survivors on board, and attacks her too.",
+    "U-506 crash dives, and the bombs do no damage.",
+    "That afternoon, the Gloire and the Annamite meet the U-boats, and take the survivors aboard.",
+    "In Casablanca, the British survivors give the captain of the Cappellini a letter.",
+    "Of the 2,741 people on the Laconia, 1,658 are dead.",
+    "And 1,394 of the dead are Italian prisoners of war."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 280,
+     "to": 283
+    },
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 17.5,
+     "to": 20.0
+    },
+    {
+     "s": 2,
+     "film": "lc_628",
+     "from": 20,
+     "to": 24,
+     "note": "68 PEOPLE"
+    },
+    {
+     "s": 3,
+     "film": "convoy42",
+     "from": 304,
+     "to": 308,
+     "name": "DORIS HAWKINS",
+     "role": "MISSIONARY NURSE"
+    },
+    {
+     "s": 4,
+     "film": "lc_628",
+     "from": 108,
+     "to": 112
+    },
+    {
+     "s": 5,
+     "film": "convoy42",
+     "from": 314,
+     "to": 318,
+     "note": "27 DAYS"
+    },
+    {
+     "s": 6,
+     "film": "lc_628",
+     "from": 280.5,
+     "to": 283.5
+    },
+    {
+     "s": 7,
+     "film": "convoy42",
+     "from": 160,
+     "to": 164
+    },
+    {
+     "s": 8,
+     "film": "dl_858",
+     "from": 268,
+     "to": 272
+    },
+    {
+     "s": 9,
+     "film": "dl_cape",
+     "from": 24,
+     "to": 28,
+     "note": "491 SURVIVORS"
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 269.8,
+     "to": 272.8
+    },
+    {
+     "s": 11,
+     "film": "lc_628",
+     "from": 196,
+     "to": 199
+    },
+    {
+     "s": 12,
+     "film": "subbomb",
+     "from": 10,
+     "to": 13
+    },
+    {
+     "s": 12,
+     "file": "U507 under attack 1943.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 13,
+     "film": "lc_628",
+     "from": 96,
+     "to": 100
+    },
+    {
+     "s": 14,
+     "file": "NH 60542 Gloire.tif",
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 15,
+     "file": "Cappellini.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 15,
+     "film": "lc_630",
+     "from": 528,
+     "to": 532
+    },
+    {
+     "s": 16,
+     "file": "El Alamein Italian prisoners 1942.jpg",
+     "zoom": 1.4,
+     "x": 0.4,
+     "y": 0.5,
+     "note": "1,658 DEAD"
+    },
+    {
+     "s": 17,
+     "file": "Italian prisoners after capture during an engagement near Agedabia, Libya, January 1942 (37245568285).jpg",
+     "zoom": 1.35,
+     "x": 0.55,
+     "y": 0.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "quote": {
+      "text": "It is impossible to imagine why I should have been chosen to survive when so many did not.",
+      "name": "DORIS HAWKINS",
+      "role": "SURVIVOR, LIFEBOAT 9"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 13,
+       "to": 17.5
+      },
+      {
+       "dur": 4.5,
+       "film": "lc_628",
+       "from": 281,
+       "to": 285.5
+      }
+     ]
+    },
+    {
+     "after": 15,
+     "quote": {
+      "text": "wish to express to you our deepest and sincerest gratitude for all you have done.",
+      "name": "COLONEL BALDWIN",
+      "role": "FOR THE BRITISH SURVIVORS, CASABLANCA"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "file": "Cappellini.jpg"
+      },
+      {
+       "dur": 4,
+       "film": "lc_630",
+       "from": 532,
+       "to": 536
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Triton Null",
+   "mode": "people",
+   "stamp": [
+    "17 SEPTEMBER"
+   ],
+   "sentences": [
+    "But on 17 September, while the rescue is still going on, Dönitz sends a new order to every U-boat.",
+    "It is called Triton Null, and it will be known as the Laconia Order.",
+    "From now on, U-boats must not rescue survivors: they are to be left in the sea.",
+    "And it ends with two words: be harsh.",
+    "Until now, U-boats often gave survivors food, water, and a compass bearing to the nearest land.",
+    "Now Dönitz forbids it, and unrestricted submarine warfare rules the rest of the war.",
+    "The same day, Hartenstein is awarded the Knight's Cross of the Iron Cross.",
+    "He gives every man in his crew a bottle of beer.",
+    "In America, the B-24's crew are also given medals, for sinking U-156.",
+    "In fact, they have sunk two lifeboats.",
+    "Neither the pilots nor their commander are investigated or punished.",
+    "And the U.S. military quietly forgets the matter."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz.jpg",
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 1,
+     "film": "lc_628",
+     "from": 268.5,
+     "to": 271.0
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 101II-MW-3491-06, St. Nazaire, Uboot U 94, Karl Dönitz.jpg",
+     "zoom": 1.1,
+     "note": "TRITON NULL"
+    },
+    {
+     "s": 3,
+     "film": "lc_628",
+     "from": 12.5,
+     "to": 15.5
+    },
+    {
+     "s": 4,
+     "film": "lc_628",
+     "from": 273.5,
+     "to": 276.5
+    },
+    {
+     "s": 5,
+     "film": "lc_628",
+     "from": 84,
+     "to": 88
+    },
+    {
+     "s": 6,
+     "film": "lc_628",
+     "from": 100.5,
+     "to": 103.5
+    },
+    {
+     "s": 6,
+     "film": "depth",
+     "from": 62,
+     "to": 65
+    },
+    {
+     "s": 7,
+     "film": "lc_630",
+     "from": 548,
+     "to": 552
+    },
+    {
+     "s": 8,
+     "film": "lc_628",
+     "from": 80,
+     "to": 84
+    },
+    {
+     "s": 9,
+     "file": "Consolidated B-24D Liberators of the 93rd Bomb Group flying in formation, circa in 1943 (6365079).jpg",
+     "zoom": 1.0,
+     "note": "MEDALS"
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 17,
+     "to": 20
+    },
+    {
+     "s": 11,
+     "file": "Robert C. Richardson III - Cadet Photo.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 12,
+     "film": "convoyair",
+     "from": 110,
+     "to": 114
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "Rescue contradicts the most basic demands of the war: the destruction of hostile ships and their crews.",
+      "name": "KARL DÖNITZ",
+      "role": "THE LACONIA ORDER, 17 SEPTEMBER 1942"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "file": "Bundesarchiv Bild 101II-MW-4012-04, Frankreich, Dönitz bei Offizieren.jpg"
+      },
+      {
+       "dur": 4.5,
+       "film": "lc_630",
+       "from": 389,
+       "to": 393.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nuremberg",
+   "mode": "people",
+   "stamp": [
+    "NUREMBERG"
+   ],
+   "sentences": [
+    "But in 1946, at Nuremberg, the Laconia Order comes back.",
+    "Dönitz is on trial for war crimes, and the order is the centrepiece of the case against him.",
+    "His lawyer, the naval judge Otto Kranzbühler, comes to court in his full navy uniform.",
+    "And the order lets the defence tell, at length, how often U-boat men acted with humanity.",
+    "Dönitz says the order was a direct result of the American attack on a rescue.",
+    "Then come written answers from an American admiral, Chester Nimitz.",
+    "Nimitz states that the U.S. Navy waged unrestricted submarine warfare against Japan from the very first day.",
+    "The judges find the orders undoubtedly ambiguous, deserving the strongest censure.",
+    "Dönitz is convicted on that count, but his sentence is not based on it.",
+    "He serves ten years in Spandau Prison.",
+    "No American is ever tried for the attack on the rescue."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "kl_plea",
+     "from": 162.5,
+     "to": 166.5
+    },
+    {
+     "s": 2,
+     "file": "Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 2,
+     "film": "kl_plea",
+     "from": 200,
+     "to": 203
+    },
+    {
+     "s": 3,
+     "file": "Otto Kranzbuehler presenting defense during the Krupp Trial.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "OTTO KRANZBÜHLER",
+     "role": "DÖNITZ'S DEFENCE LAWYER"
+    },
+    {
+     "s": 4,
+     "film": "kl_plea",
+     "from": 214,
+     "to": 218
+    },
+    {
+     "s": 5,
+     "file": "Nuremberg Trials defendants in the dock 1945.jpeg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 6,
+     "file": "Chester Nimitz as CNO (cropped).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "CHESTER W. NIMITZ",
+     "role": "FLEET ADMIRAL, U.S. NAVY"
+    },
+    {
+     "s": 7,
+     "film": "wg_silent",
+     "from": 84,
+     "to": 88
+    },
+    {
+     "s": 8,
+     "film": "kl_sent",
+     "from": 108.5,
+     "to": 112.5
+    },
+    {
+     "s": 9,
+     "film": "kl_sent",
+     "from": 132,
+     "to": 136
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.25,
+     "note": "10 YEARS"
+    },
+    {
+     "s": 11,
+     "film": "kl_sent",
+     "from": 188.5,
+     "to": 192.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "quote": {
+      "text": "The orders were undoubtedly ambiguous and deserve the strongest censure.",
+      "name": "THE INTERNATIONAL MILITARY TRIBUNAL",
+      "role": "JUDGMENT ON DÖNITZ, 1946"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "kl_sent",
+       "from": 372,
+       "to": 376.5
+      },
+      {
+       "dur": 4,
+       "file": "Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Last Patrol",
+   "mode": "action",
+   "stamp": [
+    "BARBADOS"
+   ],
+   "sentences": [
+    "But Hartenstein never sees any of it: on 8 March 1943, east of Barbados, an American Catalina finds U-156.",
+    "Four depth charges break her in two.",
+    "At least eleven men are seen swimming, and the Americans drop two rubber rafts and rations.",
+    "Five men reach one of the rafts.",
+    "A destroyer comes from Trinidad, but the search finds no one.",
+    "Hartenstein and his whole crew are lost.",
+    "After Laconia, Churchill orders that no transport may carry more than 500 prisoners.",
+    "Decades later, a U.S. Navy study of the law calls the attack on the rescue prima facie a war crime.",
+    "In four days, one U-boat sinks a ship, saves her people, and is bombed for saving them.",
+    "After that, the order is clear: the survivors are left to the sea."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pby",
+     "from": 120,
+     "to": 124
+    },
+    {
+     "s": 1,
+     "file": "80-G-41877 (26907907076).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 2,
+     "film": "depth",
+     "from": 74,
+     "to": 77,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 2,
+     "film": "subbomb",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "s": 3,
+     "film": "pby",
+     "from": 285,
+     "to": 289
+    },
+    {
+     "s": 4,
+     "film": "lc_628",
+     "from": 22,
+     "to": 25
+    },
+    {
+     "s": 5,
+     "film": "lb_guard",
+     "from": 360,
+     "to": 364
+    },
+    {
+     "s": 6,
+     "film": "lc_628",
+     "from": 108.5,
+     "to": 111.5
+    },
+    {
+     "s": 7,
+     "film": "convoy42",
+     "from": 232,
+     "to": 236,
+     "note": "500 PRISONERS"
+    },
+    {
+     "s": 8,
+     "film": "convoyair",
+     "from": 52,
+     "to": 56
+    },
+    {
+     "s": 9,
+     "file": "U-156 37-35 Laconia 1942 09 15.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "s": 10,
+     "film": "lc_628",
+     "from": 281.5,
+     "to": 284.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "quote": {
+      "text": "The conduct of the aircraft commander appears to be entirely inexcusable since he must have observed the rescue operation.",
+      "name": "U.S. NAVAL WAR COLLEGE",
+      "role": "INTERNATIONAL LAW STUDIES, VOLUME 65"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "lc_628",
+       "from": 281,
+       "to": 286
+      },
+      {
+       "dur": 4.5,
+       "film": "convoyair",
+       "from": 120,
+       "to": 124.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
