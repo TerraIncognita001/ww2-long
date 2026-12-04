@@ -141,6 +141,20 @@ archive film + photos only, no AI pictures).
   lines, yellow text/boxes, slab/square fonts. thumbs.py `entire` + fonts stay in the code, not used.
 - Shorts: 2 PROMO TEASERS per long video (below; the old clips.py Shorts stopped Nov 14).
 
+## AUTONOMOUS TOPICS AND FORMATS (Andrii, Dec 4: 'бот завжди пише нові відео сам ... вибирає актуальні теми та формати ... дозволяю тобі все') - HARD RULE
+- The scheduled task `ww2-long-storywriter-daily` (06:30 and 15:30 London) fills every empty slot of the next 48 h by
+  itself (up to 4 videos a run): it CHOOSES topics and formats, writes, voices (VoiceStudio on this PC), renders, checks
+  and queues them (long.yml by hand-trigger), and prepares Andrii's 30-minute engagement pack (work/engage/).
+- Choice from data: docs/plan/topics.md (formats ranked + scored backlog + rotation rule), refreshed every Monday from
+  OUR results (views 48 h / 7 d, CTR, 30-s retention) and the niche (yt-dlp outliers vs channel median, anniversaries,
+  autocomplete). ~70 % proven winners, ~30 % tests; never one format or genre 3 times in a row. The three genres
+  (below) stay as the default mix, no longer a strict turn.
+- New formats are allowed; every video keeps the NEW FORMAT, VIDEO STANDARDS, facts, licence and teaser rules.
+- Thumbnails: docs/thumbs/research_dec4.md = the layouts of the niche's top videos, copied as LAYOUTS only (never
+  their images, words or logos).
+- Dec 4 lesson: scheduled runs without a saved permission mode waited on approvals and stopped after ~49 min, 7 runs
+  in a row (no videos 29.11-4.12). Andrii set the mode on Dec 4.
+
 ## NEW FORMAT (Andrii, Nov 23: 'зберігаємо це як новий формат. всі нові відео випускатимуться саме за ним') - HARD RULE
 Model: `docs/retention/atomic_r.json` (built by tools/stories/atomic_retention.py), test render
 `work/atomic_retention_test_720p.mp4`. Why: our retention curves (tools/yt_stats.py, Nov 23) lose HALF the viewers in
