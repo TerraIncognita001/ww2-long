@@ -137,7 +137,7 @@ def check(d, text, facts_hard=True):
                 hard.append(f"intro: `pre` shot of an unknown film: {p['film']}")
             if p.get("audio") and p["audio"].get("src") not in (d.get("period_audio") or {}):
                 hard.append(f"intro: `pre` audio of an unknown recording: {p['audio'].get('src')}")
-        flat = re.sub(r"[^a-z0-9 ]+", "", re.sub(r"\s+", " ", text.lower()))
+        flat = " ".join(re.sub(r"[^a-z0-9 ]+", "", re.sub(r"\s+", " ", text.lower())).split())  # "We … climbed": one space
         for k_, c_ in enumerate(chapters(d)):          # the HISTORY reference (Nov 15): stamps, beats, quotes
             if k_ and chapter_stamps(d) and not c_.get("stamp"):
                 soft.append(f"chapter {k_}: no `stamp` (its place or date in red; the title is shown instead)")

@@ -1,0 +1,1890 @@
+{
+ "priority": 10,
+ "format": "entire",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "V-2 rocket",
+ "sources": [
+  "V-2 rocket",
+  "Wernher von Braun",
+  "Walter Dornberger",
+  "Peenemünde Army Research Center",
+  "Operation Hydra (1943)",
+  "Mittelwerk",
+  "Operation Paperclip",
+  "Operation Backfire (WWII)"
+ ],
+ "title": "The ENTIRE History of the V-2 Rocket in {N} Minutes",
+ "question": "Should Wernher von Braun be remembered for the Moon, or for the tunnels of the Mittelwerk?",
+ "summary": "From a rocket club in Berlin and the first flight at Peenemünde to Operation Hydra, the slave tunnels of the Mittelwerk, the 'flying gas mains' of London, the Cine Rex in Antwerp, Operation Paperclip and the Saturn V, this is the whole story of the V-2 rocket, the world's first ballistic missile, told with archive film and the newsreels of 1944 and 1946.",
+ "tags": [
+  "V-2 rocket",
+  "V2",
+  "Wernher von Braun",
+  "Peenemünde",
+  "Walter Dornberger",
+  "Operation Hydra",
+  "Mittelwerk",
+  "Mittelbau-Dora",
+  "Operation Paperclip",
+  "vengeance weapon",
+  "Blitz",
+  "Antwerp",
+  "Saturn V",
+  "Apollo 11",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "Peenemünde": "Pay-ne-mun-de",
+  "Dornberger": "Dorn-ber-ger",
+  "Kummersdorf": "Koo-mers-dorf",
+  "Wolfsschanze": "Volfs-shan-tse",
+  "Trassenheide": "Trass-en-hy-de",
+  "Thiel": "Teel",
+  "Kohnstein": "Kone-shtine",
+  "Mittelwerk": "Mittel-verk",
+  "Mittelbau-Dora": "Mittel-bow Dora",
+  "Kammler": "Kam-ler",
+  "Reichsmarks": "Rikes-marks",
+  "Oberammergau": "Oh-ber-ammer-gow",
+  "Reutte": "Roy-te",
+  "Millichamp": "Milli-champ",
+  "Liège": "Lee-ezh",
+  "Cine Rex": "See-nay Rex",
+  "Chiswick": "Chiz-ick",
+  "Staveley": "Stave-lee",
+  "Orpington": "Or-ping-ton",
+  "Millard": "Mill-ard",
+  "Staveley Road": "Stave-lee Road",
+  "V-2": "V two",
+  "V-4": "V four",
+  "A-4": "A four",
+  "Saturn V": "Saturn Five",
+  "Saturn Vs": "Saturn Fives",
+  "Woolworth's": "Wool-worths"
+ },
+ "films": {
+  "v2_peen": {
+   "url": "https://archive.org/download/242-p-43/242-p-43.mp4",
+   "mono": true,
+   "credit": "A-4 Launching, Peenemünde (seized German film): NARA 242-P-43 (public domain, via Internet Archive)"
+  },
+  "v2_hsw": {
+   "url": "https://archive.org/download/HitlersSecretWeapons/Hitlers%20Secret%20Weapons%20no%20sound.mp4",
+   "mono": true,
+   "crop": "640:360:0:55",
+   "credit": "Hitler's Secret Weapons, Air Materiel Command (captured German film): US Air Force (public domain, via Internet Archive)"
+  },
+  "v2_adc": {
+   "url": "https://archive.org/download/ADC-10039/ADC-10039.mp4",
+   "mono": true,
+   "credit": "U.S. Army Tests V-2 Rockets (1946): NARA ADC-10039 (public domain, via Internet Archive)"
+  },
+  "v2_un44": {
+   "url": "https://archive.org/download/ARC-39136/ARC-39136.mp4",
+   "mono": true,
+   "credit": "United News, September 1944, 'Flying Bomb Defeated': Office of War Information / NARA 39136 (public domain, via Internet Archive)"
+  },
+  "v2_ws46": {
+   "url": "https://archive.org/download/1946-11-21_White_Sands_NM_V-2_rocket/1946-11-21_White_Sands_NM_V-2_rocket.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 21 November 1946, White Sands V-2 rocket (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "un44": {
+   "file": "United News Flying Bomb Defeated September 1944.mp3",
+   "speaker": "United News narrator (Office of War Information)",
+   "date": "SEPTEMBER 1944",
+   "credit": "United News, September 1944, 'Flying Bomb Defeated': Office of War Information / NARA 39136 (public domain, via Internet Archive)",
+   "text": "The battle of London is over. The German flying bomb sites in northern France and Belgium have been captured.",
+   "excerpt": "30-50 s of ARC-39136.mp4"
+  },
+  "uni46": {
+   "file": "Universal Newsreel White Sands November 1946.mp3",
+   "speaker": "Universal Newsreel narrator",
+   "date": "NOVEMBER 1946",
+   "credit": "Universal Newsreel, 21 November 1946, White Sands V-2 rocket (public domain, via Internet Archive)",
+   "text": "This giant engine of destruction, designed by Hitler to annihilate Allied nations, now serves the worthy cause of peacetime research.",
+   "excerpt": "69-80 s of 1946-11-21_White_Sands_NM_V-2_rocket.mp4"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "v2_peen",
+   "from": 288.5,
+   "to": 291.3,
+   "stamp": [
+    "8 SEPTEMBER",
+    "1944"
+   ],
+   "sfx": "explosion_far"
+  }
+ ],
+ "whole": [
+  "Hans Kammler.jpg",
+  "Peenemunde test stand VII.jpg",
+  "Bundesarchiv Bild 141-1880, Peenemünde, Start einer V2.jpg"
+ ],
+ "tone": [
+  "Dornberger-Axster-von Braun (jha).jpg",
+  "Magnus von Braun.jpg",
+  "Hans Kammler.jpg",
+  "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg",
+  "Bundesarchiv Bild 101III-Reprich-012-08, Wolfschanze, Hitler, Ley, Porsche und Göring.jpg"
+ ],
+ "trims": {
+  "Peenemünde aerial reconnaissance photo June 23, 1943 (IWM C 4782).jpg": [
+   0,
+   0,
+   0.06,
+   0.06
+  ]
+ },
+ "thumb": {
+  "file": "Bundesarchiv Bild 141-1880, Peenemünde, Start einer V2.jpg"
+ },
+ "cover": {
+  "file": "Bundesarchiv Bild 141-1875A, Peenemünde, V2 auf Abschussbahn.jpg",
+  "x": 0.62,
+  "y": 0.5,
+  "zoom": 1.0,
+  "color": false,
+  "text": [
+   "HISTORY OF THE",
+   "V-2 ROCKET",
+   "IN {N} MINUTES"
+  ],
+  "key": [
+   "V-2",
+   "ROCKET"
+  ],
+  "sizes": [
+   96,
+   150,
+   96
+  ],
+  "mono": true
+ },
+ "promos": [
+  {
+   "id": "v2_hitler",
+   "chapter": 2,
+   "sentences": [
+    "Hitler does not believe in the rocket.",
+    "Then von Braun flies to his headquarters, with a film of the first launch.",
+    "Hitler watches it, and turns to Dornberger: he apologises."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 101III-Reprich-012-08, Wolfschanze, Hitler, Ley, Porsche und Göring.jpg",
+     "zoom": 1.2,
+     "x": 0.3,
+     "y": 0.4
+    },
+    {
+     "s": 2,
+     "film": "v2_peen",
+     "from": 79,
+     "to": 83
+    },
+    {
+     "s": 3,
+     "film": "v2_peen",
+     "from": 87,
+     "to": 92
+    }
+   ],
+   "top": "HITLER DID NOT|BELIEVE IN THE V-2",
+   "key": [
+    "V-2"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "THEN HITLER",
+    "hidden": "APOLOGISED"
+   },
+   "end": "WHAT DID HITLER SAY?",
+   "name": "Hitler Didn't Believe in the V-2. Then He Saw One Film."
+  },
+  {
+   "id": "v2_tunnels",
+   "chapter": 4,
+   "sentences": [
+    "The world's first ballistic missile is built inside a mountain.",
+    "The workers are prisoners of a concentration camp.",
+    "And the cost is counted in lives: more die building it than it ever kills."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Mittelwerk V-2 complex tunnel.jpg",
+     "zoom": 1.2
+    },
+    {
+     "s": 2,
+     "file": "Mittelbau Dora.jpg",
+     "zoom": 1.2
+    },
+    {
+     "s": 3,
+     "film": "v2_hsw",
+     "from": 340,
+     "to": 345
+    }
+   ],
+   "top": "THE V-2'S|HIDDEN COST",
+   "key": [
+    "V-2'S"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "20,000",
+    "line": "DEAD IN THE TUNNELS. WHO BUILT IT?"
+   },
+   "end": "WHO BUILT IT?",
+   "name": "The V-2 Rocket Killed More People in Its Factory Than in London"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "At 6:43 in the evening, a rocket falls out of the sky onto Staveley Road, in Chiswick, west London.",
+    "It kills three people, and nobody hears it coming, because it falls faster than the speed of sound.",
+    "It is the V-2, the world's first ballistic missile, and behind it is a young German engineer, Wernher von Braun.",
+    "Twenty-five years later, the same man will help send Americans to the Moon. How?",
+    "And it all begins with a club of young dreamers in Berlin."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_hsw",
+     "from": 496,
+     "to": 499,
+     "stamp": [
+      "CHISWICK"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "v2_un44",
+     "from": 276,
+     "to": 279,
+     "sfx": "explosion_massive"
+    },
+    {
+     "s": 2,
+     "film": "v2_un44",
+     "from": 224,
+     "to": 227
+    },
+    {
+     "s": 2,
+     "film": "v2_peen",
+     "from": 296,
+     "to": 299
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 141-1880, Peenemünde, Start einer V2.jpg",
+     "zoom": 1.0,
+     "note": "THE V-2"
+    },
+    {
+     "s": 3,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "reveal": [
+      0.55,
+      0.2
+     ],
+     "name": "WERNHER VON BRAUN",
+     "role": "ROCKET ENGINEER"
+    },
+    {
+     "s": 4,
+     "file": "Apollo 11 Launch - GPN-2000-000630.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 4,
+     "film": "v2_ws46",
+     "from": 54,
+     "to": 57
+    },
+    {
+     "s": 5,
+     "film": "v2_peen",
+     "from": 80,
+     "to": 83
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "un44",
+      "from": 5.75,
+      "to": 11.95
+     },
+     "source": "UNITED NEWS · SEPTEMBER 1944 · 'THE BATTLE OF LONDON IS OVER.'",
+     "shots": [
+      {
+       "dur": 3.2,
+       "film": "v2_un44",
+       "from": 44,
+       "to": 47.2,
+       "source": "UNITED NEWS · SEPTEMBER 1944 · 'THE BATTLE OF LONDON IS OVER.'"
+      },
+      {
+       "dur": 3.0,
+       "film": "v2_un44",
+       "from": 48.5,
+       "to": 51.5,
+       "source": "UNITED NEWS · SEPTEMBER 1944 · 'THE BATTLE OF LONDON IS OVER.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Rocket Club",
+   "mode": "people",
+   "stamp": [
+    "BERLIN"
+   ],
+   "sentences": [
+    "But in Berlin in 1930, the rocket is still a dream of space travel, not a weapon.",
+    "A student, Wernher von Braun, joins the Spaceflight Society, a club of amateurs who build and fire small rockets.",
+    "Since he was a boy, his dream is to dedicate his life to space travel.",
+    "In 1932, the German Army comes looking for rocket men.",
+    "An artillery captain, Walter Dornberger, arranges a research grant for von Braun, at the Army's test site at Kummersdorf.",
+    "On 1 October 1932, von Braun leaves the club to join the Army's secret programme.",
+    "He is told plainly that the project is meant to build military weapons.",
+    "The Army even pays for his physics doctorate, as cover for the classified work.",
+    "In May 1937, Dornberger and his ninety-man team move to a new base on the Baltic coast, at Peenemünde.",
+    "The same year, von Braun is pressured to join the Nazi Party, and he does.",
+    "At Peenemünde, his team designs a far bigger rocket, called the A-4.",
+    "It will fly faster than sound, steered by gyroscopes and by graphite vanes in its own exhaust."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_peen",
+     "from": 296.5,
+     "to": 299.0
+    },
+    {
+     "s": 1,
+     "file": "Bundesarchiv RH8II Bild-B0791-42 BSM, Peenemünde, Raketenstart.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 2,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "zoom": 1.6,
+     "x": 0.55,
+     "y": 0.25
+    },
+    {
+     "s": 3,
+     "film": "v2_peen",
+     "from": 300,
+     "to": 303
+    },
+    {
+     "s": 4,
+     "film": "v2_hsw",
+     "from": 388,
+     "to": 392
+    },
+    {
+     "s": 5,
+     "file": "Magnus von Braun.jpg",
+     "zoom": 1.5,
+     "x": 0.75,
+     "y": 0.3,
+     "name": "WALTER DORNBERGER",
+     "role": "ARTILLERY CAPTAIN, GERMAN ARMY"
+    },
+    {
+     "s": 6,
+     "film": "v2_hsw",
+     "from": 400,
+     "to": 404
+    },
+    {
+     "s": 7,
+     "film": "v2_hsw",
+     "from": 404,
+     "to": 408
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv RH8II Bild-B0259-43 BSM, Peenemünde, Zwangsarbeiter.jpg",
+     "zoom": 1.15,
+     "trim": [
+      0,
+      0,
+      0,
+      0.07
+     ]
+    },
+    {
+     "s": 9,
+     "film": "v2_hsw",
+     "from": 120,
+     "to": 124,
+     "stamp": [
+      "PEENEMÜNDE"
+     ]
+    },
+    {
+     "s": 9,
+     "film": "v2_hsw",
+     "from": 140,
+     "to": 143
+    },
+    {
+     "s": 10,
+     "film": "v2_hsw",
+     "from": 148,
+     "to": 152
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv Bild 141-1875B, Peenemünde, V2 bei Transport.jpg",
+     "zoom": 1.15,
+     "x": 0.45,
+     "y": 0.5
+    },
+    {
+     "s": 11,
+     "film": "v2_hsw",
+     "from": 368,
+     "to": 371
+    },
+    {
+     "s": 12,
+     "film": "v2_hsw",
+     "from": 240,
+     "to": 244
+    },
+    {
+     "s": 12,
+     "film": "v2_hsw",
+     "from": 252,
+     "to": 255
+    }
+   ]
+  },
+  {
+   "title": "A New Era",
+   "mode": "action",
+   "stamp": [
+    "3 OCTOBER"
+   ],
+   "sentences": [
+    "But the first test rockets fail, and only on 3 October 1942 does one fly as planned.",
+    "The rocket, V-4, climbs to a height of 84.5 kilometres.",
+    "That day, Dornberger tells the men of Peenemünde what they have done.",
+    "But in Berlin, Hitler does not believe in the rocket.",
+    "Then, on 22 December 1942, he signs the order for mass production.",
+    "In July 1943, von Braun and Dornberger fly to Hitler's headquarters, the Wolfsschanze.",
+    "There, Hitler watches a colour film of the October launch, with von Braun narrating.",
+    "And then he apologises to Dornberger.",
+    "Soon after, Hitler personally makes von Braun a professor.",
+    "The rocket now gets a new name for propaganda: Vengeance Weapon 2, the V-2."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_peen",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "s": 1,
+     "file": "Bundesarchiv RH8II Bild-B1976-44, Peenemünde, Raketenabsturz.jpg",
+     "zoom": 1.2,
+     "trim": [
+      0,
+      0,
+      0,
+      0.07
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    {
+     "s": 1,
+     "film": "v2_peen",
+     "from": 40,
+     "to": 43,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 2,
+     "film": "v2_peen",
+     "from": 48,
+     "to": 52,
+     "note": "84.5 KILOMETRES"
+    },
+    {
+     "s": 2,
+     "film": "v2_peen",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 141-1875A, Peenemünde, V2 auf Abschussbahn.jpg",
+     "zoom": 1.15,
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "s": 4,
+     "film": "v2_hsw",
+     "from": 408,
+     "to": 412
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 101III-Reprich-012-08, Wolfschanze, Hitler, Ley, Porsche und Göring.jpg",
+     "zoom": 1.2,
+     "x": 0.3,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "file": "Magnus von Braun.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 7,
+     "film": "v2_peen",
+     "from": 78,
+     "to": 81
+    },
+    {
+     "s": 7,
+     "film": "v2_peen",
+     "from": 87,
+     "to": 90,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 7,
+     "film": "v2_peen",
+     "from": 92,
+     "to": 95
+    },
+    {
+     "s": 8,
+     "film": "v2_hsw",
+     "from": 412,
+     "to": 415
+    },
+    {
+     "s": 9,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 10,
+     "film": "v2_peen",
+     "from": 236,
+     "to": 239.5
+    },
+    {
+     "s": 10,
+     "film": "v2_peen",
+     "from": 240,
+     "to": 243,
+     "note": "V-2"
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "This third day of October, 1942, is the first of a new era in transportation, that of space travel...",
+      "name": "WALTER DORNBERGER",
+      "role": "PEENEMÜNDE, 3 OCTOBER 1942"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "v2_peen",
+       "from": 64,
+       "to": 68.5
+      },
+      {
+       "dur": 4.5,
+       "film": "v2_peen",
+       "from": 97,
+       "to": 101.5
+      }
+     ]
+    },
+    {
+     "after": 8,
+     "quote": {
+      "text": "The second man is yourself. I never believed that your work would be successful.",
+      "name": "ADOLF HITLER",
+      "role": "TO WALTER DORNBERGER, WOLFSSCHANZE"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Bundesarchiv Bild 101III-Reprich-012-08, Wolfschanze, Hitler, Ley, Porsche und Göring.jpg"
+      },
+      {
+       "dur": 4,
+       "film": "v2_peen",
+       "from": 272,
+       "to": 276
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hydra",
+   "mode": "action",
+   "stamp": [
+    "17 AUGUST"
+   ],
+   "sentences": [
+    "But the British have been watching, and on the night of 17 August 1943, they come for Peenemünde.",
+    "Since April, RAF reconnaissance planes have photographed the base, and the rockets on it.",
+    "The raid is Operation Hydra: 596 aircraft of Bomber Command.",
+    "Group Captain John Searby commands it.",
+    "For the first time, a master bomber circles over the target and directs the attack.",
+    "But the first markers fall short, onto a camp of forced labourers at Trassenheide.",
+    "At least five hundred enslaved workers are killed by British bombs.",
+    "In Peenemünde, Walter Thiel, the chief engineer of rocket motors, dies in an air-raid trench.",
+    "German night fighters arrive, and the British lose forty bombers and 215 aircrew.",
+    "Afterwards, the Germans fake the damage, to fool the next spy plane.",
+    "Dornberger writes that the real damage is surprisingly small.",
+    "Test launches start again on 6 October.",
+    "But the factory for the rockets is moved far away, into the Harz mountains, under the ground.",
+    "And on 20 June 1944, a V-2 fired straight up becomes the first man-made object to reach space."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_hsw",
+     "from": 124,
+     "to": 128
+    },
+    {
+     "s": 1,
+     "file": "Peenemünde aerial reconnaissance photo June 23, 1943 (IWM C 4782).jpg",
+     "zoom": 1.0,
+     "trim": [
+      0,
+      0,
+      0.06,
+      0.06
+     ]
+    },
+    {
+     "s": 2,
+     "file": "Peenemunde test stand VII.jpg",
+     "card": true,
+     "note": "RAF PHOTO"
+    },
+    {
+     "s": 2,
+     "file": "1943-06-26 Peenemuende Test Stand VII.jpg",
+     "zoom": 1.2,
+     "x": 0.4,
+     "y": 0.45
+    },
+    {
+     "s": 3,
+     "film": "v2_hsw",
+     "from": 128,
+     "to": 132,
+     "note": "596 AIRCRAFT"
+    },
+    {
+     "s": 4,
+     "film": "v2_hsw",
+     "from": 128.5,
+     "to": 131.5
+    },
+    {
+     "s": 5,
+     "film": "v2_hsw",
+     "from": 136,
+     "to": 140
+    },
+    {
+     "s": 6,
+     "film": "v2_hsw",
+     "from": 144,
+     "to": 148
+    },
+    {
+     "s": 7,
+     "film": "v2_hsw",
+     "from": 152,
+     "to": 156
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv RH8II Bild-B0259-43 BSM, Peenemünde, Zwangsarbeiter.jpg",
+     "zoom": 1.4,
+     "x": 0.6,
+     "y": 0.45,
+     "trim": [
+      0,
+      0,
+      0,
+      0.07
+     ]
+    },
+    {
+     "s": 9,
+     "film": "v2_hsw",
+     "from": 300,
+     "to": 303,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv RH8II Bild-B1976-44, Peenemünde, Raketenabsturz.jpg",
+     "zoom": 1.0,
+     "trim": [
+      0,
+      0,
+      0,
+      0.07
+     ]
+    },
+    {
+     "s": 10,
+     "film": "v2_hsw",
+     "from": 132,
+     "to": 136
+    },
+    {
+     "s": 11,
+     "file": "Peenemünde aerial reconnaissance photo June 23, 1943 (IWM C 4782).jpg",
+     "zoom": 1.6,
+     "x": 0.45,
+     "y": 0.45,
+     "trim": [
+      0,
+      0,
+      0.06,
+      0.06
+     ]
+    },
+    {
+     "s": 12,
+     "film": "v2_peen",
+     "from": 508,
+     "to": 512
+    },
+    {
+     "s": 12,
+     "film": "v2_peen",
+     "from": 519,
+     "to": 522,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 13,
+     "film": "v2_hsw",
+     "from": 344,
+     "to": 348
+    },
+    {
+     "s": 13,
+     "file": "Mittelwerk V-2 complex tunnel.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 14,
+     "film": "v2_peen",
+     "from": 44,
+     "to": 48,
+     "note": "SPACE"
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "We … climbed on to the roofs … and painted black and white lines to simulate charred beams.",
+      "name": "SIEGFRIED WINTER",
+      "role": "PEENEMÜNDE SCIENTIST"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "v2_hsw",
+       "from": 140,
+       "to": 144.5
+      },
+      {
+       "dur": 4.5,
+       "file": "Peenemunde test stand VII.jpg"
+      }
+     ]
+    },
+    {
+     "after": 9,
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "v2_hsw",
+       "from": 436,
+       "to": 438.5,
+       "sfx": "explosion_massive"
+      },
+      {
+       "dur": 2.5,
+       "film": "v2_hsw",
+       "from": 448,
+       "to": 450.5
+      },
+      {
+       "dur": 2.5,
+       "film": "v2_hsw",
+       "from": 456,
+       "to": 458.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Tunnels",
+   "mode": "people",
+   "stamp": [
+    "KOHNSTEIN"
+   ],
+   "sentences": [
+    "But the new factory, under a mountain called the Kohnstein, is built by prisoners.",
+    "It is the Mittelwerk, the Central Works, dug deep underground to avoid Allied bombing.",
+    "Its workers come from a concentration camp next to it: Mittelbau-Dora.",
+    "The idea of using camp prisoners as slave labour comes from an SS general, Hans Kammler.",
+    "As an engineer, Kammler has already built concentration camps, including Auschwitz.",
+    "The factory has an order for twelve thousand rockets.",
+    "About sixty thousand people pass through Mittelbau-Dora and its subcamps.",
+    "An estimated 20,000 of them die, from exhaustion, cold, hunger, or disease.",
+    "Three hundred and fifty are hanged, two hundred of them for sabotage.",
+    "A British mission that visits the tunnels is told that 250 slave workers died there every day.",
+    "After the war, von Braun will deny ever visiting the camp.",
+    "But a French prisoner will state that von Braun stood by as prisoners were hanged.",
+    "In the end, 5,789 rockets come out of the tunnels.",
+    "And more people die building the V-2 than are killed by it as a weapon."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Mittelwerk V-2 complex tunnel.jpg",
+     "zoom": 1.3,
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "s": 1,
+     "film": "v2_hsw",
+     "from": 392,
+     "to": 395
+    },
+    {
+     "s": 2,
+     "file": "Mittelbau Dora.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.45,
+     "note": "THE MITTELWERK"
+    },
+    {
+     "s": 3,
+     "file": "Mittelbau Dora.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.6
+    },
+    {
+     "s": 4,
+     "file": "Hans Kammler.jpg",
+     "name": "HANS KAMMLER",
+     "role": "SS GENERAL"
+    },
+    {
+     "s": 5,
+     "film": "v2_hsw",
+     "from": 396,
+     "to": 400
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 141-1875B, Peenemünde, V2 bei Transport.jpg",
+     "zoom": 1.0,
+     "note": "12,000 ROCKETS"
+    },
+    {
+     "s": 7,
+     "film": "v2_hsw",
+     "from": 340,
+     "to": 344
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv RH8II Bild-B0259-43 BSM, Peenemünde, Zwangsarbeiter.jpg",
+     "zoom": 1.0,
+     "trim": [
+      0,
+      0,
+      0,
+      0.07
+     ],
+     "note": "20,000 DEAD"
+    },
+    {
+     "s": 9,
+     "film": "v2_hsw",
+     "from": 344,
+     "to": 348
+    },
+    {
+     "s": 10,
+     "file": "Mittelwerk V-2 complex tunnel.jpg",
+     "zoom": 1.7,
+     "x": 0.5,
+     "y": 0.45,
+     "note": "250 A DAY"
+    },
+    {
+     "s": 11,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "zoom": 1.8,
+     "x": 0.55,
+     "y": 0.22
+    },
+    {
+     "s": 12,
+     "film": "v2_adc",
+     "from": 92,
+     "to": 96
+    },
+    {
+     "s": 13,
+     "file": "V-2 Rocket On Meillerwagen.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 13,
+     "film": "v2_hsw",
+     "from": 338.5,
+     "to": 342.0
+    },
+    {
+     "s": 14,
+     "file": "Bundesarchiv Bild 141-1880, Peenemünde, Start einer V2.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "title": "Flying Gas Mains",
+   "mode": "action",
+   "stamp": [
+    "LONDON"
+   ],
+   "sentences": [
+    "But when the first V-2s fall on London in September 1944, the government says nothing.",
+    "The rockets are fired from mobile launchers, trailers that hide among the trees around The Hague.",
+    "To avoid panic, the British blame the explosions on defective gas mains.",
+    "Londoners do not believe it, and start calling the V-2s flying gas mains.",
+    "Only on 10 November does Churchill tell Parliament that England has been under rocket attack.",
+    "There is no defence: the V-2 cannot be stopped once it is fired.",
+    "And unlike the buzzing V-1 flying bomb, it gives no warning before impact.",
+    "On 25 November, at 12:26, a V-2 hits a Woolworth's store in New Cross, south-east London.",
+    "160 people are killed.",
+    "So the Allies hunt the launchers instead.",
+    "In March 1945, a raid on the rocket sites in The Hague misses, and kills 511 Dutch civilians.",
+    "The last V-2s fall on 27 March 1945.",
+    "One kills Ivy Millichamp, in her home in Orpington: the last civilian killed by the enemy on British soil.",
+    "In London, V-2s kill an estimated 2,754 people."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_un44",
+     "from": 165.5,
+     "to": 169.0
+    },
+    {
+     "s": 1,
+     "file": "Bomb Damage in London, England, April 1945 CH15111.jpg",
+     "zoom": 1.15,
+     "trim": [
+      0,
+      0.05,
+      0.05,
+      0
+     ]
+    },
+    {
+     "s": 2,
+     "film": "v2_hsw",
+     "from": 338.5,
+     "to": 342.0
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "THE HAGUE",
+        "lat": 52.08,
+        "lon": 4.31,
+        "side": "red"
+       },
+       {
+        "label": "LONDON",
+        "lat": 51.51,
+        "lon": -0.13,
+        "side": "blue"
+       },
+       {
+        "label": "ANTWERP",
+        "lat": 51.22,
+        "lon": 4.4,
+        "side": "blue"
+       },
+       {
+        "label": "PEENEMÜNDE",
+        "lat": 54.14,
+        "lon": 13.77,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.2
+       ]
+      ],
+      "pad": 3
+     }
+    },
+    {
+     "s": 3,
+     "film": "v2_un44",
+     "from": 232,
+     "to": 236
+    },
+    {
+     "s": 4,
+     "film": "v2_un44",
+     "from": 244,
+     "to": 248
+    },
+    {
+     "s": 5,
+     "file": "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "WINSTON CHURCHILL",
+     "role": "PRIME MINISTER"
+    },
+    {
+     "s": 6,
+     "film": "v2_hsw",
+     "from": 476,
+     "to": 480
+    },
+    {
+     "s": 7,
+     "film": "v2_hsw",
+     "from": 496.5,
+     "to": 499.5
+    },
+    {
+     "s": 8,
+     "film": "v2_un44",
+     "from": 276,
+     "to": 280,
+     "stamp": [
+      "12:26 P.M."
+     ]
+    },
+    {
+     "s": 9,
+     "film": "v2_un44",
+     "from": 284,
+     "to": 288,
+     "note": "160 KILLED"
+    },
+    {
+     "s": 10,
+     "film": "v2_hsw",
+     "from": 342,
+     "to": 345
+    },
+    {
+     "s": 11,
+     "film": "v2_hsw",
+     "from": 512,
+     "to": 516
+    },
+    {
+     "s": 12,
+     "file": "Damage Caused by V2 Rocket Attacks in Britain, 1945 HU88803.jpg",
+     "zoom": 1.1,
+     "label": "LONDON · 27 MARCH 1945"
+    },
+    {
+     "s": 13,
+     "file": "The damage caused by a German V-2 rocket which exploded at the junction of Wanstead Park Road and Endsleigh Gardens in Cranbrook, Ilford, on 8 March 1945. CH15108.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 14,
+     "file": "A British Flag lies among the rubble of homes smashed by the Camberwell Road Rocket explosion. V-bomb damage, London... - NARA - 540067.tif",
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.6,
+     "note": "2,754 KILLED"
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "v2_un44",
+       "from": 288,
+       "to": 290.5,
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 2.5,
+       "film": "v2_un44",
+       "from": 292,
+       "to": 294.5
+      },
+      {
+       "dur": 2.5,
+       "film": "v2_un44",
+       "from": 228,
+       "to": 230.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Antwerp",
+   "mode": "action",
+   "stamp": [
+    "ANTWERP"
+   ],
+   "sentences": [
+    "But from October 1944, the V-2s turn on a second city: Antwerp.",
+    "Hitler hopes to hit the dock gates and put the port out of action.",
+    "It never happens.",
+    "On 16 December 1944, a V-2 strikes the roof of the crowded Cine Rex.",
+    "567 people are killed: the worst loss of life from a single rocket in the war.",
+    "In greater Antwerp, the V-weapons leave 1,736 dead.",
+    "In all, more than 3,000 V-2s are launched, at London, Antwerp and Liège.",
+    "Each V-2 costs as much to build as a high-performance fighter plane.",
+    "The V-2 consumes a third of Germany's fuel alcohol.",
+    "And for lack of explosives, some warheads are simply filled with concrete.",
+    "Together, the V-weapons cost Germany almost as much effort as the Manhattan Project cost America.",
+    "And yet, they have little material or strategic impact on the war."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_hsw",
+     "from": 472,
+     "to": 476
+    },
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "THE HAGUE",
+        "lat": 52.08,
+        "lon": 4.31,
+        "side": "red"
+       },
+       {
+        "label": "ANTWERP",
+        "lat": 51.22,
+        "lon": 4.4,
+        "side": "blue"
+       },
+       {
+        "label": "LIÈGE",
+        "lat": 50.63,
+        "lon": 5.57,
+        "side": "blue"
+       },
+       {
+        "label": "LONDON",
+        "lat": 51.51,
+        "lon": -0.13,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.15
+       ],
+       [
+        0,
+        2,
+        "red",
+        0.2
+       ]
+      ],
+      "pad": 2
+     }
+    },
+    {
+     "s": 2,
+     "film": "v2_hsw",
+     "from": 480,
+     "to": 483
+    },
+    {
+     "s": 3,
+     "film": "v2_hsw",
+     "from": 484,
+     "to": 487
+    },
+    {
+     "s": 4,
+     "file": "SC 329956 - Long shot showing damage caused when German V-2 landed at Lombaard Vest and Randstraat, in Antwerp, Belgium. 29 December, 1944. (52593566006).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.5,
+     "stamp": [
+      "16 DECEMBER"
+     ]
+    },
+    {
+     "s": 5,
+     "film": "v2_un44",
+     "from": 248,
+     "to": 252,
+     "note": "567 DEAD"
+    },
+    {
+     "s": 6,
+     "file": "SC 329956 - Long shot showing damage caused when German V-2 landed at Lombaard Vest and Randstraat, in Antwerp, Belgium. 29 December, 1944. (52593566006).jpg",
+     "zoom": 1.6,
+     "x": 0.4,
+     "y": 0.55
+    },
+    {
+     "s": 7,
+     "film": "v2_peen",
+     "from": 576,
+     "to": 580
+    },
+    {
+     "s": 7,
+     "film": "v2_peen",
+     "from": 587,
+     "to": 590,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 7,
+     "film": "v2_peen",
+     "from": 600,
+     "to": 603
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv RH8II Bild-B1973-44, Peenemünde, V2 Startvorbereitungen.jpg",
+     "zoom": 1.15,
+     "trim": [
+      0,
+      0,
+      0,
+      0.07
+     ]
+    },
+    {
+     "s": 9,
+     "film": "v2_hsw",
+     "from": 368,
+     "to": 371
+    },
+    {
+     "s": 10,
+     "film": "v2_hsw",
+     "from": 456,
+     "to": 459
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv RH8II Bild-B2054-44, Peenemünde, Raketenrampe mit V2.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 12,
+     "film": "v2_peen",
+     "from": 638,
+     "to": 642
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "v2_hsw",
+       "from": 508,
+       "to": 510.5,
+       "sfx": "low_rumble"
+      },
+      {
+       "dur": 2.5,
+       "film": "v2_hsw",
+       "from": 516,
+       "to": 518.5
+      },
+      {
+       "dur": 2.5,
+       "film": "v2_un44",
+       "from": 296,
+       "to": 298.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Surrender",
+   "mode": "people",
+   "stamp": [
+    "1945"
+   ],
+   "sentences": [
+    "But by early 1945, the Soviet Army is about 160 kilometres from Peenemünde.",
+    "Von Braun asks his planning staff to decide how, and to whom, they should surrender.",
+    "In March, his driver falls asleep at the wheel, and von Braun breaks his arm and shoulder.",
+    "He insists on a cast, so that he can leave the hospital.",
+    "For fear that the SS will destroy them, he has the blueprints hidden in an abandoned iron mine in the Harz mountains.",
+    "In April, the SS moves about 450 of his specialists to Oberammergau, in the Bavarian Alps.",
+    "The guards have orders to execute them, if they are about to fall into enemy hands.",
+    "On 2 May 1945, von Braun's younger brother Magnus rides a bicycle up to an American private.",
+    "He calls out in broken English.",
+    "Dornberger, von Braun and five other men drive down from the mountains, and meet the Americans.",
+    "The soldiers take them to the town of Reutte, in the Tyrol.",
+    "The man who built the V-2 is now an American prisoner, his arm still in a cast."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_un44",
+     "from": 308,
+     "to": 312
+    },
+    {
+     "s": 1,
+     "film": "v2_hsw",
+     "from": 152,
+     "to": 155
+    },
+    {
+     "s": 2,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 2,
+     "film": "v2_adc",
+     "from": 96,
+     "to": 100
+    },
+    {
+     "s": 3,
+     "file": "Magnus von Braun.jpg",
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.35
+    },
+    {
+     "s": 4,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "zoom": 1.7,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 141-1875B, Peenemünde, V2 bei Transport.jpg",
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.5
+    },
+    {
+     "s": 6,
+     "film": "v2_hsw",
+     "from": 404,
+     "to": 408
+    },
+    {
+     "s": 7,
+     "film": "v2_hsw",
+     "from": 400,
+     "to": 404
+    },
+    {
+     "s": 8,
+     "file": "Magnus von Braun.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.4,
+     "name": "MAGNUS VON BRAUN",
+     "role": "WERNHER'S YOUNGER BROTHER"
+    },
+    {
+     "s": 9,
+     "film": "v2_un44",
+     "from": 312,
+     "to": 316
+    },
+    {
+     "s": 10,
+     "film": "v2_un44",
+     "from": 316,
+     "to": 319
+    },
+    {
+     "s": 11,
+     "film": "v2_adc",
+     "from": 20,
+     "to": 24
+    },
+    {
+     "s": 12,
+     "film": "v2_adc",
+     "from": 24,
+     "to": 28
+    }
+   ],
+   "beats": [
+    {
+     "after": 2,
+     "quote": {
+      "text": "We despise the French, we are mortally afraid of the Soviets, we do not believe the British can afford us. So that leaves the Americans.",
+      "name": "A PEENEMÜNDE ENGINEER",
+      "role": "ON THE CHOICE, 1945"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "v2_hsw",
+       "from": 408,
+       "to": 413
+      },
+      {
+       "dur": 5,
+       "film": "v2_peen",
+       "from": 312,
+       "to": 317
+      }
+     ]
+    },
+    {
+     "after": 9,
+     "quote": {
+      "text": "My name is Magnus von Braun. My brother invented the V-2. We want to surrender.",
+      "name": "MAGNUS VON BRAUN",
+      "role": "TO A U.S. PRIVATE, 2 MAY 1945"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "v2_un44",
+       "from": 316,
+       "to": 320.5
+      },
+      {
+       "dur": 4.5,
+       "film": "v2_adc",
+       "from": 28,
+       "to": 32.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prisoners of Peace",
+   "mode": "action",
+   "stamp": [
+    "WHITE SANDS"
+   ],
+   "sentences": [
+    "But the Americans want the rockets too, and the V-2s go to White Sands, in New Mexico.",
+    "More than 300 rail cars of engines, tanks and gyroscopes arrive at Las Cruces.",
+    "The factory itself is in the Soviet zone, and the Americans leave it in June 1945.",
+    "In Operation Paperclip, about 1,600 German scientists, engineers and technicians are moved to the United States.",
+    "On 20 September 1945, the first seven technicians arrive in the United States.",
+    "Von Braun's team goes to Fort Bliss, in Texas.",
+    "They cannot leave the base without a military escort.",
+    "So they half-jokingly call themselves Prisoners of Peace.",
+    "Von Braun remarks that at Peenemünde they had been coddled, but here they are counting pennies.",
+    "At White Sands, they assemble the captured V-2s and launch them for the U.S. Army.",
+    "And now, the rocket climbs with a camera on board."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_adc",
+     "from": 28,
+     "to": 32
+    },
+    {
+     "s": 1,
+     "film": "v2_adc",
+     "from": 4,
+     "to": 7
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "FORT BLISS",
+        "lat": 31.81,
+        "lon": -106.42,
+        "side": "blue"
+       },
+       {
+        "label": "WHITE SANDS",
+        "lat": 32.38,
+        "lon": -106.48,
+        "side": "blue"
+       },
+       {
+        "label": "LAS CRUCES",
+        "lat": 32.31,
+        "lon": -106.78,
+        "side": "blue"
+       },
+       {
+        "label": "HUNTSVILLE",
+        "lat": 34.73,
+        "lon": -86.59,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        3,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 2,
+     "film": "v2_adc",
+     "from": 12,
+     "to": 16,
+     "note": "300 RAIL CARS"
+    },
+    {
+     "s": 3,
+     "film": "v2_hsw",
+     "from": 344,
+     "to": 347
+    },
+    {
+     "s": 4,
+     "file": "Project Paperclip Team at Fort Bliss.jpg",
+     "zoom": 1.0,
+     "note": "1,600 GERMANS"
+    },
+    {
+     "s": 4,
+     "film": "v2_adc",
+     "from": 248,
+     "to": 252
+    },
+    {
+     "s": 5,
+     "film": "v2_adc",
+     "from": 312,
+     "to": 316
+    },
+    {
+     "s": 6,
+     "file": "Project Paperclip Team at Fort Bliss.jpg",
+     "zoom": 1.8,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 7,
+     "film": "v2_adc",
+     "from": 272,
+     "to": 276
+    },
+    {
+     "s": 8,
+     "film": "v2_adc",
+     "from": 260,
+     "to": 264
+    },
+    {
+     "s": 9,
+     "film": "v2_adc",
+     "from": 268,
+     "to": 272
+    },
+    {
+     "s": 10,
+     "film": "v2_adc",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "s": 10,
+     "film": "v2_adc",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "s": 10,
+     "film": "v2_adc",
+     "from": 46,
+     "to": 50,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 11,
+     "film": "v2_ws46",
+     "from": 8,
+     "to": 11
+    },
+    {
+     "s": 11,
+     "film": "v2_ws46",
+     "from": 14,
+     "to": 17
+    },
+    {
+     "s": 11,
+     "film": "v2_ws46",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "s": 11,
+     "film": "v2_ws46",
+     "from": 57,
+     "to": 60
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "audio": {
+      "src": "uni46",
+      "from": 0.85,
+      "to": 9.1
+     },
+     "source": "UNIVERSAL NEWSREEL · WHITE SANDS, NOVEMBER 1946",
+     "shots": [
+      {
+       "dur": 4.0,
+       "film": "v2_ws46",
+       "from": 20,
+       "to": 24,
+       "source": "UNIVERSAL NEWSREEL · WHITE SANDS, NOVEMBER 1946",
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 4.3,
+       "film": "v2_ws46",
+       "from": 24,
+       "to": 28.3,
+       "source": "UNIVERSAL NEWSREEL · WHITE SANDS, NOVEMBER 1946"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Moon",
+   "mode": "people",
+   "stamp": [
+    "HUNTSVILLE"
+   ],
+   "sentences": [
+    "But the camera is only the beginning: in 1950, von Braun's team moves to Huntsville, Alabama.",
+    "On 31 January 1958, his rockets launch the first American satellite, Explorer 1.",
+    "In 1960, he becomes director of NASA's new Marshall Space Flight Center.",
+    "He is the chief architect of the Saturn V, the rocket that sends Apollo to the Moon.",
+    "On 16 July 1969, a Saturn V launches the crew of Apollo 11.",
+    "Over the programme, Saturn V rockets carry six teams of astronauts to the surface of the Moon.",
+    "After the landing, he argues for human missions to Mars in the 1980s.",
+    "Von Braun dies in 1977.",
+    "Some see him as a man who escaped justice, because America wanted to beat the Soviets.",
+    "A curator at London's Science Museum puts it simply.",
+    "The rocket built for London ends on the Moon."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "v2_ws46",
+     "from": 72,
+     "to": 75
+    },
+    {
+     "s": 1,
+     "file": "Wernher von Braun 1960.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "file": "Explorer 1 conference 1958.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.35,
+     "note": "EXPLORER 1"
+    },
+    {
+     "s": 3,
+     "file": "Wernher von Braun 1960.jpg",
+     "zoom": 1.0,
+     "name": "WERNHER VON BRAUN",
+     "role": "DIRECTOR, MARSHALL SPACE FLIGHT CENTER"
+    },
+    {
+     "s": 4,
+     "file": "S-IC engines and Von Braun.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 5,
+     "file": "Apollo 11 Launch - GPN-2000-000630.jpg",
+     "zoom": 1.0,
+     "stamp": [
+      "16 JULY 1969"
+     ]
+    },
+    {
+     "s": 6,
+     "file": "S-IC engines and Von Braun.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.75
+    },
+    {
+     "s": 7,
+     "film": "v2_ws46",
+     "from": 74,
+     "to": 77
+    },
+    {
+     "s": 8,
+     "file": "Explorer 1 conference 1958.jpg",
+     "zoom": 1.6,
+     "x": 0.8,
+     "y": 0.4
+    },
+    {
+     "s": 9,
+     "file": "Dornberger-Axster-von Braun (jha).jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 10,
+     "film": "v2_ws46",
+     "from": 58,
+     "to": 61
+    },
+    {
+     "s": 11,
+     "film": "v2_peen",
+     "from": 288,
+     "to": 292
+    },
+    {
+     "s": 11,
+     "film": "v2_peen",
+     "from": 300,
+     "to": 303
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "We got to the Moon using V-2 technology but this was technology that was developed with massive resources, including some particularly grim ones.",
+      "name": "DOUG MILLARD",
+      "role": "SCIENCE MUSEUM, LONDON"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "v2_peen",
+       "from": 590,
+       "to": 595
+      },
+      {
+       "dur": 5,
+       "film": "v2_peen",
+       "from": 604,
+       "to": 609
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
