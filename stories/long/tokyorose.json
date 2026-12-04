@@ -1,0 +1,1275 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Iva Toguri D'Aquino",
+ "sources": [
+  "Iva Toguri D'Aquino",
+  "Tokyo Rose",
+  "Charles Cousens",
+  "Wayne M. Collins"
+ ],
+ "title": "What Happened to Tokyo Rose After the War? The Trial of Iva Toguri",
+ "question": "Should Iva Toguri ever have been tried for treason, or was she the scapegoat for a name the GIs invented?",
+ "summary": "Iva Toguri, an American born in Los Angeles, was stranded in Japan by Pearl Harbor, refused to give up her citizenship and ended up as 'Orphan Annie' on Radio Tokyo's Zero Hour, a show run by prisoners of war. After the war she was hunted as 'Tokyo Rose', a name she never used, held for a year, released, arrested again and convicted of treason in 1949 on one count. Years later the key witnesses said they had been coached and threatened, and President Ford pardoned her in 1977.",
+ "tags": [
+  "Tokyo Rose",
+  "Iva Toguri",
+  "Iva Toguri D'Aquino",
+  "Zero Hour",
+  "Radio Tokyo",
+  "Orphan Annie",
+  "treason trial",
+  "Charles Cousens",
+  "Walter Winchell",
+  "Gerald Ford pardon",
+  "Pacific War",
+  "propaganda",
+  "WW2 documentary",
+  "World War 2",
+  "history"
+ ],
+ "pronounce": {
+  "Toguri": "To-goo-ree",
+  "Iva": "Eye-va",
+  "D'Aquino": "Da-kee-no",
+  "Cousens": "Cuz-ens",
+  "Brundidge": "Brun-dij",
+  "Yagi": "Ya-gee",
+  "Hiromu": "Hee-ro-moo",
+  "Kenkichi": "Ken-kee-chee",
+  "Oki": "Oh-kee",
+  "Mitsushio": "Mit-soo-shee-oh",
+  "Hayakawa": "Ha-ya-ka-wa",
+  "Alderson": "All-der-son",
+  "DeWolfe": "De-Wolf",
+  "Sugamo": "Soo-ga-mo",
+  "Winchell": "Win-chel",
+  "Felipe": "Fe-lee-pay",
+  "Mercantile": "Mer-can-tile",
+  "yen": "yen"
+ },
+ "films": {
+  "tr_5331": {
+   "url": "https://archive.org/download/ADC-5331/111-ADC-5331%20Tokyo%20Rose%20Tokyo%20Japan%2009-20-1945.mp4",
+   "mono": true,
+   "credit": "'Tokyo Rose', Tokyo, 20 September 1945 (re-created broadcast): US Army Signal Corps / NARA 111-ADC-5331 (public domain, via Internet Archive)"
+  },
+  "tr_14669": {
+   "url": "https://archive.org/download/NPC-14669/428-npc-14669%20Interviews%20Of%20Tokyo%20Rose%2009-09-1945.mp4",
+   "mono": true,
+   "credit": "Interviews of Tokyo Rose, 9 September 1945: US Navy / NARA 428-NPC-14669 (public domain, via Internet Archive)"
+  },
+  "tr_9898": {
+   "url": "https://archive.org/download/111-adc-9898/111-adc-9898.mp4",
+   "mono": true,
+   "credit": "'Tokyo Rose', 23 October 1945: US Army / NARA 111-ADC-9898 (public domain, via Internet Archive)"
+  },
+  "tr_ruins": {
+   "url": "https://archive.org/download/NPC-14671/NPC-14671.mp4",
+   "mono": true,
+   "credit": "Ruins in Tokyo, September 1945: US Navy / NARA 428-NPC-14671 (public domain, via Internet Archive)"
+  },
+  "tr_truth": {
+   "url": "https://archive.org/download/VoiceOfTruth1945/Voice%20of%20Truth%201945.mp4",
+   "mono": true,
+   "credit": "Voice of Truth (1945): US Treasury Department / NARA (public domain, via Internet Archive)"
+  },
+  "surr": {
+   "url": "https://archive.org/download/gov.archives.arc.39075/gov.archives.arc.39075.mpeg",
+   "mono": true,
+   "crop": "720:360:0:60",
+   "credit": "Japan Surrenders (1945): Universal Newsreel / NARA 208-UN-168 (public domain, via Internet Archive)"
+  },
+  "japan": {
+   "url": "https://archive.org/download/NPC-4266/NPC-4266.mp4",
+   "mono": true,
+   "crop": "496:279:72:0",
+   "credit": "'Sea Battles off Hawaii and Malaya', Japanese film, captured: NARA NPC-4266 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "toguri": {
+   "file": "Toguri Radio Tokyo recreation 1945.mp3",
+   "url": "https://archive.org/details/ADC-5331",
+   "speaker": "Iva Toguri",
+   "date": "20 SEPTEMBER 1945",
+   "credit": "Iva Toguri re-creating her broadcast for US Army cameras, Tokyo, 20 September 1945: US Army Signal Corps / NARA 111-ADC-5331 (public domain, via Internet Archive)",
+   "text": "I left America in July of 1941 to visit a sick aunt, my mother's only living sister here in Japan.",
+   "excerpt": "10-170 s of the film's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "tr_14669",
+   "from": 32.0,
+   "to": 34.8,
+   "stamp": [
+    "SEPTEMBER",
+    "1945"
+   ],
+   "sfx": "ov/crowd_cheer"
+  }
+ ],
+ "tone": [
+  "CaptainCharlesCousensInUniform.jpg",
+  "Walter Winchell circa 1932.jpg",
+  "Iva Ikuko Toguri D'Aquino 04.jpg",
+  "Iva Ikuko Toguri D'Aquino 01.jpg"
+ ],
+ "whole": [
+  "Letter from Alexander M. Campbell, Assistant Attorney General, to Frank J. Hennessy, U.S. Attorney for the Northern... - NARA - 296668.jpg",
+  "Letter from Wayne Collins, attorney for the defense, to Tom DeWolfe, Special Assistant to the Attorney General, et al. - NARA - 296670.jpg",
+  "FBI file of Iva Ikuko Toguri D'Aquino.jpg"
+ ],
+ "thumb": {
+  "file": "Iva Ikuko Toguri D'Aquino 04.jpg"
+ },
+ "cover": {
+  "layout": "nickname",
+  "file": "Iva Ikuko Toguri D'Aquino 04.jpg",
+  "file2": "Correspondents interview \"Tokyo Rose\" Iva Toguri, American-born Japanese HD-SN-99-02967.jpg",
+  "grade": "tone",
+  "grade2": "tone",
+  "x": 0.5,
+  "y": 0.42,
+  "zoom": 1.0,
+  "sub": "AMERICAN-BORN, SHE WAS",
+  "key": "“TOKYO|ROSE”",
+  "words": "IVA TOGURI · GUILTY 1949",
+  "text": [
+   "TOKYO ROSE",
+   "GUILTY 1949"
+  ],
+  "note": "an American convicted for a name she never used",
+  "variants": [
+   {
+    "layout": "split",
+    "file": "Correspondents interview \"Tokyo Rose\" Iva Toguri, American-born Japanese HD-SN-99-02967.jpg",
+    "file2": "Iva Ikuko Toguri D'Aquino 04.jpg",
+    "grade": "tone",
+    "grade2": "mono",
+    "x": 0.38,
+    "y": 0.45,
+    "x2": 0.5,
+    "y2": 0.36,
+    "zoom2": 1.12,
+    "plates": "SEPTEMBER 1945|MARCH 1946",
+    "words": "TRAITOR?",
+    "key": "",
+    "sub": ""
+   },
+   {
+    "layout": "name",
+    "file": "Correspondents interview \"Tokyo Rose\" Iva Toguri, American-born Japanese HD-SN-99-02967.jpg",
+    "grade": "tone",
+    "x": 0.3,
+    "y": 0.45,
+    "flip": true,
+    "words": "TOKYO ROSE",
+    "years": "GUILTY 1949 · PARDONED 1977",
+    "key": "",
+    "sub": ""
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "tokyorose_name",
+   "chapter": 2,
+   "sentences": [
+    "The troops call the woman on Japanese radio Tokyo Rose.",
+    "But the woman America puts on trial never once used that name.",
+    "She called herself something else: Orphan Annie."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_truth",
+     "from": 40,
+     "to": 44
+    },
+    {
+     "s": 2,
+     "film": "tr_5331",
+     "from": 352,
+     "to": 356
+    },
+    {
+     "s": 3,
+     "film": "tr_9898",
+     "from": 12,
+     "to": 17
+    }
+   ],
+   "top": "SHE WAS NEVER|TOKYO ROSE",
+   "key": [
+    "TOKYO",
+    "ROSE"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "SHE CALLED HERSELF",
+    "hidden": "ORPHAN ANNIE"
+   },
+   "end": "WHO WAS SHE?",
+   "name": "Tokyo Rose Never Existed. This American Went to Prison for Her."
+  },
+  {
+   "id": "tokyorose_witnesses",
+   "chapter": 6,
+   "sentences": [
+    "Two witnesses help send an American woman to prison for treason.",
+    "Years later, a reporter finds them.",
+    "And they tell him the truth: the FBI coached them for two months."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_9898",
+     "from": 32,
+     "to": 36
+    },
+    {
+     "s": 2,
+     "film": "tr_14669",
+     "from": 228,
+     "to": 232
+    },
+    {
+     "s": 3,
+     "film": "tr_14669",
+     "from": 380,
+     "to": 385
+    }
+   ],
+   "top": "THE WITNESSES|AGAINST TOKYO ROSE",
+   "key": [
+    "TOKYO",
+    "ROSE"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "1977",
+    "line": "A PRESIDENT'S PARDON. WHY?"
+   },
+   "end": "WHAT DID THEY SAY?",
+   "name": "The Witnesses Against Tokyo Rose Lied. Here Is Why."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "people",
+   "sentences": [
+    "In September 1945, in Tokyo, American sailors crowd around a young woman they believe is Tokyo Rose.",
+    "For the Allied troops of the Pacific, Tokyo Rose is the voice of Japanese propaganda radio.",
+    "But this woman is Iva Toguri, an American born in Los Angeles, and she never once called herself Tokyo Rose.",
+    "Four years later, she is convicted of treason. So how does an American go to prison for a name she never used?",
+    "And it all begins with a trip to visit a sick aunt."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_14669",
+     "from": 36,
+     "to": 39,
+     "stamp": [
+      "TOKYO"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "tr_14669",
+     "from": 64,
+     "to": 67
+    },
+    {
+     "s": 2,
+     "film": "tr_truth",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "s": 2,
+     "film": "tr_truth",
+     "from": 60,
+     "to": 62.5
+    },
+    {
+     "s": 3,
+     "film": "tr_9898",
+     "from": 12,
+     "to": 16,
+     "name": "IVA TOGURI",
+     "role": "BORN IN LOS ANGELES, 4 JULY 1916"
+    },
+    {
+     "s": 4,
+     "file": "Iva Ikuko Toguri D'Aquino 04.jpg",
+     "zoom": 1.0,
+     "note": "TREASON"
+    },
+    {
+     "s": 4,
+     "film": "tr_5331",
+     "from": 560,
+     "to": 563
+    },
+    {
+     "s": 5,
+     "film": "tr_truth",
+     "from": 10.5,
+     "to": 14.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "toguri",
+      "from": 138.5,
+      "to": 147.6
+     },
+     "source": "IVA TOGURI · RE-CREATED FOR U.S. ARMY CAMERAS, TOKYO, 20 SEPTEMBER 1945",
+     "shots": [
+      {
+       "dur": 4.6,
+       "film": "tr_5331",
+       "from": 352,
+       "to": 356.6,
+       "source": "IVA TOGURI · RE-CREATED FOR U.S. ARMY CAMERAS, TOKYO, 20 SEPTEMBER 1945"
+      },
+      {
+       "dur": 4.5,
+       "film": "tr_5331",
+       "from": 600,
+       "to": 604.5,
+       "source": "IVA TOGURI · RE-CREATED FOR U.S. ARMY CAMERAS, TOKYO, 20 SEPTEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stranded",
+   "mode": "people",
+   "stamp": [
+    "LOS ANGELES"
+   ],
+   "sentences": [
+    "But on 5 July 1941, Iva Toguri sails from Los Angeles for Japan.",
+    "She is the daughter of Japanese immigrants, a former Girl Scout, raised as a Christian.",
+    "Her father, Jun Toguri, came to America in 1899, and her mother, Fumi, in 1913.",
+    "She has a degree in zoology from the University of California, and she wants to be a doctor.",
+    "She goes to visit family, and to care for an ailing aunt.",
+    "She has no passport, only a Certificate of Identification from the State Department.",
+    "In August, she applies for a passport, because she wants to go home.",
+    "Then comes Pearl Harbor.",
+    "In 1942, the State Department refuses to certify her citizenship, and she is stranded.",
+    "She cannot read Japanese, and she speaks it, as one account puts it, spottily.",
+    "Her parents in America are sent to internment camps in Arizona.",
+    "The Japanese government presses her to renounce her American citizenship.",
+    "She refuses.",
+    "So she is declared an enemy alien, and refused a war ration card.",
+    "She is harassed by her neighbours, and by the authorities.",
+    "To live, she works as a typist at a Japanese news agency, and then at Radio Tokyo."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_truth",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "s": 2,
+     "file": "Iva Ikuko Toguri D'Aquino 01.jpg",
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 3,
+     "film": "tr_truth",
+     "from": 20,
+     "to": 24
+    },
+    {
+     "s": 4,
+     "film": "tr_14669",
+     "from": 140,
+     "to": 144
+    },
+    {
+     "s": 5,
+     "film": "tr_ruins",
+     "from": 104,
+     "to": 108
+    },
+    {
+     "s": 6,
+     "file": "FBI file of Iva Ikuko Toguri D'Aquino.jpg",
+     "card": true
+    },
+    {
+     "s": 7,
+     "film": "tr_14669",
+     "from": 412,
+     "to": 416
+    },
+    {
+     "s": 8,
+     "film": "japan",
+     "from": 207,
+     "to": 210
+    },
+    {
+     "s": 8,
+     "film": "japan",
+     "from": 264,
+     "to": 267
+    },
+    {
+     "s": 9,
+     "film": "tr_14669",
+     "from": 440,
+     "to": 444
+    },
+    {
+     "s": 10,
+     "film": "tr_9898",
+     "from": 44,
+     "to": 48
+    },
+    {
+     "s": 11,
+     "film": "tr_truth",
+     "from": 92,
+     "to": 95
+    },
+    {
+     "s": 12,
+     "film": "japan",
+     "from": 444,
+     "to": 448
+    },
+    {
+     "s": 13,
+     "film": "tr_9898",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "s": 14,
+     "film": "tr_ruins",
+     "from": 144,
+     "to": 148
+    },
+    {
+     "s": 15,
+     "film": "tr_ruins",
+     "from": 248,
+     "to": 252
+    },
+    {
+     "s": 16,
+     "file": "Tokyo hoso kaikan.jpeg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5,
+     "note": "RADIO TOKYO"
+    },
+    {
+     "s": 16,
+     "film": "tr_5331",
+     "from": 20,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "title": "The Zero Hour",
+   "mode": "people",
+   "stamp": [
+    "NOVEMBER 1943"
+   ],
+   "sentences": [
+    "But in November 1943, Radio Tokyo chooses her to host part of a propaganda show, The Zero Hour.",
+    "Its producer is a prisoner of war, the Australian Major Charles Cousens, captured at the fall of Singapore.",
+    "He and an American captain, Wallace Ince, are forced to work on Japanese radio.",
+    "She already knows them: she has risked her life smuggling food into their prison camp.",
+    "She refuses to broadcast anything against America.",
+    "Cousens and Ince promise that their scripts will never make her say it.",
+    "They keep their word, and together they try to make a farce of the show.",
+    "She plays American music, performs in comedy sketches, and speaks on air for two or three minutes.",
+    "She calls her listeners my fellow orphans, and herself Ann, for Announcer, and later Orphan Annie, after the comic strip.",
+    "She earns 150 yen a month, about seven dollars, and uses some of it to feed prisoners.",
+    "She hosts about 340 broadcasts.",
+    "And at no time does she call herself Tokyo Rose.",
+    "That name is already in use by the summer of 1943, months before her first show.",
+    "It is what the troops call every woman on Japanese propaganda radio.",
+    "And one soldier will remember: lots of us thought she was on our side all along.",
+    "In April 1945, she marries Felipe D'Aquino, a Portuguese citizen she met at the station.",
+    "The Zero Hour is a seventy-five-minute show of skits, news reports and popular American music, made to demoralise Allied troops.",
+    "But Japanese propaganda officials have little feel for its nuance and double meanings.",
+    "In Sydney, the manager of Cousens' old radio station hears his voice on Japanese radio.",
+    "In a study made in 1968, most of the men who heard the show knew it was propaganda, and fewer than one in ten felt demoralised."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_5331",
+     "from": 8,
+     "to": 12
+    },
+    {
+     "s": 2,
+     "file": "CaptainCharlesCousensInUniform.jpg",
+     "zoom": 1.0,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "CHARLES COUSENS",
+     "role": "AUSTRALIAN MAJOR, PRISONER OF WAR"
+    },
+    {
+     "s": 3,
+     "film": "tr_5331",
+     "from": 272,
+     "to": 276
+    },
+    {
+     "s": 4,
+     "film": "tr_ruins",
+     "from": 320,
+     "to": 324
+    },
+    {
+     "s": 5,
+     "film": "tr_5331",
+     "from": 340,
+     "to": 344
+    },
+    {
+     "s": 6,
+     "film": "tr_5331",
+     "from": 284,
+     "to": 288
+    },
+    {
+     "s": 7,
+     "film": "tr_5331",
+     "from": 100,
+     "to": 104
+    },
+    {
+     "s": 8,
+     "film": "tr_5331",
+     "from": 372,
+     "to": 376
+    },
+    {
+     "s": 9,
+     "film": "tr_5331",
+     "from": 420,
+     "to": 424
+    },
+    {
+     "s": 10,
+     "film": "tr_5331",
+     "from": 448,
+     "to": 452,
+     "note": "150 YEN A MONTH"
+    },
+    {
+     "s": 11,
+     "film": "tr_5331",
+     "from": 140,
+     "to": 144
+    },
+    {
+     "s": 12,
+     "film": "tr_5331",
+     "from": 480,
+     "to": 484
+    },
+    {
+     "s": 13,
+     "film": "tr_truth",
+     "from": 76,
+     "to": 80
+    },
+    {
+     "s": 14,
+     "film": "tr_truth",
+     "from": 100,
+     "to": 104
+    },
+    {
+     "s": 15,
+     "film": "tr_truth",
+     "from": 140,
+     "to": 144
+    },
+    {
+     "s": 16,
+     "film": "tr_14669",
+     "from": 508,
+     "to": 512
+    },
+    {
+     "s": 17,
+     "film": "tr_5331",
+     "from": 40,
+     "to": 44
+    },
+    {
+     "s": 18,
+     "film": "tr_5331",
+     "from": 310,
+     "to": 314
+    },
+    {
+     "s": 19,
+     "file": "CaptainCharlesCousensInUniform.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 20,
+     "film": "tr_truth",
+     "from": 172,
+     "to": 176
+    }
+   ],
+   "beats": [
+    {
+     "after": 19,
+     "quote": {
+      "text": "If it is Cousens, he is clearly letting us know that he is being compelled to say these things.",
+      "name": "HAROLD HORNER",
+      "role": "MANAGER, RADIO 2GB, SYDNEY"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "tr_5331",
+       "from": 276,
+       "to": 280.5
+      },
+      {
+       "dur": 4.5,
+       "film": "tr_5331",
+       "from": 316,
+       "to": 320.5
+      }
+     ]
+    },
+    {
+     "after": 9,
+     "audio": {
+      "src": "toguri",
+      "from": 7.5,
+      "to": 13.0
+     },
+     "source": "IVA TOGURI · 'ORPHAN ANN OF RADIO TOKYO' · RE-CREATED FOR U.S. ARMY CAMERAS, 1945",
+     "shots": [
+      {
+       "dur": 5.5,
+       "film": "tr_5331",
+       "from": 396,
+       "to": 401.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Interview",
+   "mode": "people",
+   "stamp": [
+    "1945"
+   ],
+   "sentences": [
+    "But in 1945, after Japan's surrender, two American reporters come looking for Tokyo Rose.",
+    "Harry Brundidge of Cosmopolitan magazine and Clark Lee of the International News Service offer two thousand dollars for an exclusive interview.",
+    "In occupied Japan, that is a year's wages.",
+    "She needs the money, and she still wants to go home, so she says yes.",
+    "Instead, she is arrested.",
+    "Brundidge never pays, and tries to sell his transcript of the interview as her confession.",
+    "She spends a year in prison.",
+    "Neither the FBI nor General MacArthur's staff finds any evidence that she helped Japan.",
+    "The prisoners of war who wrote her scripts say she did nothing wrong.",
+    "Justice Department officials agree that her broadcasts were innocuous, and she is released.",
+    "She asks to return to America, to have her child born on American soil.",
+    "But the radio star Walter Winchell and the American Legion lobby relentlessly for a trial.",
+    "Her baby is born in Japan, and dies shortly after.",
+    "Then the U.S. military arrests her again.",
+    "On 25 September 1948, she is brought to San Francisco to stand trial.",
+    "Behind it is an FBI investigation of some five years.",
+    "It interviews hundreds of veterans of the South Pacific, and turns up recordings of her broadcasts."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "surr",
+     "from": 60,
+     "to": 64
+    },
+    {
+     "s": 2,
+     "file": "Correspondents interview \"Tokyo Rose\" Iva Toguri, American-born Japanese HD-SN-99-02967.jpg",
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "s": 3,
+     "film": "tr_ruins",
+     "from": 268,
+     "to": 272
+    },
+    {
+     "s": 4,
+     "film": "tr_14669",
+     "from": 160,
+     "to": 164
+    },
+    {
+     "s": 5,
+     "file": "Iva Ikuko Toguri D'Aquino 04.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "file": "Correspondents interview \"Tokyo Rose.\" Iva Toguri, American-born Japanese. - NARA - 520994.tif",
+     "zoom": 1.4,
+     "x": 0.4,
+     "y": 0.55
+    },
+    {
+     "s": 7,
+     "file": "Sugamo Prison.JPG",
+     "zoom": 1.0
+    },
+    {
+     "s": 8,
+     "file": "Sugamo-Prison-Tokyo-1949.png",
+     "zoom": 1.1
+    },
+    {
+     "s": 9,
+     "film": "tr_5331",
+     "from": 300,
+     "to": 304
+    },
+    {
+     "s": 10,
+     "film": "tr_14669",
+     "from": 480,
+     "to": 484
+    },
+    {
+     "s": 11,
+     "film": "tr_9898",
+     "from": 24,
+     "to": 28
+    },
+    {
+     "s": 12,
+     "file": "Walter Winchell circa 1932.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5,
+     "name": "WALTER WINCHELL",
+     "role": "COLUMNIST AND RADIO HOST"
+    },
+    {
+     "s": 13,
+     "film": "tr_ruins",
+     "from": 230,
+     "to": 234
+    },
+    {
+     "s": 14,
+     "file": "Iva Ikuko Toguri D'Aquino 01.jpg",
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 15,
+     "film": "tr_truth",
+     "from": 16,
+     "to": 20
+    },
+    {
+     "s": 16,
+     "file": "FBI file of Iva Ikuko Toguri D'Aquino.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 17,
+     "film": "tr_truth",
+     "from": 116,
+     "to": 120
+    }
+   ]
+  },
+  {
+   "title": "The Trial",
+   "mode": "people",
+   "stamp": [
+    "SAN FRANCISCO"
+   ],
+   "sentences": [
+    "But on 5 July 1949, in San Francisco, the United States puts her on trial for treason.",
+    "The charge is adhering to, and giving aid and comfort to, the Imperial Government of Japan.",
+    "The indictment lists eight overt acts of treason.",
+    "Even that indictment was hard to get.",
+    "The prosecutor, Tom DeWolfe, complains that he had to make a fourth of July speech to the grand jury to obtain it.",
+    "Then a government witness, Hiromu Yagi, admits that his grand jury testimony was perjured.",
+    "Neither he nor the reporter Brundidge testifies at the trial, and Brundidge is never prosecuted.",
+    "The grand jurors had been skeptical of the government's case from the start.",
+    "Her lawyer is Wayne Collins, a champion of Japanese-American rights.",
+    "One defence witness is Charles Cousens, who was himself acquitted of treason in Australia.",
+    "It is the costliest and longest trial in American history at the time.",
+    "On 29 September 1949, the jury finds her guilty, on just one count.",
+    "A single act, on a day nobody can name.",
+    "Her lawyer, Wayne Collins, has three words for the verdict.",
+    "She is fined ten thousand dollars, given ten years in prison, and stripped of her citizenship.",
+    "In the press, the San Francisco Chronicle calls Tokyo Rose the Mata Hari of radio.",
+    "And Iva Toguri becomes the seventh person in U.S. history to be convicted of treason."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Letter from Alexander M. Campbell, Assistant Attorney General, to Frank J. Hennessy, U.S. Attorney for the Northern... - NARA - 296668.jpg",
+     "card": true
+    },
+    {
+     "s": 2,
+     "file": "FBI file of Iva Ikuko Toguri D'Aquino.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 3,
+     "film": "tr_14669",
+     "from": 520,
+     "to": 524,
+     "note": "8 OVERT ACTS"
+    },
+    {
+     "s": 4,
+     "file": "Letter from Wayne Collins, attorney for the defense, to Tom DeWolfe, Special Assistant to the Attorney General, et al. - NARA - 296670.jpg",
+     "card": true
+    },
+    {
+     "s": 5,
+     "film": "tr_14669",
+     "from": 300,
+     "to": 304
+    },
+    {
+     "s": 6,
+     "film": "tr_14669",
+     "from": 340,
+     "to": 344
+    },
+    {
+     "s": 7,
+     "film": "tr_5331",
+     "from": 600,
+     "to": 604
+    },
+    {
+     "s": 8,
+     "film": "tr_14669",
+     "from": 100,
+     "to": 104
+    },
+    {
+     "s": 9,
+     "film": "tr_14669",
+     "from": 548,
+     "to": 552,
+     "name": "WAYNE COLLINS",
+     "role": "HER DEFENCE LAWYER"
+    },
+    {
+     "s": 10,
+     "file": "CaptainCharlesCousensInUniform.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 11,
+     "film": "tr_14669",
+     "from": 452,
+     "to": 456
+    },
+    {
+     "s": 12,
+     "film": "tr_9898",
+     "from": 32,
+     "to": 36,
+     "stamp": [
+      "GUILTY"
+     ]
+    },
+    {
+     "s": 13,
+     "film": "tr_5331",
+     "from": 620,
+     "to": 624
+    },
+    {
+     "s": 14,
+     "film": "tr_5331",
+     "from": 576,
+     "to": 579
+    },
+    {
+     "s": 15,
+     "film": "tr_9898",
+     "from": 64,
+     "to": 68,
+     "note": "10 YEARS"
+    },
+    {
+     "s": 16,
+     "file": "Correspondents interview \"Tokyo Rose.\" Iva Toguri, American-born Japanese. - NARA - 520994.tif",
+     "zoom": 1.0
+    },
+    {
+     "s": 17,
+     "film": "tr_5331",
+     "from": 612,
+     "to": 616
+    }
+   ],
+   "beats": [
+    {
+     "after": 12,
+     "quote": {
+      "text": "That on a day during October, 1944, the exact date being to the Grand Jurors unknown, said defendant, at Tokyo, Japan, in a broadcasting studio of The Broadcasting Corporation of Japan, did speak into a microphone concerning the loss of ships.",
+      "name": "COUNT VI",
+      "role": "THE ONE COUNT OF EIGHT SHE WAS FOUND GUILTY OF"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "tr_5331",
+       "from": 360,
+       "to": 365
+      },
+      {
+       "dur": 5,
+       "film": "tr_5331",
+       "from": 430,
+       "to": 435
+      },
+      {
+       "dur": 4,
+       "film": "tr_5331",
+       "from": 470,
+       "to": 474
+      }
+     ]
+    },
+    {
+     "after": 14,
+     "quote": {
+      "text": "Guilty without evidence",
+      "name": "WAYNE COLLINS",
+      "role": "HER LAWYER, ON THE VERDICT"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "film": "tr_9898",
+       "from": 8,
+       "to": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Alderson",
+   "mode": "people",
+   "stamp": [
+    "WEST VIRGINIA"
+   ],
+   "sentences": [
+    "But the verdict is not the end: she is sent to the Federal Reformatory for Women at Alderson, West Virginia.",
+    "She serves six years and two months.",
+    "On 28 January 1956, she is paroled, and moves to Chicago.",
+    "She works in her family's Japanese marketplace.",
+    "Her husband Felipe is repeatedly denied admission into the United States.",
+    "In 1980, she reluctantly divorces him.",
+    "Meanwhile, in 1946, an American studio had made a film called Tokyo Rose, a heavily fictionalized villain who looked like her.",
+    "For years, that is the Tokyo Rose most Americans remember.",
+    "Charles Cousens, the prisoner who wrote her scripts, is back at his Sydney radio station by 1947.",
+    "And the family store in Chicago stays open for 65 years, until 2013."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Sugamo-Prison-Tokyo-1949.png",
+     "zoom": 1.4,
+     "x": 0.6,
+     "y": 0.5
+    },
+    {
+     "s": 2,
+     "film": "tr_14669",
+     "from": 424,
+     "to": 428,
+     "note": "6 YEARS"
+    },
+    {
+     "s": 3,
+     "film": "tr_truth",
+     "from": 200,
+     "to": 204
+    },
+    {
+     "s": 4,
+     "film": "tr_14669",
+     "from": 560,
+     "to": 564
+    },
+    {
+     "s": 5,
+     "film": "tr_14669",
+     "from": 192,
+     "to": 196
+    },
+    {
+     "s": 6,
+     "film": "tr_5331",
+     "from": 630,
+     "to": 634
+    },
+    {
+     "s": 7,
+     "film": "tr_truth",
+     "from": 212,
+     "to": 216
+    },
+    {
+     "s": 8,
+     "film": "tr_truth",
+     "from": 128,
+     "to": 132
+    },
+    {
+     "s": 9,
+     "file": "CaptainCharlesCousensInUniform.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 10,
+     "film": "tr_ruins",
+     "from": 336,
+     "to": 340
+    }
+   ]
+  },
+  {
+   "title": "The Witnesses",
+   "mode": "people",
+   "stamp": [
+    "CHICAGO"
+   ],
+   "sentences": [
+    "But in 1976, a Chicago Tribune reporter, Ron Yates, tracks down the two key witnesses of her trial.",
+    "Kenkichi Oki and George Mitsushio gave the most damaging testimony against her.",
+    "Now they say they lied.",
+    "They say the FBI and the U.S. occupation police coached them for over two months on what to say on the stand.",
+    "And that they were threatened with treason trials themselves if they did not cooperate.",
+    "Then Morley Safer tells the story on 60 Minutes, years after Bill Kurtis first told it on CBS in 1969.",
+    "Both houses of the California legislature vote unanimously to support a pardon.",
+    "So do the Japanese American Citizens League, and Senator S. I. Hayakawa.",
+    "On 19 January 1977, his last full day in office, President Gerald Ford grants her a full and unconditional pardon.",
+    "It restores her American citizenship.",
+    "It is the first full and unconditional presidential pardon ever granted in a treason conviction.",
+    "The pardon is based on the witnesses' confessions, and on the earlier problems with the indictment, the trial and the conviction."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_14669",
+     "from": 0,
+     "to": 4
+    },
+    {
+     "s": 2,
+     "film": "tr_14669",
+     "from": 228,
+     "to": 232
+    },
+    {
+     "s": 3,
+     "film": "tr_14669",
+     "from": 252,
+     "to": 255
+    },
+    {
+     "s": 4,
+     "file": "Correspondents interview \"Tokyo Rose\" Iva Toguri, American-born Japanese HD-SN-99-02967.jpg",
+     "zoom": 1.6,
+     "x": 0.35,
+     "y": 0.55,
+     "note": "2 MONTHS"
+    },
+    {
+     "s": 5,
+     "film": "tr_14669",
+     "from": 380,
+     "to": 384
+    },
+    {
+     "s": 6,
+     "film": "tr_9898",
+     "from": 40,
+     "to": 44
+    },
+    {
+     "s": 7,
+     "film": "tr_14669",
+     "from": 260,
+     "to": 264
+    },
+    {
+     "s": 8,
+     "film": "tr_truth",
+     "from": 116,
+     "to": 120
+    },
+    {
+     "s": 9,
+     "file": "Official portrait of President Gerald R. Ford (February 25, 1976).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "GERALD R. FORD",
+     "role": "PRESIDENT OF THE UNITED STATES"
+    },
+    {
+     "s": 10,
+     "film": "tr_9898",
+     "from": 20,
+     "to": 24
+    },
+    {
+     "s": 11,
+     "file": "Official portrait of President Gerald R. Ford (February 25, 1976).jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 12,
+     "file": "Letter from Alexander M. Campbell, Assistant Attorney General, to Frank J. Hennessy, U.S. Attorney for the Northern... - NARA - 296668.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.35
+    }
+   ]
+  },
+  {
+   "title": "Orphan Ann",
+   "mode": "people",
+   "stamp": [
+    "2006"
+   ],
+   "sentences": [
+    "But the last word belongs to the veterans: in January 2006, the World War II Veterans Committee gives her its citizenship award.",
+    "One biographer says it was the most memorable day of her life.",
+    "On 26 September 2006, she dies in Chicago, at the age of 90.",
+    "The FBI now calls Tokyo Rose mythical.",
+    "She is buried at Montrose Cemetery, in Chicago.",
+    "There was never one Tokyo Rose on the radio.",
+    "There was only an American who would not give up her citizenship, and lost it for a sentence nobody could date."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tr_14669",
+     "from": 516,
+     "to": 520
+    },
+    {
+     "s": 2,
+     "film": "tr_9898",
+     "from": 48,
+     "to": 52
+    },
+    {
+     "s": 3,
+     "film": "tr_5331",
+     "from": 608,
+     "to": 612
+    },
+    {
+     "s": 4,
+     "film": "tr_truth",
+     "from": 204,
+     "to": 207
+    },
+    {
+     "s": 5,
+     "film": "tr_14669",
+     "from": 566,
+     "to": 569
+    },
+    {
+     "s": 6,
+     "film": "tr_5331",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "s": 7,
+     "film": "tr_5331",
+     "from": 552,
+     "to": 556
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "quote": {
+      "text": "her indomitable spirit, love of country, and the example of courage she has given her fellow Americans",
+      "name": "WORLD WAR II VETERANS COMMITTEE",
+      "role": "CITIZENSHIP AWARD, 15 JANUARY 2006"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "tr_14669",
+       "from": 536,
+       "to": 540.5
+      },
+      {
+       "dur": 4,
+       "film": "tr_9898",
+       "from": 28,
+       "to": 32
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
