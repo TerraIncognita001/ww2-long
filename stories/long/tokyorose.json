@@ -809,13 +809,6 @@
      "to": 20
     },
     {
-     "s": 16,
-     "file": "FBI file of Iva Ikuko Toguri D'Aquino.jpg",
-     "zoom": 1.5,
-     "x": 0.5,
-     "y": 0.3
-    },
-    {
      "s": 17,
      "film": "tr_truth",
      "from": 116,
@@ -904,13 +897,6 @@
      "to": 552,
      "name": "WAYNE COLLINS",
      "role": "HER DEFENCE LAWYER"
-    },
-    {
-     "s": 10,
-     "file": "CaptainCharlesCousensInUniform.jpg",
-     "zoom": 1.2,
-     "x": 0.5,
-     "y": 0.4
     },
     {
      "s": 11,
@@ -1073,11 +1059,6 @@
      "film": "tr_truth",
      "from": 128,
      "to": 132
-    },
-    {
-     "s": 9,
-     "file": "CaptainCharlesCousensInUniform.jpg",
-     "zoom": 1.0
     },
     {
      "s": 10,

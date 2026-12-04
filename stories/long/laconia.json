@@ -394,8 +394,9 @@
     },
     {
      "s": 5,
-     "file": "RMS Laconia.jpg",
-     "zoom": 1.0
+     "film": "convoy42",
+     "from": 184.5,
+     "to": 187.5
     }
    ],
    "beats": [
@@ -847,8 +848,9 @@
     },
     {
      "s": 8,
-     "file": "U-156 37-35 Laconia 1942 09 15.jpg",
-     "zoom": 1.0,
+     "film": "lc_628",
+     "from": 36,
+     "to": 39,
      "note": "NEARLY 200 SURVIVORS"
     },
     {
@@ -1293,11 +1295,6 @@
     },
     {
      "s": 15,
-     "file": "Cappellini.jpg",
-     "zoom": 1.0
-    },
-    {
-     "s": 15,
      "film": "lc_630",
      "from": 528,
      "to": 532
@@ -1702,8 +1699,9 @@
     },
     {
      "s": 9,
-     "file": "U-156 37-35 Laconia 1942 09 15.jpg",
-     "zoom": 1.0
+     "film": "lc_628",
+     "from": 23.5,
+     "to": 26.5
     },
     {
      "s": 10,

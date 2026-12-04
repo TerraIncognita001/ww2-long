@@ -52,6 +52,11 @@ EXPL = "Explorer 1 conference 1958.jpg"
 WVB60 = "Wernher von Braun 1960.jpg"
 RASTEN = BA + "Bild 101III-Reprich-012-08, Wolfschanze, Hitler, Ley, Porsche und Göring.jpg"
 CHURCH = "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg"
+PEEN41 = BA + "Bild 146-1978-Anh.024-03, Peenemünde, Dornberger, Olbricht, Brandt, v. Braun.jpg"
+PEEN41B = BA + "Bild 146-1978-Anh.030-02, Peenemünde, Dornberger, Olbricht, Brandt, v. Braun.jpg"
+LEEB = BA + "Bild 146-1978-Anh.024-02, Peenemünde, Leeb, Todt, Lübke, Dornberger.jpg"
+REUTTE = "Wernher and Magnus von Braun in Reutte, Tirol.jpeg"
+HU_BLISS = "The Career of the German Rocket Scientist, Wernher Von Braun, c 1930 - 1946 HU33894.jpg"
 
 UN_SRC = "UNITED NEWS · SEPTEMBER 1944 · 'THE BATTLE OF LONDON IS OVER.'"
 UNI_SRC = "UNIVERSAL NEWSREEL · WHITE SANDS, NOVEMBER 1946"
@@ -129,12 +134,12 @@ C = [
   "shots": [
    film(1, "v2_peen", 296.5, 2.5),
    pic(1, P_START2, zoom=1.0),
-   pic(2, P_GROUP, zoom=1.6, x=0.55, y=0.25),
+   pic(2, PEEN41, zoom=1.5, x=0.6, y=0.35),
    film(3, "v2_hsw", 388, 4),
-   pic(4, P_SURR, zoom=1.5, x=0.75, y=0.3, name="WALTER DORNBERGER", role="ARTILLERY CAPTAIN, GERMAN ARMY"),
+   pic(4, LEEB, zoom=1.1, x=0.6, y=0.4),
    film(5, "v2_hsw", 400, 4),
    film(6, "v2_hsw", 404, 4),
-   pic(7, P_WORK, zoom=1.15, trim=[0, 0, 0, 0.07]),
+   film(7, "v2_peen", 308, 4),
    film(8, "v2_hsw", 120, 4, stamp=["PEENEMÜNDE"]),
    film(8, "v2_hsw", 140, 3),
    film(9, "v2_hsw", 148, 4),
@@ -163,12 +168,12 @@ C = [
    pic(3, P_PATH, zoom=1.15, x=0.45, y=0.45),
    film(4, "v2_hsw", 408, 4),
    pic(5, RASTEN, zoom=1.2, x=0.3, y=0.4),
-   pic(6, P_SURR, zoom=1.0),
+   film(6, "v2_peen", 64, 3),
    film(7, "v2_peen", 78, 3),
    film(7, "v2_peen", 87, 3, sfx="explosion_far"),
    film(7, "v2_peen", 92, 3),
    film(8, "v2_hsw", 412, 3),
-   pic(9, P_GROUP, zoom=1.2, x=0.5, y=0.3),
+   pic(9, PEEN41B, zoom=1.3, x=0.5, y=0.35),
    film(10, "v2_peen", 236, 3.5),
    film(10, "v2_peen", 240, 3, note="V-2")],
   "beats": [
@@ -209,7 +214,7 @@ C = [
    film(11, "v2_peen", 508, 4),
    film(11, "v2_peen", 519, 3, sfx="explosion_far"),
    film(12, "v2_hsw", 344, 4),
-   pic(12, P_TUNNEL, zoom=1.1)],
+   film(12, "v2_hsw", 120, 3)],
   "beats": [
    quote(9, "We … climbed on to the roofs … and painted black and white lines to simulate charred beams.",
          "SIEGFRIED WINTER", "PEENEMÜNDE SCIENTIST", (4.5, "v2_hsw", 140), (4.5, P_TS7B, 0)),
@@ -325,13 +330,13 @@ C = [
   "shots": [
    film(1, "v2_un44", 308, 4),
    film(1, "v2_hsw", 152, 3),
-   pic(2, P_GROUP, zoom=1.0),
+   pic(2, PEEN41B, zoom=1.0),
    film(2, "v2_adc", 96, 4),
    pic(3, P_SURR, zoom=1.6, x=0.6, y=0.35),
-   pic(4, P_GROUP, zoom=1.7, x=0.5, y=0.3),
+   pic(4, REUTTE, zoom=1.3, x=0.75, y=0.4),
    film(5, "v2_hsw", 404, 4),
    film(6, "v2_hsw", 400, 4),
-   pic(7, P_SURR, zoom=1.2, x=0.5, y=0.4, name="MAGNUS VON BRAUN", role="WERNHER'S YOUNGER BROTHER"),
+   pic(7, REUTTE, zoom=1.5, x=0.15, y=0.35, name="MAGNUS VON BRAUN", role="WERNHER'S YOUNGER BROTHER"),
    film(8, "v2_un44", 312, 4),
    film(9, "v2_un44", 316, 3),
    film(10, "v2_adc", 20, 4),
@@ -362,7 +367,7 @@ C = [
    film(3, "v2_hsw", 344, 3),
    pic(4, P_BLISS, zoom=1.0, note="1,600 GERMANS"),
    film(4, "v2_adc", 248, 4),
-   pic(5, P_BLISS, zoom=1.8, x=0.5, y=0.45),
+   pic(5, HU_BLISS, zoom=1.0),
    film(6, "v2_adc", 272, 4),
    film(7, "v2_adc", 260, 4),
    film(8, "v2_adc", 268, 4),
@@ -397,7 +402,7 @@ C = [
    pic(5, APOLLO, zoom=1.0, stamp=["16 JULY 1969"]),
    pic(6, SIC, zoom=1.5, x=0.5, y=0.75),
    pic(7, EXPL, zoom=1.6, x=0.8, y=0.4),
-   pic(8, P_GROUP, zoom=1.3, x=0.5, y=0.3),
+   pic(8, P_SURR, zoom=1.3, x=0.55, y=0.35),
    film(9, "v2_ws46", 58, 3),
    film(10, "v2_peen", 288, 4),
    film(10, "v2_peen", 300, 3)],
@@ -424,7 +429,7 @@ C[3]["shots"].append(film(14, "v2_peen", 44, 4, note="SPACE"))
 insert(4, 10, [pic(10, P_TUNNEL, zoom=1.7, x=0.5, y=0.45, note="250 A DAY")])
 insert(5, 7, [film(7, "v2_hsw", 496.5, 3)])
 insert(6, 9, [film(9, "v2_hsw", 368, 3), film(10, "v2_hsw", 456, 3)], n=2)
-insert(7, 5, [pic(5, P_TRANS, zoom=1.3, x=0.6, y=0.5)])
+insert(7, 5, [film(5, "v2_peen", 314, 3)])
 insert(8, 5, [film(5, "v2_adc", 312, 4)])
 C[8]["shots"] += [film(11, "v2_ws46", 52, 3), film(11, "v2_ws46", 57, 3)]
 insert(9, 7, [film(7, "v2_ws46", 74, 3)])
@@ -480,7 +485,7 @@ STORY = {
             "excerpt": "69-80 s of 1946-11-21_White_Sands_NM_V-2_rocket.mp4"}},
  "pre": [{"dur": 2.8, "film": "v2_peen", "from": 288.5, "to": 291.3, "stamp": ["8 SEPTEMBER", "1944"], "sfx": "explosion_far"}],
  "whole": [KAMMLER, P_TS7B, P_LAUNCH],
- "tone": [P_GROUP, P_SURR, KAMMLER, CHURCH, RASTEN],
+ "tone": [P_GROUP, P_SURR, KAMMLER, CHURCH, RASTEN, PEEN41, PEEN41B, LEEB, REUTTE],
  "trims": {P_IWM: [0, 0, 0.06, 0.06]},
  "thumb": {"file": P_LAUNCH},
  "cover": {"file": P_PATH, "x": 0.62, "y": 0.5, "zoom": 1.0, "color": False,

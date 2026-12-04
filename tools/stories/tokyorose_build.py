@@ -190,7 +190,6 @@ C = [
    film(13, "tr_ruins", 230, 4),
    pic(14, COAT, zoom=1.25, x=0.5, y=0.35),
    film(15, "tr_truth", 16, 4),
-   pic(16, FBI, zoom=1.5, x=0.5, y=0.3),
    film(17, "tr_truth", 116, 4)]},
 
  {"title": "The Trial", "mode": "people", "stamp": ["SAN FRANCISCO"], "sentences": [
@@ -221,7 +220,6 @@ C = [
    film(7, "tr_5331", 600, 4),
    film(8, "tr_14669", 100, 4),
    film(9, "tr_14669", 548, 4, name="WAYNE COLLINS", role="HER DEFENCE LAWYER"),
-   pic(10, COUSENS, zoom=1.2, x=0.5, y=0.4),
    film(11, "tr_14669", 452, 4),
    film(12, "tr_9898", 32, 4, stamp=["GUILTY"]),
    film(13, "tr_5331", 620, 4),
@@ -254,7 +252,6 @@ C = [
    film(6, "tr_5331", 630, 4),
    film(7, "tr_truth", 212, 4),
    film(8, "tr_truth", 128, 4),
-   pic(9, COUSENS, zoom=1.0),
    film(10, "tr_ruins", 336, 4)]},
 
  {"title": "The Witnesses", "mode": "people", "stamp": ["CHICAGO"], "sentences": [
