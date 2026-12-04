@@ -566,11 +566,7 @@
    "words": 1449,
    "tts": null,
    "release": "2026-11-27T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-11-27T21:00:00Z",
-    "q": "Should the Allies have kept the U-boats as museums and memorials, or was sinking them right?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "KKPUBX3ROzw",
@@ -602,11 +598,7 @@
    "words": 1429,
    "tts": "edge",
    "release": "2026-11-28T02:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-11-28T02:00:00Z",
-    "q": "The CIA and West Germany knew where Eichmann was and did nothing. Should they have been held to account?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "ZigMuavfzbc",
@@ -638,11 +630,7 @@
    "words": 1698,
    "tts": "edge",
    "release": "2026-11-28T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-11-28T21:00:00Z",
-    "q": "Was the Tiger the best tank of the war, or a waste of Germany's steel and fuel?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "BM80OtKdgx4",
@@ -663,6 +651,42 @@
    "title": "Why Porsche Lost the Tiger Tank",
    "seconds": 13.3,
    "publish_at": "2026-11-29T00:00:00Z"
+  },
+  {
+   "id": "w1Q3EAAb4Q0",
+   "date": "2026-12-04",
+   "format": "long",
+   "title": "The U-Boat Captain Who Rescued the People He Sank: The Laconia Incident",
+   "topic": "Laconia incident",
+   "seconds": 684.8,
+   "words": 1471,
+   "tts": "edge",
+   "release": "2026-12-04T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-04T21:00:00Z",
+    "q": "Was the Laconia Order a war crime, or the only answer to the bombing of a rescue?"
+   }
+  },
+  {
+   "id": "4SpFMdl5Ogs",
+   "date": "2026-12-04",
+   "format": "short",
+   "promo": true,
+   "long": "w1Q3EAAb4Q0",
+   "title": "A U-boat Rescued 400 Survivors. Then America Bombed It. (Laconia, 1942)",
+   "seconds": 11.9,
+   "publish_at": "2026-12-04T21:30:00Z"
+  },
+  {
+   "id": "6N-kzpb_Ii0",
+   "date": "2026-12-04",
+   "format": "short",
+   "promo": true,
+   "long": "w1Q3EAAb4Q0",
+   "title": "68 People, One Lifeboat, 27 Days: The Laconia Survivors",
+   "seconds": 11.2,
+   "publish_at": "2026-12-05T00:00:00Z"
   }
  ],
  "metrics": {},
