@@ -426,7 +426,7 @@ def insert(k, at, shots, n=1):
 insert(1, 3, [film(3, "v2_peen", 300, 3)])
 insert(3, 4, [film(4, "v2_hsw", 128.5, 3)])
 C[3]["shots"].append(film(14, "v2_peen", 44, 4, note="SPACE"))
-insert(4, 10, [pic(10, P_TUNNEL, zoom=1.7, x=0.5, y=0.45, note="250 A DAY")])
+insert(4, 10, [film(10, "v2_hsw", 400, 3, note="250 A DAY")])
 insert(5, 7, [film(7, "v2_hsw", 496.5, 3)])
 insert(6, 9, [film(9, "v2_hsw", 368, 3), film(10, "v2_hsw", 456, 3)], n=2)
 insert(7, 5, [film(5, "v2_peen", 314, 3)])
@@ -504,9 +504,9 @@ STORY = {
    "sentences": ["The world's first ballistic missile is built inside a mountain.",
                  "The workers are prisoners of a concentration camp.",
                  "And the cost is counted in lives: more die building it than it ever kills."],
-   "shots": [pic(1, P_TUNNEL, zoom=1.2), pic(2, P_DORA, zoom=1.2), film(3, "v2_hsw", 340, 5)],
+   "shots": [film(1, "v2_hsw", 392, 4), pic(2, P_DORA, zoom=1.2), film(3, "v2_hsw", 340, 5)],
    "top": "THE V-2'S|HIDDEN COST", "key": ["V-2'S"],
-   "cta": {"kind": "number", "big": "20,000", "line": "DEAD IN THE TUNNELS. WHO BUILT IT?"}, "end": "WHO BUILT IT?",
+   "cta": {"kind": "number", "big": "20,000", "line": "DEAD IN THE TUNNELS. WHY?"}, "end": "WHO BUILT IT?",
    "name": "The V-2 Rocket Killed More People in Its Factory Than in London"}],
  "chapters": C,
 }

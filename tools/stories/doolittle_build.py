@@ -40,6 +40,7 @@ ENROUTE = "Hornet CV8 en route to Japan.jpg"
 FDR = "FDR 1944 Color Portrait.jpg"
 FDR_WAR = "FDR addressing Congress on the Declaration of War, December 8, 1941.jpg"
 YAMA = "Admiral_Isoroku_Yamamoto.jpg"
+BADU = "《浙江五萬分一地形圖》 八都鎮(日製編稿圖).jpg"
 
 FDR_SRC = "PRESIDENT ROOSEVELT · FIRESIDE CHAT, 28 APRIL 1942"
 RAID_SRC = "A DOOLITTLE RAIDER · 'I WAS THERE', ARMY-NAVY SCREEN MAGAZINE, 1943"
@@ -50,6 +51,15 @@ M_ROUTE = {"places": [{"label": "HORNET", "lat": 35.0, "lon": 154.0, "side": "bl
                       {"label": "ZHUZHOU", "lat": 27.83, "lon": 113.15, "side": "blue"},
                       {"label": "VLADIVOSTOK", "lat": 43.12, "lon": 131.89, "side": "red"}],
            "routes": [[0, 1, "blue", 0.1], [1, 2, "blue", 0.2]], "pad": 4}
+
+M_ZJ = {"places": [{"label": "HANGZHOU", "lat": 30.27, "lon": 120.15, "side": "red"},
+                   {"label": "JINHUA", "lat": 29.08, "lon": 119.65, "side": "red"},
+                   {"label": "QUZHOU", "lat": 28.97, "lon": 118.87, "side": "blue"},
+                   {"label": "NANCHANG", "lat": 28.68, "lon": 115.86, "side": "red"},
+                   {"label": "NANCHENG", "lat": 27.55, "lon": 116.64, "side": "blue"}],
+        "routes": [[0, 1, "red", 0.1], [1, 2, "red", 0.0], [3, 4, "red", 0.15]], "pad": 2}
+M_ZJ2 = {"places": [{"label": "QUZHOU", "lat": 28.97, "lon": 118.87, "side": "blue"},
+                    {"label": "YIHUANG", "lat": 27.55, "lon": 116.22, "side": "blue"}], "routes": [], "pad": 1.5}
 
 
 def film(s, key, x, n=4, **k):
@@ -116,8 +126,8 @@ C = [
    pic(1, FDR, zoom=1.15, x=0.5, y=0.3),
    pic(2, FDR_WAR, zoom=1.4, x=0.5, y=0.35, name="FRANKLIN D. ROOSEVELT", role="PRESIDENT OF THE UNITED STATES"),
    film(3, "dr_un43", 296, 3),
-   film(4, "dr_895", 0, 4),
-   film(5, "dr_893", 96, 4),
+   film(4, "dr_895", 3, 4),
+   film(5, "dr_893", 98.5, 3.5),
    film(6, "dr_un43", 303, 3.5),
    film(7, "dr_894", 52, 4),
    pic(8, CREWS, zoom=1.5, x=0.48, y=0.35, trim=[0.03, 0.03, 0.03, 0.03]),
@@ -243,7 +253,6 @@ C = [
    {"s": 4, "map": M_ROUTE},
    film(5, "dr_col", 470, 4, note="13 HOURS"),
    film(6, "dr_un43", 505, 4, sfx="explosion_far"),
-   film(6, "dr_un43", 512, 4),
    pic(7, "Wreckage of Major General James Doolittle’s plane.jpg", zoom=1.1),
    pic(8, YORK, zoom=1.15),
    film(9, "dr_col", 449, 3),
@@ -269,7 +278,7 @@ C = [
   "One of them, Jacob DeShazer, returns to Japan after the war, as a missionary."],
   "shots": [
    pic(1, CREW16, zoom=1.1),
-   film(1, "dr_un43", 512, 3),
+   film(1, "dr_un43", 374, 3),
    pic(2, CREW16, zoom=1.5, x=0.5, y=0.35, note="8 CAPTURED"),
    pic(3, HITE, zoom=1.15, x=0.45, y=0.35, name="ROBERT HITE", role="CO-PILOT, BOMBER 16"),
    film(4, "dr_un43", 377, 3.5),
@@ -296,19 +305,20 @@ C = [
   "Every Doolittle Raider is decorated by the Chinese government."],
   "shots": [
    pic(1, ZJ, zoom=1.1),
-   film(1, "dr_un43", 527, 3),
-   film(2, "dr_un43", 509, 4),
+   {"s": 2, "map": M_ZJ},
    pic(3, HOOVER, zoom=1.5, x=0.5, y=0.5),
    pic(4, ZJ, zoom=1.5, x=0.4, y=0.6),
-   film(5, "dr_un43", 516, 4, note="10,000 CIVILIANS"),
-   film(6, "dr_un43", 520, 3.5),
-   film(7, "dr_un43", 528, 2),
-   film(8, "dr_un43", 371, 3),
-   film(9, "dr_un43", 365, 3),
-   film(10, "dr_un43", 530, 4),
-   pic(10, CHIANG, zoom=1.1)],
+   pic(5, BADU, card=True, label="ZHEJIANG · 1942"),
+   film(6, "dr_un43", 524, 3),
+   film(7, "dr_un43", 527, 3, note="10,000 CIVILIANS"),
+   {"s": 8, "map": M_ZJ2},
+   {"s": 9, "map": {"places": [{"label": "QUZHOU", "lat": 28.97, "lon": 118.87, "side": "blue"}], "routes": [], "pad": 3}},
+   pic(10, BADU, zoom=1.6, x=0.45, y=0.5),
+   film(11, "dr_un43", 365, 3),
+   film(12, "dr_un43", 530, 4),
+   pic(12, CHIANG, zoom=1.1)],
   "beats": [quote(7, "Like a swarm of locusts, they left behind nothing but destruction and chaos",
-                  "WENDELIN DUNKER", "MISSIONARY, ZHEJIANG", (4.5, "dr_un43", 513), (4, "dr_un43", 521))]},
+                  "WENDELIN DUNKER", "MISSIONARY, ZHEJIANG", (4.5, "dr_un43", 366), (4, "dr_un43", 526))]},
 
  {"title": "The Medal", "mode": "people", "stamp": ["WASHINGTON"], "sentences": [
   "But in Washington, Doolittle is not court-martialled.",
@@ -372,7 +382,6 @@ insert(2, 4, [pic(4, ENROUTE, zoom=1.0), film(5, "dr_893", 164, 3)], n=2)
 C[4]["shots"].append(film(11, "dr_un43", 408, 3))
 insert(5, 9, [pic(9, CHINA, zoom=1.5, x=0.5, y=0.35)])
 insert(6, 10, [film(10, "dr_un43", 412, 3), film(11, "dr_894", 56, 3)], n=2)
-insert(7, 5, [film(5, "dr_un43", 510, 3), film(6, "dr_un43", 519, 3)], n=2)
 insert(8, 8, [film(8, "dr_un44", 470, 4), film(9, "dr_894", 64, 3)], n=2)
 insert(8, 12, [film(12, "dr_col", 457, 3)])
 
@@ -439,7 +448,7 @@ STORY = {
                  "Doolittle makes his choice: launch ten hours early."],
    "shots": [film(1, "dr_un43", 307, 4), film(2, "dr_un43", 365, 4), film(3, "dr_894", 292, 5)],
    "top": "16 BOMBERS,|ONE CARRIER", "key": ["BOMBERS"],
-   "cta": {"kind": "number", "big": "467", "line": "FEET OF DECK. DID THEY MAKE IT?"}, "end": "DID THEY MAKE IT?",
+   "cta": {"kind": "number", "big": "467", "line": "FEET OF DECK. ENOUGH?"}, "end": "DID THEY MAKE IT?",
    "name": "16 Army Bombers Took Off From a Carrier to Hit Tokyo (1942)"},
   {"id": "doolittle_medal", "chapter": 8,
    "sentences": ["Every bomber of the raid on Tokyo is lost.",

@@ -1,0 +1,1792 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Death of George S. Patton",
+ "sources": [
+  "George S. Patton",
+  "George S. Patton slapping incidents",
+  "Operation Fortitude",
+  "Hobart R. Gay",
+  "Horace Woodring",
+  "Willie (dog)",
+  "Brass Target",
+  "Siege of Bastogne",
+  "Battle of the Bulge",
+  "United States Army Central"
+ ],
+ "title": "The Strange Death of General Patton",
+ "question": "Was Patton's death just a tragic accident, or do you think there is more to the story?",
+ "summary": "General George S. Patton survived two world wars and died after a car crash on a German road, the day before he was going home. From Sicily and the slapping scandal to the phantom army, the relief of Bastogne, his own voice in Los Angeles, his fall as governor of Bavaria, the crash near Mannheim, twelve days in a Heidelberg hospital and his burial with his men in Luxembourg, this is the whole story, told with Signal Corps film, the newsreel of his funeral and Patton's own recorded words.",
+ "tags": [
+  "George Patton",
+  "General Patton",
+  "death of Patton",
+  "Patton car crash",
+  "Patton assassination",
+  "Third Army",
+  "Battle of the Bulge",
+  "Bastogne",
+  "Eisenhower",
+  "WW2 generals",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "Mannheim": "Man-hime",
+  "Nicosia": "Nee-ko-see-a",
+  "Messina": "Meh-see-na",
+  "Palermo": "Pa-ler-mo",
+  "Avranches": "Av-ronsh",
+  "Argentan": "Ar-zhon-ton",
+  "Falaise": "Fa-lez",
+  "Moselle": "Mo-zel",
+  "Metz": "Mess",
+  "Bastogne": "Bas-tone",
+  "Ardennes": "Ar-den",
+  "Verdun": "Ver-dun",
+  "Nauheim": "Now-hime",
+  "Speyer": "Shpy-er",
+  "Heidelberg": "Hi-del-berg",
+  "Blumenson": "Bloo-men-son",
+  "Hamm": "Hahm",
+  "Pershing": "Per-shing",
+  "Calais": "Ka-lay",
+  "Beatrice": "Bee-a-tris",
+  "Woodring": "Wood-ring",
+  "Nolan": "No-lan",
+  "MGM": "M G M"
+ },
+ "films": {
+  "pt_fun": {
+   "url": "https://archive.org/download/PattonFuneral/PattonFuneral.mov",
+   "mono": true,
+   "credit": "General George S. Patton Jr. Funeral, Heidelberg, December 1945: US Army Signal Corps (public domain, via Internet Archive)"
+  },
+  "pt_un46": {
+   "url": "https://archive.org/download/ARC-39096/ARC-39096.mov",
+   "mono": true,
+   "credit": "United News, December 1945 / January 1946, 'General Patton Laid to Rest in Luxemburg': OWI / NARA 39096 (public domain, via Internet Archive)"
+  },
+  "pt_la": {
+   "url": "https://archive.org/download/111-adc-9850/111-adc-9850.mp4",
+   "mono": true,
+   "crop": "720:405:0:0",
+   "credit": "Generals Patton and Doolittle in Los Angeles, 9 June 1945: US Army Signal Corps / NARA 111-ADC-9850 (public domain, via Internet Archive)"
+  },
+  "pt_lap": {
+   "url": "https://archive.org/download/111-adc-9852/111-adc-9852.mp4",
+   "mono": true,
+   "crop": "720:405:0:20",
+   "credit": "Generals Patton and Doolittle arriving at Los Angeles, 9 June 1945: US Army Signal Corps / NARA 111-ADC-9852 (public domain, via Internet Archive)"
+  },
+  "pt_rhine": {
+   "url": "https://archive.org/download/ADC-3752c/ADC-3752c.mov",
+   "mono": true,
+   "credit": "Generals Eisenhower, Bradley, Patton tour Rhine bridgehead, March 1945: US Army Signal Corps / NARA ADC-3752c (public domain, via Internet Archive)"
+  },
+  "pt_linz": {
+   "url": "https://archive.org/download/ADC-4633b/ADC-4633b.mov",
+   "mono": true,
+   "credit": "General Patton and Russians meet, Linz, Austria, May 1945: US Army Signal Corps / NARA ADC-4633b (public domain, via Internet Archive)"
+  },
+  "pt_vill": {
+   "url": "https://archive.org/download/ADC-2640b/ADC-2640b.mov",
+   "mono": true,
+   "credit": "General Patton addresses officers of the 5th Division, Villers, France, November 1944: US Army Signal Corps / NARA ADC-2640b (public domain, via Internet Archive)"
+  },
+  "pt_bulge": {
+   "url": "https://archive.org/download/ARC-39153/ARC-39153.mov",
+   "mono": true,
+   "credit": "United News, December 1944, Battle of the Bulge and Bastogne: OWI / NARA 39153 (public domain, via Internet Archive)"
+  },
+  "pt_boll": {
+   "url": "https://archive.org/download/111-adc-3446/111-adc-3446.mp4",
+   "mono": true,
+   "crop": "720:405:0:20",
+   "credit": "Generals Patton and Eddy, Bollendorf, Germany, February 1945: US Army Signal Corps / NARA 111-ADC-3446 (public domain, via Internet Archive)"
+  },
+  "pt_grave": {
+   "url": "https://archive.org/download/ADC-6219/ADC-6219.mov",
+   "mono": true,
+   "credit": "Eisenhower visits Patton's grave, Luxembourg, September 1946: US Army Signal Corps / NARA ADC-6219 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "la": {
+   "file": "Patton Los Angeles Coliseum 9 June 1945.mp3",
+   "url": "https://archive.org/details/111-adc-9850",
+   "speaker": "George S. Patton",
+   "date": "9 JUNE 1945",
+   "credit": "General George S. Patton speaking at the Los Angeles Memorial Coliseum, 9 June 1945: US Army Signal Corps / NARA 111-ADC-9850 (public domain, via Internet Archive)",
+   "text": "...and the heroic soldiers of the Third Army who are behind me now and have always been behind me. / But remember these people and remember that you must, must, must continue this war.",
+   "excerpt": "60-140 s of the film's sound"
+  },
+  "un": {
+   "file": "United News Patton Laid to Rest December 1945.mp3",
+   "url": "https://archive.org/details/ARC-39096",
+   "speaker": "United News narrator",
+   "date": "DECEMBER 1945",
+   "credit": "United News, 'General Patton Laid to Rest in Luxemburg', December 1945: OWI / NARA 39096 (public domain, via Internet Archive)",
+   "text": "...the famous general who survived two wars only to die of injuries received in an automobile accident. / ...where he will be committed to the company of his comrades with whom he fought so well.",
+   "excerpt": "260-330 s of the film's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "pt_fun",
+   "from": 19.5,
+   "to": 22.3,
+   "stamp": [
+    "9 DECEMBER",
+    "1945"
+   ],
+   "sfx": "explosion_far"
+  }
+ ],
+ "tone": [
+  "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+  "GeorgeSPatton.jpg",
+  "SC 171646 - Lt. Gen. George Patton, commander of II Army Corps, at the front viewing troops south of El Guettar, Tunisia. 30 March, 1943. (52272132829).jpg",
+  "80-G-30392 (31208112801).jpg",
+  "Lt.-General-George-Patton-instructing-troops-in-Sicily.jpg",
+  "Patton speaking with Lt. Col. Lyle Bernard, at Brolo, circa 1943.jpg",
+  "Gen. Bernard Law Montgomery and Lt. Gen. George S. Patton, Jr.,.jpg",
+  "Franklin D. Roosevelt, General Eisenhower, and General Patton in Castelvetrano, Sicily - NARA - 196611.jpg",
+  "Eisenhower, Patton, Bradley, Hodges cph.3c35308.jpg",
+  "\"Lt. Gen. George S. Patton, U.S. Third Army commander, pins the Silver Star on Private Ernest A. Jenkins of New York Cit - NARA - 535724.jpg",
+  "(Photograph of General Dwight D. Eisenhower, Lt. General Omar N. Bradley, and Lt. General George S. Patton Surveying Bastogne, Belgium) - DPLA - 497453bc458a80fe9f2a1fceb09472bb.jpg",
+  "Anthony McAuliffe and George Patton.jpg",
+  "Three Generals And Willie.jpg",
+  "Patton during a welcome home parade in Los Angeles, June 9, 1945.jpg",
+  "George S. Patton 1945.jpg"
+ ],
+ "whole": [
+  "Dummy Vehicles and Equipment USED For Deception during the Second World War H42531.jpg"
+ ],
+ "trims": {
+  "General George S. Patton Car Accident 1945.jpg": [
+   0.09,
+   0.09,
+   0.0,
+   0.0
+  ],
+  "Patton speaking with Lt. Col. Lyle Bernard, at Brolo, circa 1943.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.06
+  ],
+  "\"Lt. Gen. George S. Patton, U.S. Third Army commander, pins the Silver Star on Private Ernest A. Jenkins of New York Cit - NARA - 535724.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.05
+  ],
+  "(Photograph of General Dwight D. Eisenhower, Lt. General Omar N. Bradley, and Lt. General George S. Patton Surveying Bastogne, Belgium) - DPLA - 497453bc458a80fe9f2a1fceb09472bb.jpg": [
+   0.04,
+   0.04,
+   0.04,
+   0.08
+  ]
+ },
+ "thumb": {
+  "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg"
+ },
+ "cover": {
+  "layout": "nickname",
+  "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+  "grade": "color",
+  "x": 0.5,
+  "y": 0.32,
+  "zoom": 1.0,
+  "sub": "THE STRANGE DEATH OF",
+  "key": "PATTON",
+  "words": "KILLED BY A CAR CRASH · 1945",
+  "text": [
+   "PATTON",
+   "CAR CRASH 1945"
+  ],
+  "note": "he survived two world wars and died after a car crash",
+  "variants": [
+   {
+    "layout": "split",
+    "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+    "file2": "General George S. Patton Car Accident 1945.jpg",
+    "grade": "color",
+    "grade2": "mono",
+    "x": 0.5,
+    "y": 0.3,
+    "x2": 0.5,
+    "y2": 0.5,
+    "plates": "GENERAL PATTON|9 DECEMBER 1945",
+    "words": "ACCIDENT?",
+    "key": "",
+    "sub": ""
+   },
+   {
+    "layout": "arrow",
+    "file": "General George S. Patton Car Accident 1945.jpg",
+    "grade": "mono",
+    "x": 0.5,
+    "y": 0.5,
+    "words": "PATTON'S|LAST CAR",
+    "key": "PATTON'S",
+    "arrow": [
+     0.82,
+     0.82,
+     0.62,
+     0.62
+    ],
+    "sub": ""
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "patton_bulge",
+   "chapter": 4,
+   "sentences": [
+    "The Germans attack in the snow, and American paratroopers are trapped at Bastogne.",
+    "Eisenhower asks Patton how long he needs to turn his army north.",
+    "Patton gives his answer: as soon as you're through with me."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_bulge",
+     "from": 408,
+     "to": 412
+    },
+    {
+     "s": 2,
+     "film": "pt_rhine",
+     "from": 74,
+     "to": 78
+    },
+    {
+     "s": 3,
+     "film": "pt_rhine",
+     "from": 93,
+     "to": 98
+    }
+   ],
+   "top": "PATTON'S ANSWER|TO EISENHOWER",
+   "key": [
+    "PATTON'S"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "48",
+    "line": "HOURS. COULD HE DO IT?"
+   },
+   "end": "COULD HE DO IT?",
+   "name": "Eisenhower Asked Patton How Fast He Could Reach Bastogne"
+  },
+  {
+   "id": "patton_crash",
+   "chapter": 7,
+   "sentences": [
+    "Patton survives two world wars and is going home for Christmas.",
+    "The day before he leaves, his car hits an Army truck.",
+    "The others are only slightly hurt, but Patton: his neck is broken."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_un46",
+     "from": 268,
+     "to": 272
+    },
+    {
+     "s": 2,
+     "film": "pt_fun",
+     "from": 128,
+     "to": 131
+    },
+    {
+     "s": 3,
+     "file": "General George S. Patton Car Accident 1945.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "top": "PATTON'S|LAST DRIVE",
+   "key": [
+    "PATTON'S"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "A CRASH, AND PATTON'S",
+    "hidden": "NECK IS BROKEN"
+   },
+   "end": "WHAT HAPPENED TO PATTON?",
+   "name": "Patton Survived Two World Wars. Then He Got in This Car."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 9 December 1945, near Mannheim in occupied Germany, an American staff car hits an Army truck.",
+    "In the back seat sits General George S. Patton, the Allied commander the German High Command respected most.",
+    "He has survived two world wars, and the others in the car are only slightly hurt.",
+    "But Patton cannot move: his neck is broken.",
+    "Thirty years later, a film and then books ask one question: was it really an accident?",
+    "And the road to that car begins in Sicily, in the summer of 1943."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_grave",
+     "from": 106.5,
+     "to": 109.3,
+     "stamp": [
+      "MANNHEIM"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "pt_fun",
+     "from": 176,
+     "to": 178
+    },
+    {
+     "s": 2,
+     "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+     "reveal": [
+      0.72,
+      0.26
+     ],
+     "name": "GEORGE S. PATTON",
+     "role": "GENERAL, U.S. ARMY"
+    },
+    {
+     "s": 3,
+     "film": "pt_linz",
+     "from": 76,
+     "to": 79
+    },
+    {
+     "s": 3,
+     "file": "General George S. Patton Car Accident 1945.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "film": "pt_fun",
+     "from": 5,
+     "to": 9
+    },
+    {
+     "s": 5,
+     "file": "General George S. Patton Car Accident.jpg",
+     "zoom": 1.1,
+     "note": "ACCIDENT?"
+    },
+    {
+     "s": 6,
+     "file": "Lt.-General-George-Patton-instructing-troops-in-Sicily.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "la",
+      "from": 71.0,
+      "to": 77.6
+     },
+     "source": "GENERAL PATTON · LOS ANGELES, 9 JUNE 1945",
+     "shots": [
+      {
+       "dur": 3.4,
+       "film": "pt_la",
+       "from": 131,
+       "to": 134.4,
+       "source": "GENERAL PATTON · LOS ANGELES, 9 JUNE 1945"
+      },
+      {
+       "dur": 3.2,
+       "film": "pt_la",
+       "from": 134.4,
+       "to": 137.6,
+       "source": "GENERAL PATTON · LOS ANGELES, 9 JUNE 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Messina",
+   "mode": "action",
+   "stamp": [
+    "SICILY"
+   ],
+   "sentences": [
+    "But Sicily, in the summer of 1943, makes Patton famous, and nearly ends his career.",
+    "He commands the U.S. Seventh Army, two hundred thousand men.",
+    "Ordered at first to protect the British flank, he gets permission to take Palermo, and then races for Messina.",
+    "On 16 August, his troops take Messina, and he is the first Allied commander to reach it.",
+    "His army kills or captures 113,000 Axis troops.",
+    "But on 3 August, at a hospital in Nicosia, Patton has slapped a soldier suffering from battle fatigue.",
+    "A week later, he slaps a second soldier.",
+    "He orders both men back to the front, and rails against cowardice.",
+    "Eisenhower makes him apologise, and Patton does, to both soldiers, to the doctors, and to his troops.",
+    "Eisenhower keeps the story out of the press.",
+    "But in November, the journalist Drew Pearson reveals it on his radio program.",
+    "Members of Congress attack him, and so does General Pershing.",
+    "Patton does not command troops in combat for eleven months.",
+    "Omar Bradley, his junior, is given the First Army for the invasion of France."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Lt.-General-George-Patton-instructing-troops-in-Sicily.jpg",
+     "zoom": 1.4,
+     "x": 0.45,
+     "y": 0.4
+    },
+    {
+     "s": 2,
+     "film": "pt_linz",
+     "from": 3,
+     "to": 6.5,
+     "note": "200,000 MEN"
+    },
+    {
+     "s": 3,
+     "file": "Gen. Bernard Law Montgomery and Lt. Gen. George S. Patton, Jr.,.jpg",
+     "zoom": 1.1,
+     "label": "PALERMO · JULY 1943"
+    },
+    {
+     "s": 4,
+     "file": "Patton speaking with Lt. Col. Lyle Bernard, at Brolo, circa 1943.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.45,
+     "trim": [
+      0.0,
+      0.0,
+      0.0,
+      0.06
+     ]
+    },
+    {
+     "s": 5,
+     "file": "Patton speaking with Lt. Col. Lyle Bernard, at Brolo, circa 1943.jpg",
+     "zoom": 1.6,
+     "x": 0.55,
+     "y": 0.4,
+     "trim": [
+      0.0,
+      0.0,
+      0.0,
+      0.06
+     ]
+    },
+    {
+     "s": 6,
+     "file": "GeorgeSPatton.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 7,
+     "file": "SC 171646 - Lt. Gen. George Patton, commander of II Army Corps, at the front viewing troops south of El Guettar, Tunisia. 30 March, 1943. (52272132829).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 8,
+     "film": "pt_vill",
+     "from": 95,
+     "to": 98.5
+    },
+    {
+     "s": 9,
+     "file": "Franklin D. Roosevelt, General Eisenhower, and General Patton in Castelvetrano, Sicily - NARA - 196611.jpg",
+     "zoom": 1.2,
+     "x": 0.55,
+     "y": 0.45
+    },
+    {
+     "s": 10,
+     "film": "pt_rhine",
+     "from": 74,
+     "to": 77.5,
+     "name": "DWIGHT D. EISENHOWER",
+     "role": "SUPREME ALLIED COMMANDER"
+    },
+    {
+     "s": 11,
+     "film": "pt_linz",
+     "from": 75,
+     "to": 78.5
+    },
+    {
+     "s": 12,
+     "file": "GeorgeSPatton.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 13,
+     "film": "pt_rhine",
+     "from": 31,
+     "to": 34.5
+    },
+    {
+     "s": 14,
+     "film": "pt_rhine",
+     "from": 79,
+     "to": 82.5,
+     "name": "OMAR BRADLEY",
+     "role": "U.S. ARMY"
+    }
+   ],
+   "beats": [
+    {
+     "after": 12,
+     "quote": {
+      "text": "Patton is indispensable to the war effort—one of the guarantors of our victory.",
+      "name": "DWIGHT D. EISENHOWER",
+      "role": "PRIVATELY, 1943"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Franklin D. Roosevelt, General Eisenhower, and General Patton in Castelvetrano, Sicily - NARA - 196611.jpg"
+      },
+      {
+       "dur": 4,
+       "film": "pt_rhine",
+       "from": 94,
+       "to": 98
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Phantom Army",
+   "mode": "people",
+   "stamp": [
+    "DOVER"
+   ],
+   "sentences": [
+    "But the Germans fear Patton, so in 1944 the Allies make them believe he is in Dover.",
+    "The German High Command respects him more than any other Allied commander.",
+    "He is named commander of the First United States Army Group.",
+    "But that army is fake, made of decoys, props and false radio traffic.",
+    "Double agents feed German intelligence false reports that Patton will land at the Pas de Calais.",
+    "On 6 June 1944, the real invasion comes in Normandy.",
+    "Even then, the German 15th Army waits at the Pas de Calais for Patton.",
+    "Meanwhile, he trains his real army, the Third Army, for battle."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Dummy Vehicles and Equipment USED For Deception during the Second World War H42531.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "film": "pt_linz",
+     "from": 77,
+     "to": 80.5
+    },
+    {
+     "s": 3,
+     "file": "80-G-30392 (31208112801).jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 4,
+     "file": "Dummy Vehicles and Equipment USED For Deception during the Second World War H42531.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.55,
+     "sfx": "radio_static"
+    },
+    {
+     "s": 5,
+     "map": {
+      "places": [
+       {
+        "label": "DOVER",
+        "lat": 51.13,
+        "lon": 1.31,
+        "side": "blue"
+       },
+       {
+        "label": "PAS DE CALAIS",
+        "lat": 50.6,
+        "lon": 2.2,
+        "side": "red"
+       },
+       {
+        "label": "NORMANDY",
+        "lat": 49.3,
+        "lon": -0.6,
+        "side": "red"
+       }
+      ],
+      "routes": [],
+      "pad": 1.5
+     }
+    },
+    {
+     "s": 6,
+     "map": {
+      "places": [
+       {
+        "label": "PORTSMOUTH",
+        "lat": 50.8,
+        "lon": -1.09,
+        "side": "blue"
+       },
+       {
+        "label": "NORMANDY",
+        "lat": 49.33,
+        "lon": -0.6,
+        "side": "red"
+       },
+       {
+        "label": "PAS DE CALAIS",
+        "lat": 50.6,
+        "lon": 2.2,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.15
+       ]
+      ],
+      "pad": 1.5
+     }
+    },
+    {
+     "s": 7,
+     "file": "SC 171646 - Lt. Gen. George Patton, commander of II Army Corps, at the front viewing troops south of El Guettar, Tunisia. 30 March, 1943. (52272132829).jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 8,
+     "film": "pt_vill",
+     "from": 104,
+     "to": 108
+    },
+    {
+     "s": 8,
+     "film": "pt_vill",
+     "from": 125,
+     "to": 128
+    }
+   ]
+  },
+  {
+   "title": "Out of Fuel",
+   "mode": "action",
+   "stamp": [
+    "NORMANDY"
+   ],
+   "sentences": [
+    "But on 1 August 1944, Patton's Third Army goes into battle in Normandy.",
+    "It attacks in every direction at once: west into Brittany, south, east and north.",
+    "From Avranches to Argentan, it covers sixty miles in two weeks.",
+    "It helps to trap several hundred thousand German soldiers in the Falaise Pocket.",
+    "Every day, Patton is briefed on secret Ultra intelligence.",
+    "But on 31 August, near the Moselle River, the Third Army runs out of fuel.",
+    "Supplies go first to Montgomery, for Operation Market Garden.",
+    "Once, Patton receives only one-eighteenth of the fuel he has asked for.",
+    "In the autumn, he fights his way into Lorraine, towards the city of Metz.",
+    "He pins medals on his men in the field, and drives them on."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_rhine",
+     "from": 14,
+     "to": 18,
+     "sfx": "tank_engine"
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "AVRANCHES",
+        "lat": 48.68,
+        "lon": -1.36,
+        "side": "blue"
+       },
+       {
+        "label": "BRITTANY",
+        "lat": 48.11,
+        "lon": -2.6,
+        "side": "red"
+       },
+       {
+        "label": "LE MANS",
+        "lat": 48.0,
+        "lon": 0.2,
+        "side": "red"
+       },
+       {
+        "label": "ARGENTAN",
+        "lat": 48.74,
+        "lon": -0.02,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.1
+       ],
+       [
+        0,
+        2,
+        "blue",
+        0.1
+       ],
+       [
+        2,
+        3,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 1.2
+     }
+    },
+    {
+     "s": 3,
+     "film": "pt_rhine",
+     "from": 20,
+     "to": 23,
+     "note": "60 MILES"
+    },
+    {
+     "s": 4,
+     "film": "pt_bulge",
+     "from": 437,
+     "to": 440.5
+    },
+    {
+     "s": 5,
+     "file": "Three Generals And Willie.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "pt_boll",
+     "from": 65,
+     "to": 68.5
+    },
+    {
+     "s": 7,
+     "file": "Gen. Bernard Law Montgomery and Lt. Gen. George S. Patton, Jr.,.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.4
+    },
+    {
+     "s": 8,
+     "film": "pt_vill",
+     "from": 176,
+     "to": 180
+    },
+    {
+     "s": 9,
+     "file": "\"Lt. Gen. George S. Patton, U.S. Third Army commander, pins the Silver Star on Private Ernest A. Jenkins of New York Cit - NARA - 535724.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.4,
+     "trim": [
+      0.0,
+      0.0,
+      0.0,
+      0.05
+     ]
+    },
+    {
+     "s": 10,
+     "film": "pt_vill",
+     "from": 132,
+     "to": 136
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "pt_boll",
+       "from": 186,
+       "to": 188.5,
+       "sfx": "tank_engine"
+      },
+      {
+       "dur": 2.5,
+       "film": "pt_rhine",
+       "from": 109,
+       "to": 111.5
+      },
+      {
+       "dur": 2.5,
+       "film": "pt_boll",
+       "from": 211,
+       "to": 213.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Play Ball",
+   "mode": "action",
+   "stamp": [
+    "ARDENNES"
+   ],
+   "sentences": [
+    "But on 16 December 1944, Germany strikes back in the Ardennes.",
+    "Twenty-nine German divisions hit a weak point in the Allied lines.",
+    "American paratroopers are trapped at Bastogne.",
+    "On 19 December, Eisenhower calls his generals to a meeting near Verdun.",
+    "He asks Patton how long it will take him to turn north and attack.",
+    "Patton says he can attack with three divisions in 48 hours.",
+    "Eisenhower does not believe him, and orders the attack for 22 December.",
+    "But Patton has prepared three plans before the meeting.",
+    "He phones his headquarters and says two words: Play ball.",
+    "Within a few days, more than 133,000 Third Army vehicles are on the move.",
+    "In the middle of winter, he turns six divisions north.",
+    "In Bastogne, the trapped men pick up supplies dropped from the air.",
+    "On 26 December, the 4th Armored Division reaches Bastogne.",
+    "Patton calls it his biggest battle.",
+    "In 281 days of combat, his army crosses 24 major rivers.",
+    "In May 1945, the war in Europe is over."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_bulge",
+     "from": 408,
+     "to": 412,
+     "sfx": "tank_engine"
+    },
+    {
+     "s": 2,
+     "film": "pt_bulge",
+     "from": 444,
+     "to": 447,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 3,
+     "film": "pt_bulge",
+     "from": 421,
+     "to": 423.5
+    },
+    {
+     "s": 4,
+     "file": "Eisenhower, Patton, Bradley, Hodges cph.3c35308.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "film": "pt_rhine",
+     "from": 75,
+     "to": 78
+    },
+    {
+     "s": 6,
+     "film": "pt_linz",
+     "from": 79,
+     "to": 82,
+     "note": "48 HOURS"
+    },
+    {
+     "s": 7,
+     "file": "Eisenhower, Patton, Bradley, Hodges cph.3c35308.jpg",
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.4
+    },
+    {
+     "s": 8,
+     "film": "pt_boll",
+     "from": 35,
+     "to": 38.5
+    },
+    {
+     "s": 9,
+     "film": "pt_boll",
+     "from": 58,
+     "to": 61.5
+    },
+    {
+     "s": 10,
+     "film": "pt_bulge",
+     "from": 396,
+     "to": 399.5,
+     "note": "133,000 VEHICLES"
+    },
+    {
+     "s": 11,
+     "map": {
+      "places": [
+       {
+        "label": "SAARBRUCKEN",
+        "lat": 49.24,
+        "lon": 6.99,
+        "side": "blue"
+       },
+       {
+        "label": "BASTOGNE",
+        "lat": 50.0,
+        "lon": 5.72,
+        "side": "blue"
+       },
+       {
+        "label": "ARDENNES",
+        "lat": 50.35,
+        "lon": 6.2,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.25
+       ]
+      ],
+      "pad": 1.2
+     }
+    },
+    {
+     "s": 12,
+     "film": "pt_bulge",
+     "from": 344,
+     "to": 347.5,
+     "sfx": "plane_flyby"
+    },
+    {
+     "s": 12,
+     "film": "pt_bulge",
+     "from": 386,
+     "to": 389
+    },
+    {
+     "s": 13,
+     "film": "pt_bulge",
+     "from": 469,
+     "to": 472.5
+    },
+    {
+     "s": 13,
+     "file": "Anthony McAuliffe and George Patton.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 14,
+     "file": "(Photograph of General Dwight D. Eisenhower, Lt. General Omar N. Bradley, and Lt. General George S. Patton Surveying Bastogne, Belgium) - DPLA - 497453bc458a80fe9f2a1fceb09472bb.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.45,
+     "trim": [
+      0.04,
+      0.04,
+      0.04,
+      0.08
+     ]
+    },
+    {
+     "s": 15,
+     "film": "pt_boll",
+     "from": 203,
+     "to": 206,
+     "note": "24 RIVERS"
+    },
+    {
+     "s": 16,
+     "film": "pt_linz",
+     "from": 93,
+     "to": 96.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "quote": {
+      "text": "As soon as you're through with me.",
+      "name": "GEORGE S. PATTON",
+      "role": "TO EISENHOWER, 19 DECEMBER 1944"
+     },
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "pt_rhine",
+       "from": 95,
+       "to": 98.5
+      }
+     ]
+    },
+    {
+     "after": 13,
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "pt_bulge",
+       "from": 348,
+       "to": 350.5,
+       "sfx": "plane_flyby"
+      },
+      {
+       "dur": 2.5,
+       "film": "pt_bulge",
+       "from": 361,
+       "to": 363.5
+      },
+      {
+       "dur": 2.5,
+       "film": "pt_bulge",
+       "from": 466,
+       "to": 468.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Homecoming",
+   "mode": "people",
+   "stamp": [
+    "LOS ANGELES"
+   ],
+   "sentences": [
+    "But Patton is not finished with war, and in June 1945 he comes home to a hero's welcome in Los Angeles.",
+    "In Boston, he speaks to twenty thousand people, among them wounded veterans of the Third Army.",
+    "He says a man who dies in battle is frequently a fool, and angers the Gold Star Mothers.",
+    "In Los Angeles, he rides through the streets in an open car.",
+    "At the Memorial Coliseum, he speaks to a crowd of 100,000, and reminds them that Japan is not yet beaten.",
+    "He begs General Marshall to send him to the Pacific.",
+    "But on 14 June, the Secretary of War decides that he will not go.",
+    "Instead, he is sent back to Europe, to the army of occupation."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_lap",
+     "from": 104,
+     "to": 108
+    },
+    {
+     "s": 2,
+     "film": "pt_lap",
+     "from": 158,
+     "to": 161.5
+    },
+    {
+     "s": 3,
+     "film": "pt_lap",
+     "from": 143,
+     "to": 146.5
+    },
+    {
+     "s": 4,
+     "file": "Patton during a welcome home parade in Los Angeles, June 9, 1945.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "film": "pt_lap",
+     "from": 200,
+     "to": 203
+    },
+    {
+     "s": 5,
+     "film": "pt_la",
+     "from": 40,
+     "to": 44,
+     "note": "100,000"
+    },
+    {
+     "s": 6,
+     "film": "pt_lap",
+     "from": 112,
+     "to": 115.5
+    },
+    {
+     "s": 7,
+     "film": "pt_lap",
+     "from": 145,
+     "to": 148
+    },
+    {
+     "s": 8,
+     "film": "pt_linz",
+     "from": 13,
+     "to": 16.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "audio": {
+      "src": "la",
+      "from": 8.7,
+      "to": 16.6
+     },
+     "source": "GENERAL PATTON · LOS ANGELES, 9 JUNE 1945",
+     "shots": [
+      {
+       "dur": 4.0,
+       "film": "pt_la",
+       "from": 68.7,
+       "to": 72.7,
+       "source": "GENERAL PATTON · LOS ANGELES, 9 JUNE 1945"
+      },
+      {
+       "dur": 3.9,
+       "film": "pt_la",
+       "from": 72.7,
+       "to": 76.60000000000001,
+       "source": "GENERAL PATTON · LOS ANGELES, 9 JUNE 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Governor",
+   "mode": "people",
+   "stamp": [
+    "BAVARIA"
+   ],
+   "sentences": [
+    "But in Bavaria, Patton is a soldier without a war.",
+    "He is its military governor, in charge of removing Nazis from power.",
+    "When the war against Japan ends, he writes his saddest words in his diary.",
+    "His words and actions become more and more erratic.",
+    "He keeps former Nazi Party members in their posts.",
+    "He compares the Nazis to Democrats and Republicans.",
+    "In the camps he oversees, most of the displaced persons are Jews who survived the Holocaust.",
+    "His diary is full of antisemitic remarks about them.",
+    "His biographer, Martin Blumenson, writes: Clearly, he had become delusional.",
+    "On 28 September 1945, after a heated exchange with Eisenhower, he is relieved as governor.",
+    "On 7 October, he loses the Third Army.",
+    "One author, Anthony Cave Brown, writes that he is removed for saying that America fought the wrong enemy: Germany instead of Russia."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "George S. Patton 1945.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "film": "pt_linz",
+     "from": 24,
+     "to": 27.5
+    },
+    {
+     "s": 3,
+     "file": "George S. Patton 1945.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 4,
+     "film": "pt_rhine",
+     "from": 87,
+     "to": 90
+    },
+    {
+     "s": 5,
+     "film": "pt_linz",
+     "from": 46,
+     "to": 49
+    },
+    {
+     "s": 6,
+     "film": "pt_linz",
+     "from": 30,
+     "to": 33
+    },
+    {
+     "s": 7,
+     "film": "pt_boll",
+     "from": 98,
+     "to": 101
+    },
+    {
+     "s": 8,
+     "film": "pt_boll",
+     "from": 144,
+     "to": 147.5
+    },
+    {
+     "s": 9,
+     "film": "pt_boll",
+     "from": 155,
+     "to": 158
+    },
+    {
+     "s": 10,
+     "film": "pt_rhine",
+     "from": 76,
+     "to": 79
+    },
+    {
+     "s": 11,
+     "film": "pt_vill",
+     "from": 113,
+     "to": 116.5
+    },
+    {
+     "s": 12,
+     "film": "pt_linz",
+     "from": 89,
+     "to": 93
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "Yet another war has come to an end, and with it my usefulness to the world.",
+      "name": "GEORGE S. PATTON",
+      "role": "HIS DIARY, AUGUST 1945"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "pt_rhine",
+       "from": 96,
+       "to": 100.5
+      },
+      {
+       "dur": 3.5,
+       "film": "pt_linz",
+       "from": 80,
+       "to": 83.5
+      }
+     ]
+    },
+    {
+     "after": 11,
+     "quote": {
+      "text": "All good things must come to an end. The best thing that has ever happened to me thus far is the honor and privilege of having commanded the Third Army.",
+      "name": "GEORGE S. PATTON",
+      "role": "FAREWELL TO THE THIRD ARMY, OCTOBER 1945"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "pt_vill",
+       "from": 182,
+       "to": 187
+      },
+      {
+       "dur": 5,
+       "film": "pt_boll",
+       "from": 12,
+       "to": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Last Drive",
+   "mode": "action",
+   "stamp": [
+    "BAD NAUHEIM"
+   ],
+   "sentences": [
+    "But Patton has one last command, at Bad Nauheim.",
+    "His Fifteenth Army is only a small staff writing the history of the war, and he soon loses interest.",
+    "He travels to Paris, Brussels, Luxembourg and Verdun, and to Stockholm, to meet the athletes of the 1912 Olympics.",
+    "He decides to leave the post, and not to come back to Europe.",
+    "His Christmas leave starts on 10 December.",
+    "The day before, his chief of staff, General Hobart Gay, takes him pheasant hunting near Speyer, to lift his spirits.",
+    "His usual driver has left the Army, so a young private, Horace Woodring, drives.",
+    "Woodring joined the Army at fifteen, by lying about his age.",
+    "Patton and Gay sit in the back of a 1938 Cadillac limousine.",
+    "Patton sees wrecked cars along the side of the road.",
+    "Moments later, an Army truck turns in front of them.",
+    "The truck's driver is Robert L. Thompson.",
+    "The Cadillac hits it.",
+    "Patton is thrown into the partition between the front and back seats.",
+    "Gay and the others are only slightly hurt.",
+    "Patton is bleeding from a gash to the head, and says he is paralysed."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_fun",
+     "from": 71,
+     "to": 74
+    },
+    {
+     "s": 2,
+     "film": "pt_fun",
+     "from": 74,
+     "to": 77
+    },
+    {
+     "s": 3,
+     "film": "pt_grave",
+     "from": 26,
+     "to": 29.5
+    },
+    {
+     "s": 4,
+     "film": "pt_un46",
+     "from": 272,
+     "to": 275
+    },
+    {
+     "s": 5,
+     "film": "pt_fun",
+     "from": 176,
+     "to": 178.5
+    },
+    {
+     "s": 6,
+     "film": "pt_grave",
+     "from": 102,
+     "to": 105.5
+    },
+    {
+     "s": 7,
+     "film": "pt_fun",
+     "from": 30,
+     "to": 33.5
+    },
+    {
+     "s": 8,
+     "film": "pt_fun",
+     "from": 41,
+     "to": 44
+    },
+    {
+     "s": 9,
+     "film": "pt_fun",
+     "from": 25,
+     "to": 28.5,
+     "note": "1938 CADILLAC"
+    },
+    {
+     "s": 10,
+     "film": "pt_boll",
+     "from": 190,
+     "to": 193
+    },
+    {
+     "s": 11,
+     "film": "pt_fun",
+     "from": 128,
+     "to": 131
+    },
+    {
+     "s": 12,
+     "film": "pt_fun",
+     "from": 125,
+     "to": 127.5
+    },
+    {
+     "s": 13,
+     "file": "General George S. Patton Car Accident 1945.jpg",
+     "zoom": 1.0,
+     "sfx": "explosion_close"
+    },
+    {
+     "s": 14,
+     "file": "General George S. Patton Car Accident.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    {
+     "s": 15,
+     "film": "pt_fun",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "s": 16,
+     "film": "pt_fun",
+     "from": 143,
+     "to": 146
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "How awful war is. Think of the waste.",
+      "name": "GEORGE S. PATTON",
+      "role": "9 DECEMBER 1945"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "film": "pt_bulge",
+       "from": 444,
+       "to": 448
+      }
+     ]
+    },
+    {
+     "after": 13,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "pt_fun",
+       "from": 173,
+       "to": 176,
+       "sfx": "low_rumble"
+      },
+      {
+       "dur": 3,
+       "film": "pt_fun",
+       "from": 145,
+       "to": 148
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Twelve Days",
+   "mode": "people",
+   "stamp": [
+    "HEIDELBERG"
+   ],
+   "sentences": [
+    "But in the hospital at Heidelberg, the doctors find a broken neck.",
+    "Two vertebrae are fractured and dislocated, and he is paralysed from the neck down.",
+    "For most of the next twelve days, he lies in spinal traction.",
+    "Only one visitor is allowed in: his wife, Beatrice, flown in from the States.",
+    "He is told he will never ride a horse again, or lead a normal life.",
+    "Everyone looks for someone to blame, but Patton will not let the crash be blamed on Woodring.",
+    "On 21 December 1945, at about six in the evening, he dies in his sleep.",
+    "His heart fails, and his lungs fill with fluid: a blood clot, caused by the paralysis.",
+    "He is sixty years old."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_fun",
+     "from": 8,
+     "to": 12,
+     "label": "HEIDELBERG · 13 DECEMBER 1945"
+    },
+    {
+     "s": 2,
+     "film": "pt_fun",
+     "from": 14,
+     "to": 17.5
+    },
+    {
+     "s": 3,
+     "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 4,
+     "film": "pt_un46",
+     "from": 291,
+     "to": 294.5
+    },
+    {
+     "s": 5,
+     "film": "pt_un46",
+     "from": 308,
+     "to": 311.5
+    },
+    {
+     "s": 6,
+     "film": "pt_fun",
+     "from": 38,
+     "to": 41.5
+    },
+    {
+     "s": 7,
+     "film": "pt_fun",
+     "from": 146,
+     "to": 149.5
+    },
+    {
+     "s": 8,
+     "film": "pt_fun",
+     "from": 150,
+     "to": 153
+    },
+    {
+     "s": 9,
+     "file": "80-G-30392 (31208112801).jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "audio": {
+      "src": "un",
+      "from": 25.3,
+      "to": 31.7
+     },
+     "source": "UNITED NEWS · DECEMBER 1945",
+     "shots": [
+      {
+       "dur": 3.2,
+       "film": "pt_un46",
+       "from": 268,
+       "to": 271.2,
+       "source": "UNITED NEWS · DECEMBER 1945"
+      },
+      {
+       "dur": 3.2,
+       "film": "pt_un46",
+       "from": 272,
+       "to": 275.2,
+       "source": "UNITED NEWS · DECEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "With His Men",
+   "mode": "people",
+   "stamp": [
+    "LUXEMBOURG"
+   ],
+   "sentences": [
+    "But Patton does not go home: he has asked to be buried in Luxembourg, with his men.",
+    "In Heidelberg, soldiers carry out his flag-covered casket.",
+    "Crowds line the streets as it passes.",
+    "His widow rides with the casket.",
+    "On 24 December, he is buried at the American military cemetery at Hamm, in Luxembourg City.",
+    "Behind the casket walks his horse, with his boots reversed in the stirrups.",
+    "He lies among the men of the Third Army who died in the war.",
+    "So many visitors come that his grave is moved to the front of the plots, where it still is.",
+    "His dog, Willie, is sent home to his family, and outlives him."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_un46",
+     "from": 275,
+     "to": 278.5
+    },
+    {
+     "s": 2,
+     "film": "pt_fun",
+     "from": 224,
+     "to": 228
+    },
+    {
+     "s": 3,
+     "film": "pt_fun",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "s": 3,
+     "file": "Patton funeral procession.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "film": "pt_fun",
+     "from": 98,
+     "to": 101.5
+    },
+    {
+     "s": 5,
+     "film": "pt_un46",
+     "from": 302,
+     "to": 305
+    },
+    {
+     "s": 5,
+     "file": "Funeral of General Patton 02.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "pt_un46",
+     "from": 309,
+     "to": 312.5
+    },
+    {
+     "s": 7,
+     "film": "pt_un46",
+     "from": 324,
+     "to": 327
+    },
+    {
+     "s": 8,
+     "file": "Gravesite of Gen. George Patton at the American Army Cemetery in Hamm, Luxembourg.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45,
+     "label": "HAMM · 1949"
+    },
+    {
+     "s": 8,
+     "film": "pt_grave",
+     "from": 110.8,
+     "to": 113.6
+    },
+    {
+     "s": 9,
+     "file": "Three Generals And Willie.jpg",
+     "zoom": 1.5,
+     "x": 0.6,
+     "y": 0.6
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "audio": {
+      "src": "un",
+      "from": 62.1,
+      "to": 66.2
+     },
+     "source": "UNITED NEWS · DECEMBER 1945",
+     "shots": [
+      {
+       "dur": 4.2,
+       "film": "pt_un46",
+       "from": 322,
+       "to": 326.2,
+       "source": "UNITED NEWS · DECEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accident?",
+   "mode": "people",
+   "stamp": [
+    "1978"
+   ],
+   "sentences": [
+    "But in 1978, an American film tells another story.",
+    "Brass Target, based on a novel by Frederick Nolan, shows Patton killed in a staged traffic accident.",
+    "For more than thirty years, his death has been seen as an unfortunate accident.",
+    "Critics accuse the studio, MGM, of hyping a conspiracy theory to sell the film.",
+    "More books follow, and in 2008 a best-seller, Target: Patton, claims there was a plot to kill him.",
+    "The driver, Horace Woodring, goes home to Kentucky after the war.",
+    "He names his son John Patton Woodring.",
+    "He sells cars in Michigan until his death, in 2003.",
+    "Patton survives the war, and dies after a crash on a German road, the day before his leave.",
+    "He lies today in Luxembourg, in front of the men he led."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pt_lap",
+     "from": 230,
+     "to": 233
+    },
+    {
+     "s": 2,
+     "film": "pt_grave",
+     "from": 108,
+     "to": 110.5
+    },
+    {
+     "s": 3,
+     "film": "pt_un46",
+     "from": 330,
+     "to": 333
+    },
+    {
+     "s": 4,
+     "film": "pt_fun",
+     "from": 264,
+     "to": 267
+    },
+    {
+     "s": 5,
+     "film": "pt_fun",
+     "from": 282,
+     "to": 285.5
+    },
+    {
+     "s": 6,
+     "film": "pt_rhine",
+     "from": 109,
+     "to": 112
+    },
+    {
+     "s": 7,
+     "film": "pt_un46",
+     "from": 336,
+     "to": 339
+    },
+    {
+     "s": 8,
+     "film": "pt_grave",
+     "from": 111.5,
+     "to": 113.5
+    },
+    {
+     "s": 9,
+     "film": "pt_rhine",
+     "from": 98,
+     "to": 100.5
+    },
+    {
+     "s": 10,
+     "film": "pt_un46",
+     "from": 342,
+     "to": 344.8
+    },
+    {
+     "s": 10,
+     "film": "pt_grave",
+     "from": 117,
+     "to": 119.5
+    }
+   ]
+  }
+ ]
+}

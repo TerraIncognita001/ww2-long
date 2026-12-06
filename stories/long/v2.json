@@ -227,8 +227,9 @@
    "shots": [
     {
      "s": 1,
-     "file": "Mittelwerk V-2 complex tunnel.jpg",
-     "zoom": 1.2
+     "film": "v2_hsw",
+     "from": 392,
+     "to": 396
     },
     {
      "s": 2,
@@ -249,7 +250,7 @@
    "cta": {
     "kind": "number",
     "big": "20,000",
-    "line": "DEAD IN THE TUNNELS. WHO BUILT IT?"
+    "line": "DEAD IN THE TUNNELS. WHY?"
    },
    "end": "WHO BUILT IT?",
    "name": "The V-2 Rocket Killed More People in Its Factory Than in London"
@@ -967,10 +968,9 @@
     },
     {
      "s": 10,
-     "file": "Mittelwerk V-2 complex tunnel.jpg",
-     "zoom": 1.7,
-     "x": 0.5,
-     "y": 0.45,
+     "film": "v2_hsw",
+     "from": 400,
+     "to": 403,
      "note": "250 A DAY"
     },
     {

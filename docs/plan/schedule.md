@@ -27,7 +27,7 @@
 | нд 6.12 21:00 | What Happened to Tokyo Rose After the War? | F4 | — | ✅ у черзі YouTube: hLKhzvbSLB0, тизери WdEr56nLwM4 (21:30), -s0tA-DuuaE (00:00) |
 | пн 7.12 02:00 | The ENTIRE History of the V-2 Rocket | F1 | — | ⏳ рендер 6.12 |
 | пн 7.12 21:00 | The ENTIRE History of the Doolittle Raid | F1 | 7.12 — 85 років Перл-Гарбору | ⏳ сценарій готовий (голос FDR 28.04.1942), рендер після V-2 |
-| вт 8.12 02:00 | The Strange Death of General Patton | F3 | аварія 9.12.1945 | ⏳ пише сесія 6.12 |
+| вт 8.12 02:00 | The Strange Death of General Patton | F3 | аварія 9.12.1945 | ⏳ сценарій готовий (власний голос Паттона, LA 9.06.1945), рендер після Doolittle |
 | вт 8.12 21:00 | The ENTIRE History of the B-17 Flying Fortress | F1 | B-29 — наш найкращий | план |
 | ср 9.12 02:00 | How Every Major Nazi Leader Died | F5 | тест формату | план |
 | ср 9.12 21:00 | The ENTIRE History of the Mitsubishi Zero | F1 | тиждень Перл-Гарбору | план |
