@@ -1001,7 +1001,9 @@
       },
       {
        "dur": 3.5,
-       "file": "Admiral_Isoroku_Yamamoto.jpg"
+       "film": "dr_894",
+       "from": 66,
+       "to": 69.5
       }
      ]
     }

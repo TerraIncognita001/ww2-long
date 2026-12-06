@@ -228,7 +228,7 @@ C = [
    film(8, "dr_un43", 410, 4, note="87 DEAD"),
    pic(9, YAMA, zoom=1.2, x=0.5, y=0.3)],
   "beats": [quote(9, "passed like a shiver over Japan",
-                  "KAMETO KUROSHIMA", "CAPTAIN, YAMAMOTO'S STAFF", (4, "dr_895", 4), (3.5, YAMA, 0))]},
+                  "KAMETO KUROSHIMA", "CAPTAIN, YAMAMOTO'S STAFF", (4, "dr_895", 4), (3.5, "dr_894", 66))]},
 
  {"title": "Out of Fuel", "mode": "action", "stamp": ["CHINA"], "sentences": [
   "But the hardest part is still ahead: night is falling over China, the fuel is running low, and the weather is getting worse.",

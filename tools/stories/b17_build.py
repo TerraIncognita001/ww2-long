@@ -446,9 +446,9 @@ STORY = {
  "pre": [{"dur": 2.8, "film": "b_ca4", "from": 148, "to": 150.8, "stamp": ["14 OCTOBER", "1943"], "sfx": "plane_flyby"}],
  "whole": [REGB],
  "tone": [EAKER, CASA, BELLECREW, ARNOLD, DOOL],
- "trims": {WRECK: [0, 0.06, 0.12, 0]},
- "thumb": {"file": LOHNE},
- "cover": {"file": LOHNE, "x": 0.5, "y": 0.5, "zoom": 1.0, "color": False,
+ "trims": {WRECK: [0, 0.06, 0.12, 0], CONTR: [0, 0, 0, 0.07]},
+ "thumb": {"file": CONTR},
+ "cover": {"file": CONTR, "x": 0.5, "y": 0.55, "zoom": 1.0, "color": False,
            "text": ["HISTORY OF THE", "B-17 FLYING FORTRESS", "IN {N} MINUTES"], "key": ["B-17", "FLYING", "FORTRESS"],
            "sizes": [96, 150, 96], "mono": True},
  "promos": [
