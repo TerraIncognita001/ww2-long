@@ -237,9 +237,9 @@ C = [
    pic(10, AA, zoom=1.05, note="300 MILES"),
    pic(11, AA, zoom=1.4, x=0.5, y=0.45)],
   "beats": [quote(2, "If the RAF continues night bombing and we bomb by day, we shall bomb them round the clock and the devil shall get no rest.",
-                  "IRA C. EAKER", "HIS MEMO TO CHURCHILL, JANUARY 1943", (5, "b_ca4", 150), (4.5, "b_ca4", 158)),
+                  "IRA C. EAKER", "HIS MEMO TO CHURCHILL, JANUARY 1943", (4, "b_ca4", 150), (4.5, "b_vege", 510)),
             quote(10, "The plane can be cut and slashed almost to pieces by enemy fire and bring its crew home.",
-                  "WALLY HOFFMAN", "B-17 PILOT, EIGHTH AIR FORCE", (4.5, "b_ca4", 247), (4, "b_vege", 497))]},
+                  "WALLY HOFFMAN", "B-17 PILOT, EIGHTH AIR FORCE", (3.5, "b_ca4", 245), (4, "b_vege", 497))]},
 
  {"title": "Memphis Belle", "mode": "people", "stamp": ["BASSINGBOURN"], "sentences": [
   "But at Bassingbourn, in England, a film director is going to war with one B-17 crew.",
@@ -288,7 +288,7 @@ C = [
    film(6, "b_berlin", 63, 3),
    film(7, "b_belle", 1298, 3.5, note="60 B-17s"),
    film(8, "b_ca4", 256, 3),
-   film(9, "b_ca4", 271, 2.5, note="25 TO 27"),
+   film(9, "b_berlin", 49, 3, note="25 TO 27"),
    film(10, "b_belle", 1430, 4),
    film(11, "b_belle", 1385, 3.5),
    film(12, "b_cs610", 35, 3.5)],
