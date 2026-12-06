@@ -1,0 +1,1729 @@
+{
+ "priority": 10,
+ "format": "entire",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Mitsubishi A6M Zero",
+ "sources": [
+  "Mitsubishi A6M Zero",
+  "Akutan Zero",
+  "Jiro Horikoshi",
+  "Saburo Sakai",
+  "Thach Weave",
+  "John Thach",
+  "Grumman F6F Hellcat",
+  "Battle of the Philippine Sea",
+  "Hiroyoshi Nishizawa",
+  "Kamikaze",
+  "Attack on Pearl Harbor",
+  "Battle of Midway",
+  "Recognition of the Japanese Zero Fighter"
+ ],
+ "title": "The ENTIRE History of the Mitsubishi A6M Zero in {N} Minutes",
+ "question": "Was the Zero's lightness its greatest strength, or the flaw that doomed it?",
+ "summary": "The Mitsubishi A6M Zero was built without armour to be the lightest, longest-ranged fighter in the world. From Horikoshi's design and its first battle over China to Pearl Harbor, the Thach weave, the captured Akutan Zero, Sakai's flight home, the Hellcat, the Great Marianas Turkey Shoot and the first kamikaze mission, this is the whole story of Japan's most famous fighter, told with wartime film, President Roosevelt's own voice and a young Ronald Reagan.",
+ "tags": [
+  "Mitsubishi Zero",
+  "A6M Zero",
+  "Zero fighter",
+  "Japanese Zero",
+  "Akutan Zero",
+  "Thach Weave",
+  "Saburo Sakai",
+  "Jiro Horikoshi",
+  "F6F Hellcat",
+  "Marianas Turkey Shoot",
+  "Pearl Harbor",
+  "kamikaze",
+  "WW2 fighters",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "A6M": "A six M",
+  "A5M": "A five M",
+  "Horikoshi": "Hoh-ree-koh-shee",
+  "Jiro": "Jee-roh",
+  "Mitsubishi": "Mit-soo-bee-shee",
+  "Nakajima": "Nah-kah-jee-mah",
+  "Akagi": "ah-kah-gee",
+  "Koga": "Koh-gah",
+  "Tadayoshi": "Tah-dah-yoh-shee",
+  "Akutan": "Ah-koo-tan",
+  "Sakai": "Sah-kai",
+  "Saburo": "Sah-boo-roh",
+  "Shindo": "Sheen-doh",
+  "Nishizawa": "Nee-shee-zah-wah",
+  "Hiroyoshi": "Hee-roh-yoh-shee",
+  "Rabaul": "Rah-bowl",
+  "Chongqing": "Chong-ching",
+  "Chennault": "Shen-ault",
+  "Thach": "Thatch",
+  "Seki": "Seh-kee",
+  "Yukio": "Yoo-kee-oh",
+  "Guadalcanal": "Gwah-dal-ka-nal",
+  "Ryujo": "Ryoo-joh",
+  "Yokohama": "Yoh-koh-hah-mah",
+  "Nagoya": "Nah-goh-yah",
+  "Marianas": "Mah-ree-ah-nas",
+  "St. Lo": "Saint Low",
+  "YS-11": "Y S eleven",
+  "B-29": "B twenty-nine",
+  "P-51": "P fifty-one",
+  "P-40": "P forty",
+  "Model 32": "Model thirty-two",
+  "O'Hare": "Oh-Hair",
+  "duralumin": "dur-al-yoo-min"
+ },
+ "films": {
+  "z_rec": {
+   "url": "https://archive.org/download/111-TF-3302/111-TF-3302.mp4",
+   "mono": true,
+   "crop": "568:424:36:2",
+   "credit": "Recognition of the Japanese Zero Fighter (1943): Army Air Forces First Motion Picture Unit, NARA 111-TF-3302 (public domain, via Internet Archive / FedFlix)"
+  },
+  "z_aslito": {
+   "url": "https://archive.org/download/NPC-4451/NPC-4451.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
+   "credit": "Aslito Airfield, Saipan, and captured Japanese planes (24 June 1944): US Navy / NARA 428-NPC-4451 (public domain, via Internet Archive)"
+  },
+  "z_lady": {
+   "url": "https://archive.org/download/NPC-2658/NPC-2658.mov",
+   "mono": true,
+   "crop": "1100:620:90:0",
+   "credit": "Trims and out-takes from 'The Fighting Lady' (1944): US Navy / NARA 428-NPC-2658 (public domain, via Internet Archive)"
+  },
+  "z_bunker": {
+   "url": "https://archive.org/download/NPC-1810/NPC-1810.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
+   "credit": "Japanese planes attacking USS Bunker Hill off Rabaul (11 November 1943): US Navy / NARA 428-NPC-1810 (public domain, via Internet Archive)"
+  },
+  "attack": {
+   "url": "https://archive.org/download/NPC-1730/NPC-1730.mov",
+   "mono": true,
+   "crop": "1012:570:134:0",
+   "credit": "Japanese Planes Bomb Pearl Harbor, 12/07/1941: US Navy / NARA NPC-1730 (public domain, via Internet Archive)"
+  },
+  "after": {
+   "url": "https://archive.org/download/NPC-1732/NPC-1732.mov",
+   "mono": true,
+   "crop": "1012:570:134:0",
+   "credit": "Damaged Planes, Hangars & Sunken Ships, Pearl Harbor, 12/08/1941: US Navy / NARA NPC-1732 (public domain, via Internet Archive)"
+  },
+  "japan": {
+   "url": "https://archive.org/download/NPC-4266/NPC-4266.mp4",
+   "mono": true,
+   "crop": "496:279:72:0",
+   "credit": "'Sea Battles off Hawaii and Malaya', Japanese film, captured: NARA NPC-4266 (public domain, via Internet Archive)"
+  },
+  "ford": {
+   "url": "https://archive.org/download/USAF-16985/USAF-16985.mov",
+   "mono": true,
+   "credit": "The Battle of Midway (John Ford, 1942): Official US Navy film, US National Archives (public domain, via Internet Archive)"
+  },
+  "flak": {
+   "url": "https://archive.org/download/NPC-11755/NPC-11755.mov",
+   "mono": true,
+   "crop": "1200:675:40:20",
+   "credit": "Task Group Under Attack Off Okinawa (16 April 1945): US Navy / NARA 428-NPC-11755 (public domain, via Internet Archive)"
+  },
+  "fall": {
+   "url": "https://archive.org/download/NPC-7818/NPC-7818.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
+   "credit": "Japanese Suicide Plane Is Shot Down (17 April 1945): US Navy / NARA 428-NPC-7818 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "fdr": {
+   "file": "Roosevelt Fireside Chat 9 December 1941.mp3",
+   "speaker": "President Franklin D. Roosevelt",
+   "date": "9 DECEMBER 1941",
+   "credit": "President Franklin D. Roosevelt, fireside chat following the declaration of war on Japan, 9 December 1941: NARA 2194627 (public domain, via Internet Archive)",
+   "text": "...Japanese forces had loosed their bombs and machine guns against our flag",
+   "excerpt": "105-125 s of the NARA 2194627 mp3"
+  },
+  "reagan": {
+   "file": "Reagan Recognition of the Zero Fighter 1943.mp3",
+   "speaker": "Ronald Reagan (as Lt. Jimmy Saunders), Army Air Forces training film, 1943",
+   "date": "1943",
+   "credit": "Recognition of the Japanese Zero Fighter (1943): Army Air Forces First Motion Picture Unit, NARA 111-TF-3302 (public domain, via Internet Archive)",
+   "text": "Excuse me, sir, but how could anybody mistake a P-40 for a Zero?",
+   "excerpt": "365-377 s of 111-TF-3302.mp4"
+  },
+  "major": {
+   "file": "AAF Training Film Dogfight a Zero 1943.mp3",
+   "speaker": "the Major in the Army Air Forces training film 'Recognition of the Japanese Zero Fighter' (1943)",
+   "date": "1943",
+   "credit": "Recognition of the Japanese Zero Fighter (1943): Army Air Forces First Motion Picture Unit, NARA 111-TF-3302 (public domain, via Internet Archive)",
+   "text": "There's just no use trying to dogfight a Zero. That's out. Your best bet is to hit fast.",
+   "excerpt": "612-624 s of 111-TF-3302.mp4"
+  },
+  "mccoy": {
+   "file": "AAF Training Film The Real McCoy 1943.mp3",
+   "speaker": "the narrator of the Army Air Forces training film 'Recognition of the Japanese Zero Fighter' (1943)",
+   "date": "1943",
+   "credit": "Recognition of the Japanese Zero Fighter (1943): Army Air Forces First Motion Picture Unit, NARA 111-TF-3302 (public domain, via Internet Archive)",
+   "text": "That's a Zero. The real McCoy.",
+   "excerpt": "50-60 s of 111-TF-3302.mp4"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "attack",
+   "from": 44,
+   "to": 46.8,
+   "stamp": [
+    "7 DECEMBER",
+    "1941"
+   ],
+   "sfx": "plane_flyby"
+  }
+ ],
+ "whole": [
+  "“Which One Would You Shoot?” Aircraft Recognition Tests, 1943 (26649804031).jpg"
+ ],
+ "tone": [
+  "Jiro Horikoshi.jpg",
+  "Tadayoshi Koga.png",
+  "John -Thach F4F3 cockpit.jpg",
+  "80-G-67990 (34733775024).jpg",
+  "Saburo Sakai in A5M Signed 1939.png",
+  "The design team for the Zero fighter.png",
+  "RabaulJapaneseEnlistedFighterPilots.jpg"
+ ],
+ "trims": {
+  "Saburo Sakai in A5M Signed 1939.png": [
+   0,
+   0.26,
+   0,
+   0
+  ]
+ },
+ "thumb": {
+  "file": "Zero Akagi Dec1941.jpg"
+ },
+ "cover": {
+  "file": "Zero Akagi Dec1941.jpg",
+  "x": 0.5,
+  "y": 0.75,
+  "zoom": 1.0,
+  "color": false,
+  "text": [
+   "HISTORY OF THE",
+   "MITSUBISHI ZERO",
+   "IN {N} MINUTES"
+  ],
+  "key": [
+   "MITSUBISHI",
+   "ZERO"
+  ],
+  "sizes": [
+   96,
+   150,
+   96
+  ],
+  "mono": true,
+  "variants": [
+   {
+    "file": "RabaulJapaneseAircraft1942.jpg",
+    "x": 0.8,
+    "y": 0.9,
+    "zoom": 1.0
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "zero_akutan",
+   "chapter": 5,
+   "sentences": [
+    "In 1942, a crashed Zero lies almost intact on a marsh in Alaska.",
+    "The Americans repair it, paint it with stars, and fly it.",
+    "Their test pilot finds its weakness: it cannot roll quickly to the right."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Crashed Zero.jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 2,
+     "file": "Mitsubishi A6M2 USA 1942.jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 3,
+     "film": "z_rec",
+     "from": 1173,
+     "to": 1177
+    }
+   ],
+   "top": "AMERICA'S|CAPTURED ZERO",
+   "key": [
+    "ZERO"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "IT CANNOT ROLL TO THE",
+    "hidden": "RIGHT"
+   },
+   "end": "WHAT IS ITS WEAKNESS?",
+   "name": "America Captured a Zero Almost Intact. Its Test Pilot Found the Weakness."
+  },
+  {
+   "id": "zero_sakai",
+   "chapter": 6,
+   "sentences": [
+    "Over Guadalcanal, a bullet hits the Zero ace Saburo Sakai in the head.",
+    "Half blind and bleeding, he is 560 nautical miles from his base.",
+    "He makes his choice: he flies home."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "z_rec",
+     "from": 1023,
+     "to": 1027
+    },
+    {
+     "s": 2,
+     "file": "Saburo Sakai in A5M Signed 1939.png",
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.5,
+     "trim": [
+      0,
+      0.26,
+      0,
+      0
+     ]
+    },
+    {
+     "s": 3,
+     "file": "RabaulJapaneseAircraft1942.jpg",
+     "zoom": 1.15
+    }
+   ],
+   "top": "ZERO ACE|HALF BLIND",
+   "key": [
+    "ZERO"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "4 H 47",
+    "line": "MIN IN THE AIR. HOW?"
+   },
+   "end": "DOES HE MAKE IT?",
+   "name": "A Bullet Hit This Zero Ace in the Head 560 Miles From Home"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 7 December 1941, Japanese Zero fighters sweep over Pearl Harbor, shooting up the American planes on the ground.",
+    "In the first months of the war, the Zero claims twelve Allied planes for every one it loses.",
+    "Its designer, Jiro Horikoshi, has made it light and agile by leaving out all armour.",
+    "So how does the most feared fighter in the Pacific end the war as a flying bomb?",
+    "And it all begins in 1937, with a list of demands that a rival company calls impossible."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "attack",
+     "from": 9,
+     "to": 12.5,
+     "stamp": [
+      "PEARL HARBOR"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "attack",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "s": 2,
+     "film": "z_rec",
+     "from": 1162,
+     "to": 1166,
+     "note": "12 TO 1"
+    },
+    {
+     "s": 3,
+     "file": "Jiro Horikoshi.jpg",
+     "reveal": [
+      0.75,
+      0.3
+     ],
+     "name": "JIRO HORIKOSHI",
+     "role": "CHIEF DESIGNER, MITSUBISHI"
+    },
+    {
+     "s": 4,
+     "film": "z_rec",
+     "from": 1181,
+     "to": 1185
+    },
+    {
+     "s": 5,
+     "file": "Akagi - A5M fighter.jpg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "fdr",
+      "from": 6.0,
+      "to": 13.4
+     },
+     "source": "PRESIDENT FRANKLIN D. ROOSEVELT · FIRESIDE CHAT, DECEMBER 9, 1941",
+     "shots": [
+      {
+       "dur": 3.7,
+       "film": "attack",
+       "from": 46,
+       "to": 49.7,
+       "source": "PRESIDENT FRANKLIN D. ROOSEVELT · FIRESIDE CHAT, DECEMBER 9, 1941"
+      },
+      {
+       "dur": 3.7,
+       "film": "attack",
+       "from": 63,
+       "to": 66.7,
+       "source": "PRESIDENT FRANKLIN D. ROOSEVELT · FIRESIDE CHAT, DECEMBER 9, 1941"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Impossible Fighter",
+   "mode": "people",
+   "stamp": [
+    "OCTOBER",
+    "1937"
+   ],
+   "sentences": [
+    "But in October 1937, the Japanese Navy asks Mitsubishi and Nakajima for a new carrier fighter, to replace its A5M.",
+    "It must be fast, climb quickly, stay in the air for hours, and turn as well as the old fighter.",
+    "It must carry two cannon and two machine guns, on wings short enough for an aircraft carrier.",
+    "Nakajima's team decides the demands cannot be met, and pulls out.",
+    "Mitsubishi's chief designer, Jiro Horikoshi, thinks they can be met, but only if the plane is as light as possible.",
+    "Most of it is built of a new, top-secret alloy, called extra super duralumin.",
+    "There is no armour for the pilot, and there are no self-sealing fuel tanks.",
+    "This makes the new fighter agile, and one of the longest-ranged fighters of the war.",
+    "But it also means that the plane is prone to catch fire and explode when it is hit.",
+    "On 1 April 1939, the first prototype flies.",
+    "The Navy accepts it in 1940, the year twenty-six hundred of the Japanese calendar, and names it after the last digit: the Type Zero."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "z_rec",
+     "from": 1173,
+     "to": 1177
+    },
+    {
+     "s": 2,
+     "file": "Akagi - A5M fighter.jpg",
+     "zoom": 1.35,
+     "x": 0.4,
+     "y": 0.5
+    },
+    {
+     "s": 3,
+     "film": "z_rec",
+     "from": 1150,
+     "to": 1153.5
+    },
+    {
+     "s": 4,
+     "file": "Genzan Zero.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "The design team for the Zero fighter.png",
+     "zoom": 1.0,
+     "name": "JIRO HORIKOSHI",
+     "role": "FRONT ROW, FOURTH FROM RIGHT"
+    },
+    {
+     "s": 6,
+     "file": "Mitsubishi A6M2 NASA GPN-2000-001245.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 7,
+     "film": "z_rec",
+     "from": 1164,
+     "to": 1168
+    },
+    {
+     "s": 8,
+     "file": "A6M2Zeros.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "film": "z_rec",
+     "from": 1176,
+     "to": 1180
+    },
+    {
+     "s": 10,
+     "film": "z_rec",
+     "from": 52,
+     "to": 55
+    },
+    {
+     "s": 11,
+     "film": "z_rec",
+     "from": 63,
+     "to": 66
+    },
+    {
+     "s": 11,
+     "film": "z_rec",
+     "from": 1158,
+     "to": 1161.5,
+     "note": "TYPE 0"
+    }
+   ]
+  },
+  {
+   "title": "Over China",
+   "mode": "action",
+   "stamp": [
+    "CHONGQING"
+   ],
+   "sentences": [
+    "But over Chongqing, in China, on 13 September 1940, the Zero scores its first victories in the air.",
+    "Thirteen Zeros, led by Lieutenant Saburo Shindo, are escorting a raid of Japanese bombers.",
+    "They attack thirty-four Soviet-built Chinese fighters.",
+    "The Japanese pilots claim twenty-seven of them, without losing a single Zero.",
+    "Chinese accounts say that at most four Zeros are damaged.",
+    "A year later, the Zeros in China have shot down ninety-nine Chinese aircraft, by one count.",
+    "In 1940, Claire Chennault, the future leader of the Flying Tigers, sends home a warning about the new fighter.",
+    "In Washington, War Department analysts reject his report as arrant nonsense.",
+    "They decide that such a performance is an aerodynamic impossibility.",
+    "Most American officers think the Japanese simply cannot build such an aircraft."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "japan",
+     "from": 440,
+     "to": 444
+    },
+    {
+     "s": 2,
+     "file": "A6M2Zeros.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 3,
+     "film": "japan",
+     "from": 508,
+     "to": 512
+    },
+    {
+     "s": 4,
+     "film": "z_rec",
+     "from": 1023,
+     "to": 1026.5,
+     "note": "27 CLAIMED"
+    },
+    {
+     "s": 5,
+     "film": "z_rec",
+     "from": 47,
+     "to": 50.5
+    },
+    {
+     "s": 6,
+     "file": "Genzan Zero.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.5
+    },
+    {
+     "s": 7,
+     "film": "z_rec",
+     "from": 312,
+     "to": 316
+    },
+    {
+     "s": 8,
+     "film": "z_rec",
+     "from": 775,
+     "to": 778.5,
+     "note": "ARRANT NONSENSE"
+    },
+    {
+     "s": 9,
+     "film": "z_rec",
+     "from": 1152,
+     "to": 1155.5
+    },
+    {
+     "s": 10,
+     "film": "z_rec",
+     "from": 780,
+     "to": 784
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "japan",
+       "from": 481,
+       "to": 484,
+       "sfx": "plane_vintage"
+      },
+      {
+       "dur": 3,
+       "film": "japan",
+       "from": 532,
+       "to": 535
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pearl Harbor",
+   "mode": "action",
+   "stamp": [
+    "HAWAII"
+   ],
+   "sentences": [
+    "But on 7 December 1941, north of Hawaii, six Japanese carriers turn into the wind.",
+    "More than forty Zeros fly in the first wave, to control the air and strafe the airfields.",
+    "One of them is photographed as it leaves the deck of the carrier Akagi.",
+    "Over Pearl Harbor, the only opposition in the air comes from a handful of American fighters and dive bombers.",
+    "More than 180 American aircraft are destroyed.",
+    "Nine Zeros are shot down.",
+    "From their wrecks, the Americans learn that the Zero has no armour and no self-sealing fuel tanks.",
+    "But they learn little else about how it flies.",
+    "At this time, 521 Zeros are active in the Pacific.",
+    "With a range of over 2,600 kilometres, they appear over battlefronts far from their carriers.",
+    "Allied commanders come to believe there are several times as many Zeros as there really are.",
+    "In 1943, an Army Air Forces training film, starring a young Ronald Reagan, still teaches pilots how to recognise it.",
+    "Its aim is to stop American pilots from shooting at their own planes by mistake."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Akagi Zero Hitokappu.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 2,
+     "file": "Carrier shokaku.jpg",
+     "zoom": 1.1,
+     "x": 0.55,
+     "y": 0.55,
+     "sfx": "plane_flyby"
+    },
+    {
+     "s": 3,
+     "file": "Zero Akagi Dec1941.jpg",
+     "zoom": 1.05,
+     "y": 0.6
+    },
+    {
+     "s": 4,
+     "map": {
+      "places": [
+       {
+        "label": "JAPAN",
+        "lat": 35.68,
+        "lon": 139.69,
+        "side": "red"
+       },
+       {
+        "label": "PEARL HARBOR",
+        "lat": 21.35,
+        "lon": -157.97,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.2
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 4,
+     "film": "attack",
+     "from": 62,
+     "to": 65.5
+    },
+    {
+     "s": 5,
+     "film": "after",
+     "from": 24,
+     "to": 28,
+     "note": "180 AIRCRAFT"
+    },
+    {
+     "s": 5,
+     "film": "after",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "s": 6,
+     "film": "attack",
+     "from": 41,
+     "to": 44
+    },
+    {
+     "s": 7,
+     "film": "after",
+     "from": 31,
+     "to": 34
+    },
+    {
+     "s": 8,
+     "film": "z_rec",
+     "from": 1185,
+     "to": 1188
+    },
+    {
+     "s": 9,
+     "file": "A6M2 on carrier Akagi 1941.jpeg",
+     "zoom": 1.05,
+     "note": "521 ZEROS"
+    },
+    {
+     "s": 10,
+     "file": "Shokaku Pearl Harbor CAP Zero.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 11,
+     "film": "z_rec",
+     "from": 56,
+     "to": 60
+    },
+    {
+     "s": 12,
+     "film": "z_rec",
+     "from": 360,
+     "to": 364
+    },
+    {
+     "s": 13,
+     "file": "“Which One Would You Shoot?” Aircraft Recognition Tests, 1943 (26649804031).jpg",
+     "zoom": 1.0
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "after",
+       "from": 50,
+       "to": 53
+      },
+      {
+       "dur": 3,
+       "film": "after",
+       "from": 64,
+       "to": 67,
+       "sfx": "fire_burning"
+      }
+     ]
+    },
+    {
+     "after": 12,
+     "audio": {
+      "src": "reagan",
+      "from": 4.85,
+      "to": 9.0
+     },
+     "source": "LT. RONALD REAGAN · ARMY AIR FORCES TRAINING FILM, 1943",
+     "shots": [
+      {
+       "dur": 4.15,
+       "film": "z_rec",
+       "from": 369.85,
+       "to": 374.0,
+       "source": "LT. RONALD REAGAN · ARMY AIR FORCES TRAINING FILM, 1943"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Thach Weave",
+   "mode": "action",
+   "stamp": [
+    "MIDWAY"
+   ],
+   "sentences": [
+    "But at Midway, on 4 June 1942, the Americans bring a new answer to the Zero.",
+    "Until now, the Zero has easily beaten the Allied fighters sent against it.",
+    "It can even out-turn the British Spitfire with ease.",
+    "A dogfight in tight turns with a Zero is likely to be fatal.",
+    "Before the war, a Navy pilot, John Thach, reads a bulletin about the Zero's agility.",
+    "At night, with matchsticks on a table, he works out an answer: the Thach weave.",
+    "Two fighters fly side by side, and when a Zero gets on the tail of one, both turn toward each other.",
+    "A Zero that follows its target flies into the guns of the wingman.",
+    "Lieutenant Butch O'Hare tests it against Thach in mock attacks, and fails every time.",
+    "At Midway, Thach uses it in combat for the first time, and it works.",
+    "The same day, Zeros over the Japanese carriers shoot down the slow American torpedo planes.",
+    "But many of the Zeros run low on ammunition and fuel, and four Japanese carriers are sunk."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ford",
+     "from": 411,
+     "to": 415
+    },
+    {
+     "s": 2,
+     "film": "z_rec",
+     "from": 1024,
+     "to": 1027
+    },
+    {
+     "s": 3,
+     "film": "z_rec",
+     "from": 1168,
+     "to": 1171.5
+    },
+    {
+     "s": 4,
+     "film": "z_rec",
+     "from": 1031,
+     "to": 1034.5
+    },
+    {
+     "s": 5,
+     "file": "John -Thach F4F3 cockpit.jpg",
+     "zoom": 1.05,
+     "name": "JOHN S. THACH",
+     "role": "LIEUTENANT COMMANDER, US NAVY"
+    },
+    {
+     "s": 6,
+     "file": "80-G-67990 (34733775024).jpg",
+     "zoom": 1.35,
+     "x": 0.65,
+     "y": 0.4
+    },
+    {
+     "s": 7,
+     "film": "z_rec",
+     "from": 786,
+     "to": 790
+    },
+    {
+     "s": 8,
+     "film": "z_rec",
+     "from": 1021,
+     "to": 1023.5
+    },
+    {
+     "s": 9,
+     "file": "80-G-67990 (34733775024).jpg",
+     "zoom": 1.05,
+     "name": "EDWARD 'BUTCH' O'HARE",
+     "role": "LEFT, WITH THACH, APRIL 1942"
+    },
+    {
+     "s": 10,
+     "film": "ford",
+     "from": 454,
+     "to": 457
+    },
+    {
+     "s": 11,
+     "film": "ford",
+     "from": 417,
+     "to": 421
+    },
+    {
+     "s": 12,
+     "film": "ford",
+     "from": 461,
+     "to": 465,
+     "note": "4 CARRIERS"
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "audio": {
+      "src": "major",
+      "from": 3.0,
+      "to": 8.3
+     },
+     "source": "U.S. ARMY AIR FORCES TRAINING FILM, 1943",
+     "shots": [
+      {
+       "dur": 5.3,
+       "film": "z_rec",
+       "from": 615,
+       "to": 620.3,
+       "source": "U.S. ARMY AIR FORCES TRAINING FILM, 1943"
+      }
+     ]
+    },
+    {
+     "after": 9,
+     "quote": {
+      "text": "Skipper, it really worked. I couldn't make any attack without seeing the nose of one of your airplanes pointed at me.",
+      "name": "EDWARD 'BUTCH' O'HARE",
+      "role": "TO THACH, AFTER THE TEST"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "z_rec",
+       "from": 1062,
+       "to": 1066.5
+      },
+      {
+       "dur": 4.5,
+       "film": "z_rec",
+       "from": 701,
+       "to": 705.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Akutan Zero",
+   "mode": "people",
+   "stamp": [
+    "DUTCH HARBOR"
+   ],
+   "sentences": [
+    "But at Dutch Harbor, in Alaska, on that same day, one Zero is hit by fire from the ground.",
+    "Its pilot is Tadayoshi Koga, a flight petty officer of nineteen.",
+    "With his oil line cut, he heads for Akutan Island, a place chosen for emergency landings.",
+    "He lowers his wheels over a grassy flat, but under the grass is water and mud.",
+    "The Zero flips onto its back, and Koga dies in the landing.",
+    "His wingmen have orders to destroy it, but they do not know if he is alive, and cannot bring themselves to fire.",
+    "On 10 July, an American patrol plane spots the wreck, almost intact.",
+    "It is shipped to San Diego, repaired, and painted with American stars.",
+    "On 20 September 1942, Lieutenant Commander Eddie Sanders takes it up for its first test flight.",
+    "Above 200 knots, its ailerons stiffen, and it rolls to the left much more easily than to the right.",
+    "And under negative acceleration, its engine cuts out.",
+    "Now American pilots know the escape: dive, then roll hard to the right.",
+    "A Japanese historian later calls its capture no less serious than the defeat at Midway.",
+    "Others point out that the Thach weave and the new Hellcat fighter are both ready before the Zero is found."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "AkutanZero3.jpg",
+     "zoom": 1.05,
+     "sfx": "plane_flyby"
+    },
+    {
+     "s": 2,
+     "file": "Tadayoshi Koga.png",
+     "reveal": [
+      0.75,
+      0.28
+     ],
+     "name": "TADAYOSHI KOGA",
+     "role": "FLIGHT PETTY OFFICER, CARRIER RYUJO"
+    },
+    {
+     "s": 3,
+     "map": {
+      "places": [
+       {
+        "label": "DUTCH HARBOR",
+        "lat": 53.89,
+        "lon": -166.54,
+        "side": "blue"
+       },
+       {
+        "label": "AKUTAN",
+        "lat": 54.13,
+        "lon": -165.78,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.2
+       ]
+      ],
+      "pad": 1.2
+     }
+    },
+    {
+     "s": 4,
+     "file": "AkutanZero3.jpg",
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.5
+    },
+    {
+     "s": 5,
+     "file": "Crashed Zero.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Crashed Zero.jpg",
+     "zoom": 1.45,
+     "x": 0.55,
+     "y": 0.6
+    },
+    {
+     "s": 7,
+     "file": "Akutan Zero shipped.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "file": "Akutan Zero in San Diego.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "file": "Mitsubishi A6M2 USA 1942.jpg",
+     "zoom": 1.05,
+     "name": "EDDIE R. SANDERS",
+     "role": "NAVY TEST PILOT, SEPTEMBER 1942"
+    },
+    {
+     "s": 10,
+     "film": "z_rec",
+     "from": 1170,
+     "to": 1174,
+     "note": "200 KNOTS"
+    },
+    {
+     "s": 11,
+     "film": "z_rec",
+     "from": 1155,
+     "to": 1158
+    },
+    {
+     "s": 12,
+     "film": "z_rec",
+     "from": 53,
+     "to": 55
+    },
+    {
+     "s": 12,
+     "film": "z_rec",
+     "from": 1024.5,
+     "to": 1027.0
+    },
+    {
+     "s": 13,
+     "file": "Mitsubishi A6M2 NASA GPN-2000-001245.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.55
+    },
+    {
+     "s": 14,
+     "file": "Grumman F6F-3 Hellcat of VF-1 in flight over California (USA), in 1943 (80-G-K-605).jpg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "audio": {
+      "src": "mccoy",
+      "from": 4.3,
+      "to": 7.1
+     },
+     "source": "U.S. ARMY AIR FORCES TRAINING FILM, 1943",
+     "shots": [
+      {
+       "dur": 2.8,
+       "film": "z_rec",
+       "from": 54.3,
+       "to": 57.099999999999994,
+       "source": "U.S. ARMY AIR FORCES TRAINING FILM, 1943"
+      }
+     ]
+    },
+    {
+     "after": 11,
+     "quote": {
+      "text": "The very first flight exposed weaknesses of the Zero which our pilots could exploit with proper tactics",
+      "name": "EDDIE R. SANDERS",
+      "role": "TEST PILOT, HIS REPORT"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "z_rec",
+       "from": 1177,
+       "to": 1181.5
+      },
+      {
+       "dur": 4,
+       "film": "z_rec",
+       "from": 1148,
+       "to": 1152
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Guadalcanal",
+   "mode": "action",
+   "stamp": [
+    "GUADALCANAL"
+   ],
+   "sentences": [
+    "But on 7 August 1942, American Marines land on Guadalcanal, and the Zeros at Rabaul must fly to meet them.",
+    "They must fly almost to the limit of their range to get there and back.",
+    "The new Model 32 Zero has lost nearly a thousand kilometres of range, and is no use for the trip.",
+    "Among the pilots is the ace Saburo Sakai.",
+    "Over Guadalcanal, the Marines' Wildcats use the Thach weave, and it confounds the Zero pilots.",
+    "That day, the return fire of American bombers hits Sakai in the head.",
+    "For a time, he is blind in his right eye, and the left side of his body is paralysed.",
+    "He thinks of diving onto an American ship.",
+    "Instead, he flies his damaged Zero 560 nautical miles back to Rabaul.",
+    "The flight takes four hours and forty-seven minutes.",
+    "He lands on his second attempt, makes his report, and collapses.",
+    "In the battles of 1942, Japan loses so many veteran pilots that its carrier air force never fully recovers."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "z_bunker",
+     "from": 298,
+     "to": 302
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "RABAUL",
+        "lat": -4.2,
+        "lon": 152.18,
+        "side": "red"
+       },
+       {
+        "label": "GUADALCANAL",
+        "lat": -9.43,
+        "lon": 160.03,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.15
+       ],
+       [
+        1,
+        0,
+        "red",
+        0.15
+       ]
+      ],
+      "pad": 2.5
+     }
+    },
+    {
+     "s": 3,
+     "file": "Zuikaku air raid.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "file": "Saburo Sakai in A5M Signed 1939.png",
+     "zoom": 1.15,
+     "x": 0.45,
+     "y": 0.5,
+     "trim": [
+      0,
+      0.26,
+      0,
+      0
+     ],
+     "name": "SABURO SAKAI",
+     "role": "ZERO ACE, TAINAN AIR GROUP"
+    },
+    {
+     "s": 5,
+     "film": "z_rec",
+     "from": 1036,
+     "to": 1039
+    },
+    {
+     "s": 5,
+     "film": "z_rec",
+     "from": 1044,
+     "to": 1046.5
+    },
+    {
+     "s": 6,
+     "film": "z_bunker",
+     "from": 24,
+     "to": 28
+    },
+    {
+     "s": 7,
+     "file": "RabaulJapaneseEnlistedFighterPilots.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "film": "z_bunker",
+     "from": 337,
+     "to": 341
+    },
+    {
+     "s": 9,
+     "file": "RabaulJapaneseAircraft1942.jpg",
+     "zoom": 1.05,
+     "note": "560 MILES"
+    },
+    {
+     "s": 10,
+     "film": "z_rec",
+     "from": 1004,
+     "to": 1007
+    },
+    {
+     "s": 11,
+     "file": "RabaulJapaneseAircraft1942.jpg",
+     "zoom": 1.5,
+     "x": 0.65,
+     "y": 0.6
+    },
+    {
+     "s": 12,
+     "file": "Aircraft prepare to launch from Japanese carrier Shōkaku during Battle of the Santa Cruz Islands, 26 October 1942 (80-G-176150).jpg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "quote": {
+      "text": "A Zero which had taken that many bullets would have been a ball of fire by now.",
+      "name": "SABURO SAKAI",
+      "role": "ZERO ACE, ON A WILDCAT HE COULD NOT BRING DOWN"
+     },
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "z_bunker",
+       "from": 305,
+       "to": 308.5
+      },
+      {
+       "dur": 3,
+       "film": "z_rec",
+       "from": 1051,
+       "to": 1054
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Hellcat",
+   "mode": "action",
+   "stamp": [
+    "MARCUS ISLAND"
+   ],
+   "sentences": [
+    "But on 31 August 1943, over Marcus Island, a new American fighter goes into battle: the Grumman Hellcat.",
+    "It has armour for the pilot, a self-sealing fuel tank, and six heavy machine guns.",
+    "Its powerful engine makes up for the extra weight.",
+    "It is built to take damage and bring its pilot home.",
+    "The Zero's small engine leaves no room for armour without losing its agility.",
+    "Japan's new Zero pilots have far less training than the men they replace.",
+    "In trials against a captured Zero, the Hellcat is faster at every altitude, and the advice is simple: do not dogfight it.",
+    "In just over two years, Grumman builds 12,275 Hellcats.",
+    "Their pilots claim thirteen Zeros for every Hellcat they lose.",
+    "The Hellcat scores three quarters of all the US Navy's victories in the air in the Pacific."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Grumman F6F-3 Hellcat of VF-1 in flight over California (USA), in 1943 (80-G-K-605).jpg",
+     "zoom": 1.15,
+     "x": 0.55,
+     "y": 0.45
+    },
+    {
+     "s": 1,
+     "film": "z_lady",
+     "from": 1,
+     "to": 5
+    },
+    {
+     "s": 2,
+     "film": "z_lady",
+     "from": 265,
+     "to": 269
+    },
+    {
+     "s": 3,
+     "film": "z_lady",
+     "from": 127,
+     "to": 130.5
+    },
+    {
+     "s": 4,
+     "film": "z_lady",
+     "from": 140,
+     "to": 144
+    },
+    {
+     "s": 5,
+     "file": "Assembly of Mitsubishi A6M5 Model 52 Zero fighers at the Koizumi Plant.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "RabaulJapaneseEnlistedFighterPilots.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 7,
+     "film": "z_lady",
+     "from": 371,
+     "to": 375
+    },
+    {
+     "s": 8,
+     "film": "z_lady",
+     "from": 152,
+     "to": 155.5,
+     "note": "12,275 HELLCATS"
+    },
+    {
+     "s": 9,
+     "film": "z_lady",
+     "from": 279,
+     "to": 283,
+     "note": "13 TO 1"
+    },
+    {
+     "s": 10,
+     "film": "z_lady",
+     "from": 9,
+     "to": 13
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "quote": {
+      "text": "I don't think I have ever flown a fighter that could match the rate of turn of the Zero. The Zero had ruled the roost totally and was the finest fighter in the world until mid-1943.",
+      "name": "ERIC BROWN",
+      "role": "CHIEF NAVAL TEST PILOT, ROYAL NAVY"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "z_rec",
+       "from": 1173,
+       "to": 1178
+      },
+      {
+       "dur": 5,
+       "film": "z_aslito",
+       "from": 244,
+       "to": 249
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Turkey Shoot",
+   "mode": "action",
+   "stamp": [
+    "19 JUNE",
+    "1944"
+   ],
+   "sentences": [
+    "But on 19 June 1944, in the Philippine Sea, Japan sends its carrier planes against the American fleet once more.",
+    "It is the largest carrier battle in history.",
+    "Many of the Japanese pilots are replacements, with too few hours of training.",
+    "Their Zero is now underpowered, fragile and essentially obsolete.",
+    "Over the American fleet, the sky fills with contrails.",
+    "In four raids, Japan sends 373 carrier aircraft, and loses 243 of them.",
+    "A pilot of the carrier Lexington says it is just like an old-time turkey shoot.",
+    "The battle becomes known as the Great Marianas Turkey Shoot.",
+    "After two days, Japan has lost three carriers and more than 350 carrier aircraft.",
+    "The Americans lose fewer than two dozen Hellcats in combat in the air.",
+    "Japan's navy can no longer fight a large carrier battle."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "flak",
+     "from": 201,
+     "to": 205
+    },
+    {
+     "s": 2,
+     "film": "z_lady",
+     "from": 374,
+     "to": 377.5
+    },
+    {
+     "s": 3,
+     "file": "Aircraft prepare to launch from Japanese carrier Shōkaku during Battle of the Santa Cruz Islands, 26 October 1942 (80-G-176150).jpg",
+     "zoom": 1.4,
+     "x": 0.4,
+     "y": 0.5
+    },
+    {
+     "s": 4,
+     "film": "z_aslito",
+     "from": 230,
+     "to": 234
+    },
+    {
+     "s": 5,
+     "file": "Fighter plane contrails in the sky.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "film": "flak",
+     "from": 210,
+     "to": 214,
+     "note": "243 OF 373"
+    },
+    {
+     "s": 7,
+     "file": "USS Lexington (CV-16), June 1944, Philippine Sea.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "file": "Fighter plane contrails in the sky.jpg",
+     "zoom": 1.45,
+     "x": 0.5,
+     "y": 0.35,
+     "note": "TURKEY SHOOT"
+    },
+    {
+     "s": 9,
+     "film": "flak",
+     "from": 231,
+     "to": 235
+    },
+    {
+     "s": 10,
+     "film": "z_lady",
+     "from": 395,
+     "to": 399
+    },
+    {
+     "s": 11,
+     "film": "z_lady",
+     "from": 273,
+     "to": 277
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "flak",
+       "from": 196,
+       "to": 199
+      },
+      {
+       "dur": 3,
+       "film": "z_bunker",
+       "from": 320,
+       "to": 323,
+       "sfx": "explosion_far"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kamikaze",
+   "mode": "action",
+   "stamp": [
+    "25 OCTOBER",
+    "1944"
+   ],
+   "sentences": [
+    "But on 25 October 1944, in the Philippines, five Zeros take off on a different kind of mission.",
+    "Their pilots mean to dive their planes, with bombs, into American ships.",
+    "They are the first mission of the Kamikaze Special Attack Force.",
+    "Their leader is Lieutenant Yukio Seki.",
+    "They are escorted by Japan's leading ace, Hiroyoshi Nishizawa.",
+    "Seki's Zero dives into the flight deck of the escort carrier St. Lo.",
+    "Its bomb sets off fires and the bomb magazine, and the carrier sinks.",
+    "The next day, Nishizawa is killed as a passenger in a transport plane.",
+    "Over the next months, more than 2,000 aircraft make such attacks.",
+    "Many of them are Zeros.",
+    "In May 1945, the last version of the Zero goes into production, built as a dive bomber, and used for kamikaze attacks too."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Nichiei 232 First Kamikaze 05 PDVD 011.JPG",
+     "zoom": 1.05,
+     "sfx": "plane_flyby"
+    },
+    {
+     "s": 2,
+     "film": "fall",
+     "from": 33,
+     "to": 37
+    },
+    {
+     "s": 3,
+     "file": "Nichiei 232 First Kamikaze 05 PDVD 011.JPG",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.6
+    },
+    {
+     "s": 4,
+     "film": "z_aslito",
+     "from": 236,
+     "to": 239
+    },
+    {
+     "s": 5,
+     "film": "z_rec",
+     "from": 1158,
+     "to": 1161
+    },
+    {
+     "s": 6,
+     "film": "flak",
+     "from": 214,
+     "to": 217.5
+    },
+    {
+     "s": 7,
+     "film": "z_bunker",
+     "from": 326,
+     "to": 330
+    },
+    {
+     "s": 8,
+     "film": "z_aslito",
+     "from": 221,
+     "to": 225
+    },
+    {
+     "s": 9,
+     "film": "flak",
+     "from": 226,
+     "to": 230,
+     "note": "2,000 AIRCRAFT"
+    },
+    {
+     "s": 10,
+     "file": "Kamikaze zero.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 11,
+     "file": "Captured Mitsubishi A6M5 in flight 1944.jpeg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "quote": {
+      "text": "I am not going on this mission for the Emperor or for the Empire ... I am going because I was ordered to.",
+      "name": "YUKIO SEKI",
+      "role": "LEADER, FIRST KAMIKAZE MISSION"
+     },
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "z_aslito",
+       "from": 240,
+       "to": 243.5
+      },
+      {
+       "dur": 3.5,
+       "film": "fall",
+       "from": 35,
+       "to": 38.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Last Zero",
+   "mode": "people",
+   "stamp": [
+    "YOKOHAMA"
+   ],
+   "sentences": [
+    "But on 29 May 1945, over Yokohama, a hundred and fifty Zeros rise against a huge American raid of B-29 bombers.",
+    "Their escorts, P-51 Mustangs, outclass the Zero high in the sky.",
+    "In Nagoya, the Zero's designer, Jiro Horikoshi, sees his old factory in ruins.",
+    "In his diary, he blames the military and the politicians for the war.",
+    "On 15 August 1945, Japan surrenders.",
+    "By then, Japan has built more than 10,000 Zeros, more than any other combat aircraft.",
+    "After the war, Horikoshi helps to design a Japanese airliner, the YS-11.",
+    "He dies in Tokyo in 1982.",
+    "Saburo Sakai survives the war, and lives until 2000.",
+    "The fighter built to be light rules the Pacific sky for a year, and pays for its lightness for the rest of the war."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "z_aslito",
+     "from": 226,
+     "to": 230
+    },
+    {
+     "s": 2,
+     "film": "z_rec",
+     "from": 1189,
+     "to": 1189.9
+    },
+    {
+     "s": 2,
+     "film": "z_lady",
+     "from": 279,
+     "to": 281.5
+    },
+    {
+     "s": 3,
+     "file": "The design team for the Zero fighter.png",
+     "zoom": 1.4,
+     "x": 0.6,
+     "y": 0.45
+    },
+    {
+     "s": 4,
+     "file": "Jiro Horikoshi.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "JIRO HORIKOSHI",
+     "role": "DESIGNER OF THE ZERO"
+    },
+    {
+     "s": 5,
+     "file": "80-G-347811 (23301569965).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Assembly of Mitsubishi A6M5 Model 52 Zero fighers at the Koizumi Plant.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.5,
+     "note": "10,000 ZEROS"
+    },
+    {
+     "s": 7,
+     "film": "z_aslito",
+     "from": 244,
+     "to": 248
+    },
+    {
+     "s": 8,
+     "film": "z_aslito",
+     "from": 252,
+     "to": 255
+    },
+    {
+     "s": 9,
+     "file": "Saburo Sakai in A5M Signed 1939.png",
+     "zoom": 1.0,
+     "trim": [
+      0,
+      0.26,
+      0,
+      0
+     ]
+    },
+    {
+     "s": 10,
+     "film": "z_rec",
+     "from": 1173,
+     "to": 1179
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "quote": {
+      "text": "we are being driven to doom. Japan is being destroyed.",
+      "name": "JIRO HORIKOSHI",
+      "role": "HIS DIARY, 1945"
+     },
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "z_aslito",
+       "from": 134,
+       "to": 136.5
+      },
+      {
+       "dur": 2.5,
+       "film": "z_aslito",
+       "from": 140,
+       "to": 142.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
