@@ -899,6 +899,42 @@
    "title": "For 21 Years, a Whole Prison Guarded One Nazi",
    "seconds": 13.9,
    "publish_at": "2026-12-09T05:00:00Z"
+  },
+  {
+   "id": "RcorYWEFRYs",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "The ENTIRE History of the Mitsubishi A6M Zero in 12 Minutes",
+   "topic": "Mitsubishi A6M Zero",
+   "seconds": 734.2,
+   "words": 1663,
+   "tts": "edge",
+   "release": "2026-12-09T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-09T21:00:00Z",
+    "q": "Was the Zero's lightness its greatest strength, or the flaw that doomed it?"
+   }
+  },
+  {
+   "id": "NUNqlag_u1g",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "RcorYWEFRYs",
+   "title": "America Captured a Zero Almost Intact. Its Test Pilot Found the Weakness.",
+   "seconds": 12.2,
+   "publish_at": "2026-12-09T21:30:00Z"
+  },
+  {
+   "id": "wqQMUqSuZbQ",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "RcorYWEFRYs",
+   "title": "A Bullet Hit This Zero Ace in the Head 560 Miles From Home",
+   "seconds": 14.3,
+   "publish_at": "2026-12-10T00:00:00Z"
   }
  ],
  "metrics": {},
