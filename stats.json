@@ -662,11 +662,7 @@
    "words": 1471,
    "tts": "edge",
    "release": "2026-12-04T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-04T21:00:00Z",
-    "q": "Was the Laconia Order a war crime, or the only answer to the bombing of a rescue?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "4SpFMdl5Ogs",
@@ -687,6 +683,42 @@
    "title": "68 People, One Lifeboat, 27 Days: The Laconia Survivors",
    "seconds": 11.2,
    "publish_at": "2026-12-05T00:00:00Z"
+  },
+  {
+   "id": "hLKhzvbSLB0",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "What Happened to Tokyo Rose After the War? The Trial of Iva Toguri",
+   "topic": "Iva Toguri D'Aquino",
+   "seconds": 609.6,
+   "words": 1409,
+   "tts": "edge",
+   "release": "2026-12-06T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-06T21:00:00Z",
+    "q": "Should Iva Toguri ever have been tried for treason, or was she the scapegoat for a name the GIs invented?"
+   }
+  },
+  {
+   "id": "WdEr56nLwM4",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "hLKhzvbSLB0",
+   "title": "Tokyo Rose Never Existed. This American Went to Prison for Her.",
+   "seconds": 13.3,
+   "publish_at": "2026-12-06T21:30:00Z"
+  },
+  {
+   "id": "-s0tA-DuuaE",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "hLKhzvbSLB0",
+   "title": "The Witnesses Against Tokyo Rose Lied. Here Is Why.",
+   "seconds": 11.1,
+   "publish_at": "2026-12-07T00:00:00Z"
   }
  ],
  "metrics": {},
