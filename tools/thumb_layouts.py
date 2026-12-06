@@ -247,7 +247,9 @@ def L_arrow(o):
 
 def L_split(o):
     """SPLIT: two pictures side by side (the person | the object, then | now, before | after), a thin white
-    seam; a name plate at the foot of each half; optional 1-2 red words in a box at the top centre."""
+    seam; a name plate at the foot of each half; optional 1-2 red words in a box at the top centre.
+    words_pos 'bottom' = the red words at the foot and the plates at the top (faces at the top of the photos)."""
+    low = o.get("words_pos") == "bottom"
     r = o.get("ratio", .5)
     lw = int(TW * r) - 4; rw = TW - lw - 8
     a = cover(load(o["pic"], o.get("grade", "tone")), lw, TH, o.get("x", .5), o.get("y", .5), o.get("zoom", 1))
@@ -260,12 +262,13 @@ def L_split(o):
             if txt:
                 f = font(58); bb = f.getbbox(txt); w = bb[2] - bb[0] + 36
                 d = ImageDraw.Draw(im, "RGBA")
-                d.rectangle((cx - w / 2, TH - 104, cx + w / 2, TH - 36), fill=(8, 8, 10, 215))
-                d.text((cx, TH - 70), txt, font=f, fill=WHITE, anchor="mm")
+                y0 = 36 if low else TH - 104
+                d.rectangle((cx - w / 2, y0, cx + w / 2, y0 + 68), fill=(8, 8, 10, 215))
+                d.text((cx, y0 + 34), txt, font=f, fill=WHITE, anchor="mm")
     if o.get("words"):
         f = fit(o["words"], 900, 150, bold=3)
         bb = f.getbbox(o["words"], stroke_width=3); w = bb[2] - bb[0] + 60; h = bb[3] - bb[1] + 40
-        x = (TW - w) / 2; y = 28
+        x = (TW - w) / 2; y = TH - h - 40 if low else 28
         d = ImageDraw.Draw(im)
         d.rectangle((x + 7, y + 9, x + w + 7, y + h + 9), fill=INK)
         d.rectangle((x, y, x + w, y + h), fill=RED)

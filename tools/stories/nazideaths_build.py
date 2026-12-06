@@ -442,7 +442,7 @@ STORY = {
  "trims": {CELL: [0.0, 0.0, 0.0, 0.05], DOEN: [0.0, 0.0, 0.0, 0.1]},
  "thumb": {"file": GOER},
  "cover": {"layout": "split", "file": HITLER, "file2": GOER, "grade": "tone", "grade2": "tone", "x": 0.5, "y": 0.3,
-           "x2": 0.5, "y2": 0.35, "plates": "HITLER|GÖRING", "words": "HOW THEY DIED",
+           "x2": 0.5, "y2": 0.35, "plates": "HITLER|GÖRING", "words": "HOW THEY DIED", "words_pos": "bottom",
            "text": ["HOW THEY DIED"], "key": ["DIED"], "note": "the fate of every major Nazi leader",
            "variants": [
             {"layout": "nickname", "file": GOER, "grade": "tone", "x": 0.5, "y": 0.35, "sub": "HE CHEATED THE",
