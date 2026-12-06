@@ -1,0 +1,1672 @@
+{
+ "priority": 10,
+ "format": "entire",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Doolittle Raid",
+ "sources": [
+  "Doolittle Raid",
+  "Jimmy Doolittle",
+  "USS Hornet (CV-8)",
+  "North American B-25 Mitchell",
+  "Zhejiang-Jiangxi campaign",
+  "William F. Halsey Jr.",
+  "Enemy Airmen's Act",
+  "Jacob DeShazer",
+  "Marc Mitscher",
+  "Robert J. Meder",
+  "Richard E. Cole",
+  "Battle of Midway"
+ ],
+ "title": "The ENTIRE History of the Doolittle Raid in {N} Minutes",
+ "question": "Was the Doolittle Raid worth sixteen bombers and the revenge Japan took on China?",
+ "summary": "Four months after Pearl Harbor, sixteen Army B-25 bombers took off from the carrier Hornet to bomb Tokyo. From Roosevelt's order and the 20-cent bombsight to the launch ten hours early, the crash-landings in China, the captured raiders, Japan's revenge in Zhejiang and the road to Midway, this is the whole story of the Doolittle Raid, told with US Navy film and Roosevelt's own voice.",
+ "tags": [
+  "Doolittle Raid",
+  "Jimmy Doolittle",
+  "USS Hornet",
+  "B-25 Mitchell",
+  "Tokyo raid",
+  "Pearl Harbor",
+  "Doolittle Raiders",
+  "Halsey",
+  "Midway",
+  "Pacific War",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "Doolittle": "Doo-little",
+  "Mitscher": "Mitch-er",
+  "Ryuho": "Ree-oo-ho",
+  "Yokosuka": "Yo-kos-ka",
+  "Quzhou": "Choo-joe",
+  "Nanchang": "Nan-chahng",
+  "Nanjing": "Nan-jing",
+  "Zhejiang": "Juh-jyahng",
+  "Jiangxi": "Jyahng-shee",
+  "Zhuzhou": "Joo-joe",
+  "Vladivostok": "Vla-di-vos-tok",
+  "Kuroshima": "Koo-ro-shee-ma",
+  "Kameto": "Ka-meh-to",
+  "DeShazer": "De-shay-zer",
+  "Meder": "Meh-der",
+  "Eglin": "Egg-lin",
+  "Alameda": "Ala-mee-da",
+  "Shangri-La": "Shang-gree-lah",
+  "Wendelin": "Ven-de-lin",
+  "Dunker": "Doon-ker",
+  "Tojo": "Toe-joe",
+  "Yamamoto": "Ya-ma-mo-to",
+  "B-25": "B twenty-five",
+  "B-25s": "B twenty-fives",
+  "paratyphoid": "para-tie-foid"
+ },
+ "films": {
+  "dr_894": {
+   "url": "https://archive.org/download/NPC-894/NPC-894.mov",
+   "mono": true,
+   "credit": "B-25s Launched, USS Hornet (1942): US Navy / NARA NPC-894 (public domain, via Internet Archive)"
+  },
+  "dr_895": {
+   "url": "https://archive.org/download/NPC-895/NPC-895.mov",
+   "mono": true,
+   "credit": "B-25s Launched, Tokyo Raid (1942): US Navy / NARA NPC-895 (public domain, via Internet Archive)"
+  },
+  "dr_893": {
+   "url": "https://archive.org/download/NPC-893/NPC-893.mov",
+   "mono": true,
+   "credit": "B-25's Launched, Tokyo Raid (1942): US Navy / NARA NPC-893 (public domain, via Internet Archive)"
+  },
+  "dr_col": {
+   "url": "https://archive.org/download/NPC-12472/428-npc-12472%20B-25s%20Take%20Off%20USS%20Hornet%20For%201st%20Tokyo%20Raid%201942.mp4",
+   "credit": "B-25s Take Off USS Hornet for 1st Tokyo Raid (1942, colour): US Navy / NARA 428-NPC-12472 (public domain, via Internet Archive)"
+  },
+  "dr_un43": {
+   "url": "https://archive.org/download/ARC-38955/ARC-38955.mov",
+   "mono": true,
+   "credit": "United News, April 1943, 'Carrier Revealed as Base for Air Raid on Tokyo': OWI / NARA 38955 (public domain, via Internet Archive)"
+  },
+  "dr_un44": {
+   "url": "https://archive.org/download/ARC-39000/ARC-39000.mov",
+   "mono": true,
+   "credit": "United News, February 1944: OWI / NARA 39000 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "fdr": {
+   "file": "Roosevelt Fireside Chat 28 April 1942.mp3",
+   "speaker": "Franklin D. Roosevelt",
+   "date": "28 APRIL 1942",
+   "credit": "President Franklin D. Roosevelt, fireside chat of 28 April 1942: NARA 2198547 (public domain, via Internet Archive)",
+   "text": "It is even reported from Japan that somebody has dropped bombs on Tokyo.",
+   "excerpt": "550-590 s of FDR19420428 mp3"
+  },
+  "raider": {
+   "file": "Army-Navy Screen Magazine 6 I Was There 1943.mp3",
+   "speaker": "Doolittle raiders Ted Lawson and Dean Davenport; General H. H. Arnold",
+   "date": "1943",
+   "credit": "The Army-Navy Screen Magazine No. 6, 'I Was There' (1943): US Army Signal Corps (public domain, via Internet Archive)",
+   "text": "It all had been planned out on paper, but this was the first real test. The first time anyone tried to boost a land plane that size off the deck of a carrier. / (Arnold) the Japanese have executed several of your brave comrades who took part in the first Tokyo raid.",
+   "excerpt": "140-254 s of '02 I Was There Doolittle Raid.mp4'"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "dr_894",
+   "from": 324.5,
+   "to": 327.3,
+   "stamp": [
+    "18 APRIL",
+    "1942"
+   ],
+   "sfx": "plane_flyby"
+  }
+ ],
+ "whole": [
+  "Map showing Doolittle Raid targets and landing fields.jpg",
+  "Doolittle Raider RL Hite blindfolded by Japanese 1942.jpg",
+  "Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942).jpg"
+ ],
+ "tone": [
+  "FDR addressing Congress on the Declaration of War, December 8, 1941.jpg",
+  "Lieutenant Colonel James H. Doolittle and Captain Marc A. Mitscher with USAAF aircrews aboard USS Hornet (CV-8), in April 1942 (NH 64472).jpg",
+  "Doolittle LtCol g41191.jpg",
+  "111-SC-92993 (33570733894).jpg",
+  "James H. Doolittle receiving Medal of Honor, 1942 (34371208606).jpg",
+  "Members of the Doolittle Raid after receiving the Distinguished Flying Cross at ceremonies in Washington D.C (1942).jpg",
+  "Doolittle Raider RL Hite blindfolded by Japanese 1942.jpg",
+  "Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942).jpg",
+  "208-N-9092-P (33602873133).jpg",
+  "Doolittle Raid crew of Lt Hoover in China 1942.jpg",
+  "Madame Chiang Kai-shek awarding the Military Order of China to BG James H. Doolittle, 1942 (24125985560).jpg",
+  "Admiral_Isoroku_Yamamoto.jpg"
+ ],
+ "trims": {
+  "Lieutenant Colonel James H. Doolittle and Captain Marc A. Mitscher with USAAF aircrews aboard USS Hornet (CV-8), in April 1942 (NH 64472).jpg": [
+   0.03,
+   0.03,
+   0.03,
+   0.03
+  ]
+ },
+ "thumb": {
+  "file": "USS Hornet (CV-8) launching B-25 bomber during the Doolittle Raid on 18 April 1942 (80-G-41197).jpg"
+ },
+ "cover": {
+  "file": "USS Hornet (CV-8) launching B-25 bomber during the Doolittle Raid on 18 April 1942 (80-G-41197).jpg",
+  "x": 0.5,
+  "y": 0.62,
+  "zoom": 1.0,
+  "color": false,
+  "text": [
+   "HISTORY OF THE",
+   "DOOLITTLE RAID",
+   "IN {N} MINUTES"
+  ],
+  "key": [
+   "DOOLITTLE",
+   "RAID"
+  ],
+  "sizes": [
+   96,
+   150,
+   96
+  ],
+  "mono": true
+ },
+ "promos": [
+  {
+   "id": "doolittle_launch",
+   "chapter": 3,
+   "sentences": [
+    "Sixteen bombers wait on a carrier for the attack on Tokyo.",
+    "Then a Japanese boat sees the fleet, and they are still far from Japan.",
+    "Doolittle makes his choice: launch ten hours early."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 307,
+     "to": 311
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 365,
+     "to": 369
+    },
+    {
+     "s": 3,
+     "film": "dr_894",
+     "from": 292,
+     "to": 297
+    }
+   ],
+   "top": "16 BOMBERS,|ONE CARRIER",
+   "key": [
+    "BOMBERS"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "467",
+    "line": "FEET OF DECK. DID THEY MAKE IT?"
+   },
+   "end": "DID THEY MAKE IT?",
+   "name": "16 Army Bombers Took Off From a Carrier to Hit Tokyo (1942)"
+  },
+  {
+   "id": "doolittle_medal",
+   "chapter": 8,
+   "sentences": [
+    "Every bomber of the raid on Tokyo is lost.",
+    "Their leader tells his crew the raid is a failure, and expects a court-martial.",
+    "Instead, the President gives him: the Medal of Honor."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 505,
+     "to": 509
+    },
+    {
+     "s": 2,
+     "file": "208-N-9092-P (33602873133).jpg",
+     "zoom": 1.2
+    },
+    {
+     "s": 3,
+     "film": "dr_un44",
+     "from": 480,
+     "to": 485
+    }
+   ],
+   "top": "HE EXPECTED A|COURT-MARTIAL",
+   "key": [
+    "COURT-MARTIAL"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "INSTEAD HE GETS THE",
+    "hidden": "MEDAL OF HONOR"
+   },
+   "end": "WHAT DID HE GET?",
+   "name": "He Lost Every Bomber. Then Roosevelt Gave Him the Medal of Honor."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "At 8:20 in the morning, in a gale far out in the Pacific, an American Army bomber takes off from an aircraft carrier.",
+    "None of the B-25 pilots has ever taken off from a carrier before, and none of them can land back on it.",
+    "Their leader is Lieutenant Colonel Jimmy Doolittle, and his target is Tokyo.",
+    "A few days later, Doolittle expects to be court-martialled. Why?",
+    "And it all begins two weeks after Pearl Harbor, at the White House."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_894",
+     "from": 292,
+     "to": 295.5,
+     "stamp": [
+      "PACIFIC OCEAN"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "dr_894",
+     "from": 296,
+     "to": 299
+    },
+    {
+     "s": 2,
+     "film": "dr_893",
+     "from": 112,
+     "to": 116
+    },
+    {
+     "s": 2,
+     "film": "dr_894",
+     "from": 306,
+     "to": 309
+    },
+    {
+     "s": 3,
+     "film": "dr_894",
+     "from": 46,
+     "to": 50,
+     "name": "JIMMY DOOLITTLE",
+     "role": "LIEUTENANT COLONEL, U.S. ARMY AIR FORCES"
+    },
+    {
+     "s": 3,
+     "film": "dr_895",
+     "from": 157,
+     "to": 160,
+     "note": "TOKYO"
+    },
+    {
+     "s": 4,
+     "file": "Doolittle LtCol g41191.jpg",
+     "zoom": 1.15,
+     "x": 0.6,
+     "y": 0.35
+    },
+    {
+     "s": 4,
+     "film": "dr_894",
+     "from": 362,
+     "to": 365
+    },
+    {
+     "s": 5,
+     "file": "FDR addressing Congress on the Declaration of War, December 8, 1941.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "fdr",
+      "from": 6.95,
+      "to": 16.05
+     },
+     "source": "PRESIDENT ROOSEVELT · FIRESIDE CHAT, 28 APRIL 1942",
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "dr_895",
+       "from": 132,
+       "to": 136.5,
+       "source": "PRESIDENT ROOSEVELT · FIRESIDE CHAT, 28 APRIL 1942"
+      },
+      {
+       "dur": 4.6,
+       "film": "dr_un43",
+       "from": 307,
+       "to": 311.6,
+       "source": "PRESIDENT ROOSEVELT · FIRESIDE CHAT, 28 APRIL 1942"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Strike Back",
+   "mode": "people",
+   "stamp": [
+    "WHITE HOUSE"
+   ],
+   "sentences": [
+    "But at the White House, on 21 December 1941, America has nothing to hit Japan with.",
+    "President Roosevelt tells his Joint Chiefs that Japan should be bombed as soon as possible, to boost morale after Pearl Harbor.",
+    "On 10 January 1942, a Navy captain, Francis Low, has an idea.",
+    "He thinks twin-engined Army bombers could be launched from an aircraft carrier.",
+    "They will need a range of 2,400 nautical miles, with two thousand pounds of bombs.",
+    "The B-25 Mitchell best meets the mission's needs.",
+    "On 3 February, two of them are flown off the deck of the carrier Hornet, near Norfolk, without difficulty.",
+    "To lead the raid, the Army picks Jimmy Doolittle, a famous racing pilot.",
+    "Before the war, he has won the three big air racing trophies of his time.",
+    "He wants the raid to make the Japanese doubt their leaders, and to lift America.",
+    "The bombers are stripped and changed.",
+    "The lower gun turret is removed, and new fuel cells raise the fuel from 646 to 1,141 gallons.",
+    "Broomsticks go into the tail cone, as mock gun barrels.",
+    "The secret Norden bombsight is replaced by a makeshift sight, the Mark Twain, which costs just 20 cents.",
+    "From 1 March, at Eglin Field in Florida, the crews train for three weeks.",
+    "They practise short take-offs, low-level and night flying, and navigation over water."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "FDR 1944 Color Portrait.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "file": "FDR addressing Congress on the Declaration of War, December 8, 1941.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "FRANKLIN D. ROOSEVELT",
+     "role": "PRESIDENT OF THE UNITED STATES"
+    },
+    {
+     "s": 3,
+     "film": "dr_un43",
+     "from": 296,
+     "to": 299
+    },
+    {
+     "s": 4,
+     "film": "dr_895",
+     "from": 0,
+     "to": 4
+    },
+    {
+     "s": 5,
+     "file": "Map showing Doolittle Raid targets and landing fields.jpg",
+     "card": true,
+     "note": "2,400 MILES"
+    },
+    {
+     "s": 6,
+     "film": "dr_893",
+     "from": 96,
+     "to": 100
+    },
+    {
+     "s": 7,
+     "film": "dr_un43",
+     "from": 303,
+     "to": 306.5
+    },
+    {
+     "s": 8,
+     "film": "dr_894",
+     "from": 52,
+     "to": 56
+    },
+    {
+     "s": 9,
+     "film": "dr_894",
+     "from": 50,
+     "to": 53
+    },
+    {
+     "s": 10,
+     "file": "Lieutenant Colonel James H. Doolittle and Captain Marc A. Mitscher with USAAF aircrews aboard USS Hornet (CV-8), in April 1942 (NH 64472).jpg",
+     "zoom": 1.5,
+     "x": 0.48,
+     "y": 0.35,
+     "trim": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+     ]
+    },
+    {
+     "s": 11,
+     "film": "dr_un43",
+     "from": 389,
+     "to": 392
+    },
+    {
+     "s": 12,
+     "film": "dr_un43",
+     "from": 382,
+     "to": 385
+    },
+    {
+     "s": 13,
+     "film": "dr_893",
+     "from": 100,
+     "to": 104
+    },
+    {
+     "s": 14,
+     "film": "dr_un43",
+     "from": 392,
+     "to": 395.5,
+     "note": "20 CENTS"
+    },
+    {
+     "s": 15,
+     "file": "Doolittle B-25 testing at Wagner Field FL - March 1942.jpg",
+     "zoom": 1.1,
+     "stamp": [
+      "EGLIN FIELD"
+     ]
+    },
+    {
+     "s": 16,
+     "film": "dr_895",
+     "from": 157,
+     "to": 161
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "An attack on the Japanese homeland would cause confusion in the minds of the Japanese people and sow doubt about the reliability of their leaders.",
+      "name": "JIMMY DOOLITTLE",
+      "role": "HIS AUTOBIOGRAPHY"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "dr_894",
+       "from": 58,
+       "to": 63
+      },
+      {
+       "dur": 5,
+       "file": "Lieutenant Colonel James H. Doolittle and Captain Marc A. Mitscher with USAAF aircrews aboard USS Hornet (CV-8), in April 1942 (NH 64472).jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shangri-La",
+   "mode": "action",
+   "stamp": [
+    "ALAMEDA"
+   ],
+   "sentences": [
+    "But the bombers cannot fly themselves to Japan: on 1 April 1942, at Alameda in California, they are loaded onto the Hornet.",
+    "Sixteen B-25s, with five-man crews, are tied down on her flight deck in the order of launch.",
+    "Her own fighters are stowed below decks, to make room.",
+    "On 2 April, the Hornet sails from San Francisco Bay, with the sixteen bombers in clear view.",
+    "At noon the next day, a Navy blimp lowers the last missing parts onto her deck.",
+    "In the mid-Pacific, north of Hawaii, she meets the carrier Enterprise.",
+    "The Enterprise's fighters and scout planes will protect the force, because the Hornet cannot fly hers.",
+    "The force commander is Admiral William Halsey.",
+    "On deck, Doolittle wires Japanese medals to the bombs.",
+    "They are friendship medals, given to Americans by Japan before the war.",
+    "The plan is to launch within range of Japan, bomb, and fly on to airfields in China."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 307,
+     "to": 311,
+     "note": "16 BOMBERS"
+    },
+    {
+     "s": 1,
+     "file": "NH 53296 Doolittle Raid on Japan, 18 April 1942.tif",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 313,
+     "to": 317
+    },
+    {
+     "s": 2,
+     "film": "dr_893",
+     "from": 160,
+     "to": 164
+    },
+    {
+     "s": 3,
+     "film": "dr_un43",
+     "from": 386,
+     "to": 389
+    },
+    {
+     "s": 4,
+     "file": "Hornet CV8 en route to Japan.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 5,
+     "film": "dr_893",
+     "from": 164,
+     "to": 167
+    },
+    {
+     "s": 6,
+     "file": "USS Hornet (CV-8) and USS Enterprise (CV-6) underway at sea in April 1942 (80-G-324201).jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 7,
+     "film": "dr_col",
+     "from": 457,
+     "to": 461
+    },
+    {
+     "s": 7,
+     "file": "USS Northampton (CA-26) refueling from USS Cimarron (AO-22) in April 1942.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 8,
+     "film": "dr_col",
+     "from": 377,
+     "to": 381,
+     "name": "WILLIAM F. HALSEY",
+     "role": "VICE ADMIRAL, U.S. NAVY"
+    },
+    {
+     "s": 9,
+     "film": "dr_894",
+     "from": 358,
+     "to": 362
+    },
+    {
+     "s": 9,
+     "film": "dr_894",
+     "from": 364,
+     "to": 367
+    },
+    {
+     "s": 10,
+     "file": "111-SC-92993 (33570733894).jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.6
+    },
+    {
+     "s": 11,
+     "film": "dr_894",
+     "from": 60,
+     "to": 64
+    },
+    {
+     "s": 11,
+     "map": {
+      "places": [
+       {
+        "label": "HORNET",
+        "lat": 35.0,
+        "lon": 154.0,
+        "side": "blue"
+       },
+       {
+        "label": "TOKYO",
+        "lat": 35.68,
+        "lon": 139.69,
+        "side": "red"
+       },
+       {
+        "label": "ZHUZHOU",
+        "lat": 27.83,
+        "lon": 113.15,
+        "side": "blue"
+       },
+       {
+        "label": "VLADIVOSTOK",
+        "lat": 43.12,
+        "lon": 131.89,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 4
+     }
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "dr_895",
+       "from": 134,
+       "to": 137,
+       "sfx": "ov/ocean_waves"
+      },
+      {
+       "dur": 2.5,
+       "film": "dr_895",
+       "from": 9,
+       "to": 11.5
+      },
+      {
+       "dur": 2.5,
+       "film": "dr_col",
+       "from": 453,
+       "to": 455.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ten Hours Early",
+   "mode": "action",
+   "stamp": [
+    "7:38 A.M."
+   ],
+   "sentences": [
+    "But at 7:38 a.m. on 18 April, a Japanese picket boat sights the task force.",
+    "The cruiser Nashville sinks it with gunfire, and picks up five of its eleven crew.",
+    "The task force is still about 650 nautical miles from Japan.",
+    "Doolittle and the Hornet's captain, Marc Mitscher, decide to launch at once.",
+    "It is ten hours early, and 170 nautical miles farther from Japan than planned.",
+    "The sea is rough, and the bombers are heavy with fuel and bombs.",
+    "A gale of more than forty knots churns the sea, with waves of thirty feet.",
+    "Doolittle's plane has just 467 feet of deck to take off.",
+    "He goes first, and his bomber almost hits the water before it pulls up.",
+    "One by one, the others follow him into the air.",
+    "In under an hour, all sixteen bombers launch safely.",
+    "Now they will reach Japan in daylight, and China after dark."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 365,
+     "to": 369
+    },
+    {
+     "s": 1,
+     "file": "USS Nashville (CL-43) firing at a Japanese picket boat on 18 April 1942 (NH 97500).jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 370,
+     "to": 373.5
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 374,
+     "to": 378
+    },
+    {
+     "s": 3,
+     "film": "dr_895",
+     "from": 136,
+     "to": 140,
+     "note": "650 MILES"
+    },
+    {
+     "s": 4,
+     "film": "dr_894",
+     "from": 370,
+     "to": 372.5,
+     "name": "MARC MITSCHER",
+     "role": "CAPTAIN, USS HORNET"
+    },
+    {
+     "s": 4,
+     "film": "dr_894",
+     "from": 64,
+     "to": 67
+    },
+    {
+     "s": 5,
+     "film": "dr_895",
+     "from": 140,
+     "to": 144,
+     "note": "10 HOURS EARLY"
+    },
+    {
+     "s": 6,
+     "film": "dr_893",
+     "from": 108,
+     "to": 112
+    },
+    {
+     "s": 7,
+     "film": "dr_895",
+     "from": 144,
+     "to": 147
+    },
+    {
+     "s": 8,
+     "file": "B-25B taking off USS Hornet 18Apr1942.jpeg",
+     "zoom": 1.0
+    },
+    {
+     "s": 9,
+     "film": "dr_un43",
+     "from": 396,
+     "to": 400,
+     "sfx": "plane_flyby"
+    },
+    {
+     "s": 9,
+     "film": "dr_un43",
+     "from": 420,
+     "to": 424
+    },
+    {
+     "s": 10,
+     "film": "dr_894",
+     "from": 314,
+     "to": 318
+    },
+    {
+     "s": 10,
+     "file": "Army B-25 (Doolittle Raid).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 11,
+     "film": "dr_894",
+     "from": 326,
+     "to": 330
+    },
+    {
+     "s": 11,
+     "file": "USS Hornet (CV-8) launching B-25 bomber during the Doolittle Raid on 18 April 1942 (80-G-41197).jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 12,
+     "film": "dr_893",
+     "from": 122,
+     "to": 126
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "audio": {
+      "src": "raider",
+      "from": 10.7,
+      "to": 18.85
+     },
+     "source": "A DOOLITTLE RAIDER · 'I WAS THERE', ARMY-NAVY SCREEN MAGAZINE, 1943",
+     "shots": [
+      {
+       "dur": 4,
+       "film": "dr_894",
+       "from": 290,
+       "to": 294,
+       "source": "A DOOLITTLE RAIDER · 'I WAS THERE', ARMY-NAVY SCREEN MAGAZINE, 1943"
+      },
+      {
+       "dur": 4.2,
+       "film": "dr_894",
+       "from": 333,
+       "to": 337.2,
+       "source": "A DOOLITTLE RAIDER · 'I WAS THERE', ARMY-NAVY SCREEN MAGAZINE, 1943"
+      }
+     ]
+    },
+    {
+     "after": 11,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "dr_894",
+       "from": 342,
+       "to": 345,
+       "sfx": "plane_flyby"
+      },
+      {
+       "dur": 2.5,
+       "film": "dr_895",
+       "from": 160,
+       "to": 162.5
+      },
+      {
+       "dur": 2.5,
+       "film": "dr_col",
+       "from": 462,
+       "to": 464.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Over Japan",
+   "mode": "action",
+   "stamp": [
+    "TOKYO"
+   ],
+   "sentences": [
+    "But Tokyo is not ready: the bombers begin arriving over Japan about noon, six hours after launch.",
+    "They climb to 1,500 feet, and bomb ten military and industrial targets in Tokyo.",
+    "Others hit Yokohama, Yokosuka, Nagoya, Kobe and Osaka.",
+    "At Yokosuka, a bomb strikes the nearly completed light carrier Ryuho, and delays her launch until November.",
+    "Six schools and an army hospital are also hit.",
+    "Some bombers meet anti-aircraft fire and a few fighters, but no bomber is shot down.",
+    "The raiders claim three Japanese fighters shot down.",
+    "The Japanese press claims that nine have been shot down, but there are no pictures of crashed planes.",
+    "After the war, the count is 87 dead and 151 seriously injured, and children are among those killed.",
+    "For the Japanese Navy, it is a shock.",
+    "One officer mocks the Army for claiming nine bombers shot down, rather than not even one."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_895",
+     "from": 160,
+     "to": 163.5
+    },
+    {
+     "s": 1,
+     "file": "Map showing Doolittle Raid targets and landing fields.jpg",
+     "card": true
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 424,
+     "to": 427.5,
+     "note": "1,500 FEET"
+    },
+    {
+     "s": 3,
+     "film": "dr_894",
+     "from": 336,
+     "to": 340
+    },
+    {
+     "s": 4,
+     "film": "dr_un43",
+     "from": 405,
+     "to": 409
+    },
+    {
+     "s": 5,
+     "film": "dr_895",
+     "from": 162,
+     "to": 165
+    },
+    {
+     "s": 6,
+     "film": "dr_894",
+     "from": 300,
+     "to": 304
+    },
+    {
+     "s": 7,
+     "film": "dr_894",
+     "from": 320,
+     "to": 322.5
+    },
+    {
+     "s": 8,
+     "film": "dr_893",
+     "from": 124,
+     "to": 127.5
+    },
+    {
+     "s": 9,
+     "film": "dr_un43",
+     "from": 410,
+     "to": 414,
+     "note": "87 DEAD"
+    },
+    {
+     "s": 10,
+     "file": "Admiral_Isoroku_Yamamoto.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 11,
+     "film": "dr_un43",
+     "from": 408,
+     "to": 411
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "passed like a shiver over Japan",
+      "name": "KAMETO KUROSHIMA",
+      "role": "CAPTAIN, YAMAMOTO'S STAFF"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "film": "dr_895",
+       "from": 4,
+       "to": 8
+      },
+      {
+       "dur": 3.5,
+       "file": "Admiral_Isoroku_Yamamoto.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Out of Fuel",
+   "mode": "action",
+   "stamp": [
+    "CHINA"
+   ],
+   "sentences": [
+    "But the hardest part is still ahead: night is falling over China, the fuel is running low, and the weather is getting worse.",
+    "Halsey never sends the planned signal to the Chinese airfields.",
+    "On the ground, the beacons and the runway lights stay off.",
+    "None of the bombers would reach China without a tail wind that pushes them on for seven hours.",
+    "All fifteen reach the Chinese coast after thirteen hours in the air.",
+    "Then the crews bail out in the dark, or crash-land along the coast.",
+    "One crew ditches in the sea, and two of its men drown.",
+    "Doolittle comes down in a rice paddy, near Quzhou.",
+    "He and his crew are helped by Chinese soldiers and civilians, and by John Birch, an American missionary.",
+    "One bomber, Captain Edward York's, flies to the Soviet Union instead.",
+    "It lands near Vladivostok, and the crew is interned.",
+    "It is the longest combat mission ever flown by the B-25, about 2,250 nautical miles.",
+    "Chinese soldiers and civilians hide the Americans and lead them to safety.",
+    "Of the eighty men, three are killed, and eight are captured by the Japanese."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_col",
+     "from": 466,
+     "to": 470
+    },
+    {
+     "s": 1,
+     "film": "dr_895",
+     "from": 166,
+     "to": 168
+    },
+    {
+     "s": 2,
+     "file": "VAdm Halsey on USS Enterprise (CV-6) in April 1942.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 3,
+     "film": "dr_col",
+     "from": 444,
+     "to": 447
+    },
+    {
+     "s": 4,
+     "map": {
+      "places": [
+       {
+        "label": "HORNET",
+        "lat": 35.0,
+        "lon": 154.0,
+        "side": "blue"
+       },
+       {
+        "label": "TOKYO",
+        "lat": 35.68,
+        "lon": 139.69,
+        "side": "red"
+       },
+       {
+        "label": "ZHUZHOU",
+        "lat": 27.83,
+        "lon": 113.15,
+        "side": "blue"
+       },
+       {
+        "label": "VLADIVOSTOK",
+        "lat": 43.12,
+        "lon": 131.89,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 5,
+     "film": "dr_col",
+     "from": 470,
+     "to": 474,
+     "note": "13 HOURS"
+    },
+    {
+     "s": 6,
+     "film": "dr_un43",
+     "from": 505,
+     "to": 509,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 6,
+     "film": "dr_un43",
+     "from": 512,
+     "to": 516
+    },
+    {
+     "s": 7,
+     "film": "dr_895",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "s": 8,
+     "file": "Wreckage of Major General James Doolittle’s plane.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 9,
+     "file": "208-N-9092-P (33602873133).jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 10,
+     "file": "B-25 40-2242 Doolittle Raider.jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 11,
+     "film": "dr_col",
+     "from": 449,
+     "to": 452
+    },
+    {
+     "s": 12,
+     "film": "dr_un43",
+     "from": 418,
+     "to": 422,
+     "note": "2,250 MILES"
+    },
+    {
+     "s": 13,
+     "film": "dr_un43",
+     "from": 524,
+     "to": 528
+    },
+    {
+     "s": 13,
+     "file": "Doolittle Raid crew of Lt Hoover in China 1942.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 14,
+     "file": "208-N-9092-P (33602873133).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "dr_un43",
+       "from": 516,
+       "to": 519,
+       "sfx": "low_rumble"
+      },
+      {
+       "dur": 2.5,
+       "film": "dr_un43",
+       "from": 520,
+       "to": 522.5
+      },
+      {
+       "dur": 2.5,
+       "film": "dr_un43",
+       "from": 526,
+       "to": 528.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Captured",
+   "mode": "people",
+   "stamp": [
+    "CAPTURED"
+   ],
+   "sentences": [
+    "But two crews are captured by Japanese forces in eastern China.",
+    "Eight Americans are now prisoners.",
+    "One of them is Robert Hite.",
+    "Japan writes a new law for them, the Enemy Airmen's Act, so that Allied airmen can be tried and punished.",
+    "All eight are tried and sentenced to death.",
+    "They are kept on a starvation diet, and their health quickly gets worse.",
+    "On the urging of Prime Minister Tojo, the Emperor commutes five sentences to life imprisonment.",
+    "The other three, Dean Hallmark, William Farrow and Harold Spatz, are executed by a firing squad.",
+    "Robert Meder dies in captivity, in Nanjing, on 1 December 1943.",
+    "After the war, Farrow, Hallmark and Meder are buried with full military honors at Arlington.",
+    "Four Japanese officers are found guilty of war crimes against the captured raiders.",
+    "The four survivors spend 40 months as prisoners, 34 of them in solitary confinement.",
+    "One of them, Jacob DeShazer, returns to Japan after the war, as a missionary."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942).jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 512,
+     "to": 515
+    },
+    {
+     "s": 2,
+     "file": "Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942).jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.35,
+     "note": "8 CAPTURED"
+    },
+    {
+     "s": 3,
+     "file": "Doolittle Raider RL Hite blindfolded by Japanese 1942.jpg",
+     "zoom": 1.15,
+     "x": 0.45,
+     "y": 0.35,
+     "name": "ROBERT HITE",
+     "role": "CO-PILOT, BOMBER 16"
+    },
+    {
+     "s": 4,
+     "film": "dr_un43",
+     "from": 377,
+     "to": 380.5
+    },
+    {
+     "s": 5,
+     "file": "Doolittle Raider RL Hite blindfolded by Japanese 1942.jpg",
+     "zoom": 1.6,
+     "x": 0.45,
+     "y": 0.3
+    },
+    {
+     "s": 6,
+     "film": "dr_894",
+     "from": 44.5,
+     "to": 47.0
+    },
+    {
+     "s": 7,
+     "film": "dr_un43",
+     "from": 380,
+     "to": 382.5
+    },
+    {
+     "s": 8,
+     "film": "dr_894",
+     "from": 67,
+     "to": 70
+    },
+    {
+     "s": 9,
+     "film": "dr_un43",
+     "from": 406,
+     "to": 410
+    },
+    {
+     "s": 10,
+     "film": "dr_un43",
+     "from": 412,
+     "to": 415
+    },
+    {
+     "s": 11,
+     "film": "dr_894",
+     "from": 56,
+     "to": 59
+    },
+    {
+     "s": 12,
+     "film": "dr_894",
+     "from": 67,
+     "to": 70
+    },
+    {
+     "s": 13,
+     "film": "dr_895",
+     "from": 6,
+     "to": 9
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "audio": {
+      "src": "raider",
+      "from": 88.6,
+      "to": 97.35
+     },
+     "source": "GENERAL H. H. ARNOLD · ARMY-NAVY SCREEN MAGAZINE, 1943",
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "dr_894",
+       "from": 48,
+       "to": 52.5,
+       "source": "GENERAL H. H. ARNOLD · ARMY-NAVY SCREEN MAGAZINE, 1943"
+      },
+      {
+       "dur": 4.2,
+       "film": "dr_894",
+       "from": 368,
+       "to": 372.2,
+       "source": "GENERAL H. H. ARNOLD · ARMY-NAVY SCREEN MAGAZINE, 1943"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Revenge",
+   "mode": "people",
+   "stamp": [
+    "ZHEJIANG"
+   ],
+   "sentences": [
+    "But China pays for the raid: Japan launches the Zhejiang-Jiangxi campaign.",
+    "It is meant to stop the eastern coastal provinces being used again for an attack on Japan.",
+    "And to take revenge on the Chinese who helped the raiders.",
+    "Towns and villages suspected of hiding Americans are burned to the ground.",
+    "In Yihuang County, Japanese troops kill all the orphans and the elderly sheltered at a missionary station.",
+    "One Chinese newspaper reports that the city of Nancheng becomes charred earth.",
+    "The Japanese kill an estimated ten thousand Chinese civilians during their search for Doolittle's men.",
+    "Chinese records from Quzhou count more than twenty thousand civilians murdered.",
+    "A missionary, Father Wendelin Dunker, sees it.",
+    "Japan's germ warfare unit, Unit 731, leaves paratyphoid and anthrax in food and wells.",
+    "But the germs turn on Japan's own army: about 1,700 Japanese soldiers die.",
+    "Every Doolittle Raider is decorated by the Chinese government."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Soldiers Zhejiang Campaign 1942.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 527,
+     "to": 530
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 509,
+     "to": 513
+    },
+    {
+     "s": 3,
+     "file": "Doolittle Raid crew of Lt Hoover in China 1942.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 4,
+     "file": "Soldiers Zhejiang Campaign 1942.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.6
+    },
+    {
+     "s": 5,
+     "film": "dr_un43",
+     "from": 510,
+     "to": 513
+    },
+    {
+     "s": 6,
+     "film": "dr_un43",
+     "from": 519,
+     "to": 522
+    },
+    {
+     "s": 7,
+     "film": "dr_un43",
+     "from": 516,
+     "to": 520,
+     "note": "10,000 CIVILIANS"
+    },
+    {
+     "s": 8,
+     "film": "dr_un43",
+     "from": 520,
+     "to": 523.5
+    },
+    {
+     "s": 9,
+     "film": "dr_un43",
+     "from": 528,
+     "to": 530
+    },
+    {
+     "s": 10,
+     "film": "dr_un43",
+     "from": 371,
+     "to": 374
+    },
+    {
+     "s": 11,
+     "film": "dr_un43",
+     "from": 365,
+     "to": 368
+    },
+    {
+     "s": 12,
+     "film": "dr_un43",
+     "from": 530,
+     "to": 534
+    },
+    {
+     "s": 12,
+     "file": "Madame Chiang Kai-shek awarding the Military Order of China to BG James H. Doolittle, 1942 (24125985560).jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "quote": {
+      "text": "Like a swarm of locusts, they left behind nothing but destruction and chaos",
+      "name": "WENDELIN DUNKER",
+      "role": "MISSIONARY, ZHEJIANG"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "dr_un43",
+       "from": 513,
+       "to": 517.5
+      },
+      {
+       "dur": 4,
+       "film": "dr_un43",
+       "from": 521,
+       "to": 525
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Medal",
+   "mode": "people",
+   "stamp": [
+    "WASHINGTON"
+   ],
+   "sentences": [
+    "But in Washington, Doolittle is not court-martialled.",
+    "Right after the raid, he told his crew it was a failure: every plane lost, and little damage done.",
+    "He expected a court-martial on his return.",
+    "Instead, he is promoted two ranks, to brigadier general.",
+    "The promotion comes on 28 April, while he is still in China.",
+    "And President Roosevelt presents him with the Medal of Honor.",
+    "Asked by a reporter where the bombers came from, Roosevelt says: Shangri-La.",
+    "In 1944, the Navy names a new carrier Shangri-La, with Doolittle's wife Josephine as her sponsor.",
+    "All 80 raiders are awarded the Distinguished Flying Cross.",
+    "In America, morale soars.",
+    "In Japan, the raid strengthens Admiral Yamamoto's resolve to destroy the American carriers.",
+    "Japan also sends two carriers north to the Aleutian Islands, carriers that could have fought at Midway.",
+    "That leads him to Midway, in June 1942, and to a decisive Japanese defeat.",
+    "For years, the surviving raiders meet, and drink a toast to those who died.",
+    "The last of them, Richard Cole, dies in 2019, at the age of 103.",
+    "Sixteen bombers do little damage to Tokyo, and change the war in the Pacific."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "dr_un43",
+     "from": 530,
+     "to": 533.5
+    },
+    {
+     "s": 2,
+     "film": "dr_un43",
+     "from": 534,
+     "to": 538
+    },
+    {
+     "s": 3,
+     "film": "dr_un43",
+     "from": 538,
+     "to": 541.5
+    },
+    {
+     "s": 4,
+     "file": "Madame Chiang Kai-shek awarding the Military Order of China to BG James H. Doolittle, 1942 (24125985560).jpg",
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.35
+    },
+    {
+     "s": 5,
+     "film": "dr_un43",
+     "from": 536,
+     "to": 539
+    },
+    {
+     "s": 6,
+     "film": "dr_un44",
+     "from": 480,
+     "to": 485
+    },
+    {
+     "s": 6,
+     "file": "James H. Doolittle receiving Medal of Honor, 1942 (34371208606).jpg",
+     "zoom": 1.4,
+     "x": 0.55,
+     "y": 0.4
+    },
+    {
+     "s": 7,
+     "film": "dr_un44",
+     "from": 486,
+     "to": 489,
+     "note": "SHANGRI-LA"
+    },
+    {
+     "s": 8,
+     "film": "dr_un44",
+     "from": 470,
+     "to": 474
+    },
+    {
+     "s": 9,
+     "film": "dr_894",
+     "from": 64,
+     "to": 67
+    },
+    {
+     "s": 10,
+     "file": "Members of the Doolittle Raid after receiving the Distinguished Flying Cross at ceremonies in Washington D.C (1942).jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 11,
+     "file": "Admiral Isoroku Yamamoto.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "ISOROKU YAMAMOTO",
+     "role": "ADMIRAL, IMPERIAL JAPANESE NAVY"
+    },
+    {
+     "s": 12,
+     "film": "dr_col",
+     "from": 457,
+     "to": 460
+    },
+    {
+     "s": 13,
+     "film": "dr_col",
+     "from": 458,
+     "to": 461
+    },
+    {
+     "s": 14,
+     "file": "Members of the Doolittle Raid after receiving the Distinguished Flying Cross at ceremonies in Washington D.C (1942).jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 15,
+     "film": "dr_894",
+     "from": 340,
+     "to": 344,
+     "note": "103"
+    },
+    {
+     "s": 16,
+     "file": "B-25B taking off USS Hornet 18Apr1942.jpeg",
+     "zoom": 1.3,
+     "x": 0.35,
+     "y": 0.55
+    },
+    {
+     "s": 16,
+     "film": "dr_894",
+     "from": 344,
+     "to": 347
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "quote": {
+      "text": "With the apparent certainty of being forced to land in enemy territory or to perish at sea, Lt. Col. Doolittle personally led a squadron of Army bombers, manned by volunteer crews, in a highly destructive raid on the Japanese mainland.",
+      "name": "MEDAL OF HONOR CITATION",
+      "role": "JIMMY DOOLITTLE, 1942"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "file": "James H. Doolittle receiving Medal of Honor, 1942 (34371208606).jpg"
+      },
+      {
+       "dur": 5,
+       "film": "dr_un44",
+       "from": 481,
+       "to": 486
+      },
+      {
+       "dur": 4,
+       "film": "dr_894",
+       "from": 296,
+       "to": 300
+      }
+     ]
+    },
+    {
+     "after": 14,
+     "quote": {
+      "text": "To those not with us.",
+      "name": "THE DOOLITTLE RAIDERS",
+      "role": "THEIR TOAST"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "film": "dr_894",
+       "from": 66,
+       "to": 70
+      },
+      {
+       "dur": 3.5,
+       "film": "dr_col",
+       "from": 463,
+       "to": 466.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
