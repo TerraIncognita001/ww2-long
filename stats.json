@@ -863,6 +863,42 @@
    "title": "A German Fighter Nearly Cut Off This B-17's Tail. The Crew Flew It Back.",
    "seconds": 12.8,
    "publish_at": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "M3BSEzeAnAw",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "How Every Major Nazi Leader Died",
+   "topic": "Nuremberg trials",
+   "seconds": 608.6,
+   "words": 1401,
+   "tts": "edge",
+   "release": "2026-12-09T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-09T02:00:00Z",
+    "q": "Which of these fates surprised you most, and who do you think escaped justice?"
+   }
+  },
+  {
+   "id": "PX4158eH5mM",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "M3BSEzeAnAw",
+   "title": "Göring Was Guarded Day and Night. He Still Cheated the Gallows.",
+   "seconds": 13.5,
+   "publish_at": "2026-12-09T02:30:00Z"
+  },
+  {
+   "id": "6SQ4dmd_Xjs",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "M3BSEzeAnAw",
+   "title": "For 21 Years, a Whole Prison Guarded One Nazi",
+   "seconds": 13.9,
+   "publish_at": "2026-12-09T05:00:00Z"
   }
  ],
  "metrics": {},
