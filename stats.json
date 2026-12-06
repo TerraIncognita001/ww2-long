@@ -791,6 +791,42 @@
    "title": "He Lost Every Bomber. Then Roosevelt Gave Him the Medal of Honor.",
    "seconds": 12.4,
    "publish_at": "2026-12-08T00:00:00Z"
+  },
+  {
+   "id": "LxcNQF40N_c",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "The Strange Death of General Patton",
+   "topic": "George S. Patton",
+   "seconds": 646.0,
+   "words": 1478,
+   "tts": "edge",
+   "release": "2026-12-08T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-08T02:00:00Z",
+    "q": "Was Patton's death just a tragic accident, or do you think there is more to the story?"
+   }
+  },
+  {
+   "id": "-xVkkmczatk",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "LxcNQF40N_c",
+   "title": "Eisenhower Asked Patton How Fast He Could Reach Bastogne",
+   "seconds": 13.6,
+   "publish_at": "2026-12-08T02:30:00Z"
+  },
+  {
+   "id": "fkSXgUF3fbE",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "LxcNQF40N_c",
+   "title": "Patton Survived Two World Wars. Then He Got in This Car.",
+   "seconds": 13.3,
+   "publish_at": "2026-12-08T05:00:00Z"
   }
  ],
  "metrics": {},
