@@ -411,7 +411,7 @@ FILMS = {
 
 STORY = {
  "priority": 10, "format": "story", "voice": "andrii", "intro_beats": True,
- "topic": "Death of George S. Patton",
+ "topic": "George S. Patton",
  "sources": ["George S. Patton", "George S. Patton slapping incidents", "Operation Fortitude", "Hobart R. Gay",
              "Horace Woodring", "Willie (dog)", "Brass Target", "Siege of Bastogne", "Battle of the Bulge",
              "United States Army Central"],

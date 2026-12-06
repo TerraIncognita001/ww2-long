@@ -394,7 +394,7 @@ FILMS = {
 
 STORY = {
  "priority": 10, "format": "story", "voice": "andrii", "intro_beats": True,
- "topic": "Fates of the Nazi leaders",
+ "topic": "Nuremberg trials",
  "sources": ["Nuremberg trials", "Nuremberg executions", "Hermann Göring", "Assassination of Reinhard Heydrich",
              "Reinhard Heydrich", "Death of Adolf Hitler", "Joseph Goebbels", "Martin Bormann", "Heinrich Himmler",
              "Joachim von Ribbentrop", "Wilhelm Keitel", "Alfred Jodl", "Alfred Rosenberg", "Rudolf Hess",
