@@ -827,6 +827,42 @@
    "title": "Patton Survived Two World Wars. Then He Got in This Car.",
    "seconds": 13.3,
    "publish_at": "2026-12-08T05:00:00Z"
+  },
+  {
+   "id": "zrL2SU4KJXs",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "The ENTIRE History of the B-17 Flying Fortress in 11 Minutes",
+   "topic": "Boeing B-17 Flying Fortress",
+   "seconds": 673.0,
+   "words": 1456,
+   "tts": "edge",
+   "release": "2026-12-08T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-08T21:00:00Z",
+    "q": "Was daylight bombing worth what it cost the B-17 crews?"
+   }
+  },
+  {
+   "id": "-qgTsM7IKxw",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "zrL2SU4KJXs",
+   "title": "The B-17 Crashed on Its First Big Test. Pilots Still Use What Came Out of It.",
+   "seconds": 13.4,
+   "publish_at": "2026-12-08T21:30:00Z"
+  },
+  {
+   "id": "cjYyWz1VaD4",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "zrL2SU4KJXs",
+   "title": "A German Fighter Nearly Cut Off This B-17's Tail. The Crew Flew It Back.",
+   "seconds": 12.8,
+   "publish_at": "2026-12-09T00:00:00Z"
   }
  ],
  "metrics": {},
