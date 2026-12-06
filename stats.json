@@ -755,6 +755,42 @@
    "title": "The V-2 Rocket Killed More People in Its Factory Than in London",
    "seconds": 12.7,
    "publish_at": "2026-12-07T05:00:00Z"
+  },
+  {
+   "id": "VqM2HuYaCvQ",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "The ENTIRE History of the Doolittle Raid in 11 Minutes",
+   "topic": "Doolittle Raid",
+   "seconds": 679.3,
+   "words": 1444,
+   "tts": "edge",
+   "release": "2026-12-07T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-07T21:00:00Z",
+    "q": "Was the Doolittle Raid worth sixteen bombers and the revenge Japan took on China?"
+   }
+  },
+  {
+   "id": "791K0FsNF9I",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "VqM2HuYaCvQ",
+   "title": "16 Army Bombers Took Off From a Carrier to Hit Tokyo (1942)",
+   "seconds": 11.9,
+   "publish_at": "2026-12-07T21:30:00Z"
+  },
+  {
+   "id": "DiaJ06Oqaak",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "VqM2HuYaCvQ",
+   "title": "He Lost Every Bomber. Then Roosevelt Gave Him the Medal of Honor.",
+   "seconds": 12.4,
+   "publish_at": "2026-12-08T00:00:00Z"
   }
  ],
  "metrics": {},
