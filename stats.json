@@ -719,6 +719,42 @@
    "title": "The Witnesses Against Tokyo Rose Lied. Here Is Why.",
    "seconds": 11.1,
    "publish_at": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "BJXTdWDKlAo",
+   "date": "2026-12-06",
+   "format": "long",
+   "title": "The ENTIRE History of the V-2 Rocket in 11 Minutes",
+   "topic": "V-2 rocket",
+   "seconds": 710.0,
+   "words": 1520,
+   "tts": "edge",
+   "release": "2026-12-07T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-07T02:00:00Z",
+    "q": "Should Wernher von Braun be remembered for the Moon, or for the tunnels of the Mittelwerk?"
+   }
+  },
+  {
+   "id": "beWRcHE6e1Y",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "BJXTdWDKlAo",
+   "title": "Hitler Didn't Believe in the V-2. Then He Saw One Film.",
+   "seconds": 12.5,
+   "publish_at": "2026-12-07T02:30:00Z"
+  },
+  {
+   "id": "9rtTUTANjxc",
+   "date": "2026-12-06",
+   "format": "short",
+   "promo": true,
+   "long": "BJXTdWDKlAo",
+   "title": "The V-2 Rocket Killed More People in Its Factory Than in London",
+   "seconds": 12.7,
+   "publish_at": "2026-12-07T05:00:00Z"
   }
  ],
  "metrics": {},
