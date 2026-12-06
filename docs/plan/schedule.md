@@ -30,7 +30,7 @@
 | вт 8.12 02:00 | The Strange Death of General Patton | F3 | аварія 9.12.1945 | ✅ у черзі YouTube: LxcNQF40N_c, тизери -xVkkmczatk (02:30), fkSXgUF3fbE (05:00) |
 | вт 8.12 21:00 | The ENTIRE History of the B-17 Flying Fortress | F1 | B-29 — наш найкращий | ✅ у черзі YouTube: zrL2SU4KJXs, тизери -qgTsM7IKxw (21:30), cjYyWz1VaD4 (00:00) |
 | ср 9.12 02:00 | How Every Major Nazi Leader Died | F5 | тест формату | ✅ у черзі YouTube: M3BSEzeAnAw, тизери PX4158eH5mM (02:30), 6SQ4dmd_Xjs (05:00) |
-| ср 9.12 21:00 | The ENTIRE History of the Mitsubishi Zero | F1 | тиждень Перл-Гарбору | ⏳ пишеться (дослідження ✅: Рузвельт 9.12.1941 + Рейган у навчальному фільмі 1943) |
+| ср 9.12 21:00 | The ENTIRE History of the Mitsubishi Zero | F1 | тиждень Перл-Гарбору | ✅ у черзі YouTube: RcorYWEFRYs, тизери NUNqlag_u1g (21:30), wqQMUqSuZbQ (00:00) |
 | чт 10.12 02:00 | The Last Hours of Prince of Wales and Repulse | F2 | 10.12 — 85 років | план |
 | чт 10.12 21:00 | The ENTIRE History of the Red Army in WW2 | F1 | — | план |
 | пт 11.12 02:00 | The Last Soldiers of WW2 (Onoda) | F6 | тест | план |
