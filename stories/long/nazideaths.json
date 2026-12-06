@@ -1,0 +1,1702 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Fates of the Nazi leaders",
+ "sources": [
+  "Nuremberg trials",
+  "Nuremberg executions",
+  "Hermann Göring",
+  "Assassination of Reinhard Heydrich",
+  "Reinhard Heydrich",
+  "Death of Adolf Hitler",
+  "Joseph Goebbels",
+  "Martin Bormann",
+  "Heinrich Himmler",
+  "Joachim von Ribbentrop",
+  "Wilhelm Keitel",
+  "Alfred Jodl",
+  "Alfred Rosenberg",
+  "Rudolf Hess",
+  "Spandau Prison",
+  "Albert Speer",
+  "Karl Dönitz",
+  "Adolf Eichmann",
+  "Josef Mengele"
+ ],
+ "title": "How Every Major Nazi Leader Died",
+ "question": "Which of these fates surprised you most, and who do you think escaped justice?",
+ "summary": "From Heydrich's assassination in Prague in 1942 to Hitler and Goebbels in the bunker, Bormann's last night, Himmler's false name, Göring's poison on the eve of his hanging, the ten men hanged at Nuremberg, the last prisoner of Spandau, Eichmann's capture and Mengele's drowning in Brazil: how every major Nazi leader died, told with US Army film, Universal newsreels and the recording of the Nuremberg sentences of 1 October 1946.",
+ "tags": [
+  "Nazi leaders",
+  "how they died",
+  "Nuremberg trials",
+  "Hermann Goering",
+  "Himmler",
+  "Goebbels",
+  "Hitler death",
+  "Rudolf Hess",
+  "Spandau",
+  "Eichmann",
+  "Mengele",
+  "Heydrich",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "Göring": "Gur-ring",
+  "Heydrich": "Hi-drik",
+  "Gabčík": "Gab-cheek",
+  "Kubiš": "Koo-bish",
+  "Lidice": "Lee-dyi-tse",
+  "Ležáky": "Le-zha-kee",
+  "Goebbels": "Gur-bels",
+  "Bormann": "Bor-man",
+  "Lehrter": "Lair-ter",
+  "Himmler": "Him-ler",
+  "Hitzinger": "Hit-sing-er",
+  "Bremervörde": "Bray-mer-fur-de",
+  "Lüneburg": "Loo-ne-burg",
+  "Ribbentrop": "Rib-ben-trop",
+  "Keitel": "Ky-tel",
+  "Jodl": "Yo-dl",
+  "Reims": "Rance",
+  "Kaltenbrunner": "Kal-ten-broo-ner",
+  "Rosenberg": "Ro-zen-berg",
+  "Frick": "Frik",
+  "Streicher": "Shtry-kher",
+  "Sauckel": "Zow-kel",
+  "Seyss-Inquart": "Zyce In-kvart",
+  "Isar": "Ee-zar",
+  "Dönitz": "Dur-nits",
+  "Speer": "Shpair",
+  "Spandau": "Shpan-dow",
+  "Eichmann": "Ikh-man",
+  "Klement": "Kleh-ment",
+  "Mengele": "Meng-e-le",
+  "Bertioga": "Ber-tyo-ga",
+  "Gerhard": "Gair-hart",
+  "Magda": "Mag-da",
+  "Blondi": "Blon-dee",
+  "Bohemia": "Bo-hee-mia",
+  "Moravia": "Mo-ray-via",
+  "Hess": "Hess",
+  "Woods": "Woods"
+ },
+ "films": {
+  "nz_guilty": {
+   "url": "https://archive.org/download/1946-10-08_21_Nazi_Chiefs_Guilty/1946-10-08_21_Nazi_Chiefs_Guilty.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 8 October 1946, 'Twenty-one Nazi Chiefs Guilty' (public domain, via Internet Archive)"
+  },
+  "nz_heyday": {
+   "url": "https://archive.org/download/1947-02-20_Hitlers_Heyday/1947-02-20_Hitlers_Heyday.mpeg",
+   "mono": true,
+   "crop": "720:405:0:37",
+   "credit": "Universal Newsreel, 20 February 1947, 'Hitler's Heyday' (Eva Braun's confiscated films; public domain, via Internet Archive)"
+  },
+  "nz_reims": {
+   "url": "https://archive.org/download/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 14 May 1945, 'Beaten Nazis Sign Historic Surrender' (public domain, via Internet Archive)"
+  },
+  "kl_sent": {
+   "url": "https://archive.org/download/ADC-10005/ADC-10005.mp4",
+   "mono": true,
+   "credit": "Sentencing of Nazi Leaders at Nuremberg, 1946: US Army Signal Corps / NARA ADC-10005 (public domain, via Internet Archive)"
+  },
+  "kl_sent2": {
+   "url": "https://archive.org/download/ADC-10018/ADC-10018.mp4",
+   "mono": true,
+   "credit": "Sentencing of Nazi War Leaders, 1946: US Army Signal Corps / NARA ADC-10018 (public domain, via Internet Archive)"
+  },
+  "kl_plea": {
+   "url": "https://archive.org/download/ADC-9930/ADC-9930.mp4",
+   "mono": true,
+   "credit": "The pleas at Nuremberg, 21 November 1945: US Army Signal Corps / NARA ADC-9930 (public domain, via Internet Archive)"
+  },
+  "kl_loot": {
+   "url": "https://archive.org/download/1945-06-04_Allies_Sieze_German_Loot_and_Criminals/1945-06-04_Allies_Sieze_German_Loot_and_Criminals.mp4",
+   "mono": true,
+   "crop": "616:346:12:62",
+   "credit": "Universal Newsreel, 4 June 1945, 'Allies Seize German Loot and Criminals' (public domain, via Internet Archive)"
+  },
+  "rl_trial": {
+   "url": "https://archive.org/download/1961-04-13_Eichmann_trial/1961-04-13_Eichmann_trial.mpeg",
+   "mono": true,
+   "crop": "720:405:0:37",
+   "credit": "Universal Newsreel, 13 April 1961, the Eichmann trial (public domain, via Internet Archive)"
+  },
+  "rl_verdict": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1961-04-13_Tale_Of_Century_-_Eichmann_Tried_For_War_Crimes.ogv",
+   "mono": true,
+   "crop": "392:220:0:28",
+   "credit": "Universal Newsreel, 1961, 'Tale of Century: Eichmann Tried for War Crimes' (public domain, via Wikimedia Commons)"
+  }
+ },
+ "period_audio": {
+  "lw": {
+   "file": "Lawrence Nuremberg sentences 1 October 1946.mp3",
+   "url": "https://archive.org/details/111-adc-10024",
+   "speaker": "Lord Justice Geoffrey Lawrence",
+   "date": "1 OCTOBER 1946",
+   "credit": "Lord Justice Geoffrey Lawrence pronounces the sentences, Nuremberg, 1 October 1946: US Army Signal Corps / NARA 111-ADC-10024 (public domain, via Internet Archive)",
+   "text": "...the International Military Tribunal sentences you to death by hanging.",
+   "excerpt": "100-370 s of the reel's sound, loudness normalised"
+  },
+  "plea": {
+   "file": "Goering plea Nuremberg 21 November 1945.mp3",
+   "url": "https://archive.org/download/ADC-9930/period_excerpt_is_in_the_repo",
+   "speaker": "Hermann Göring",
+   "date": "21 NOVEMBER 1945",
+   "credit": "Hermann Göring pleads at Nuremberg, 21 November 1945: US Army film / NARA 111-ADC-9930 (public domain)",
+   "text": "You must plead guilty or not guilty. Ich bekenne mich im Sinne der Anklage nicht schuldig."
+  },
+  "un": {
+   "file": "Universal Newsreel 21 Nazi Chiefs Guilty October 1946.mp3",
+   "url": "https://archive.org/details/1946-10-08_21_Nazi_Chiefs_Guilty",
+   "speaker": "Ed Herlihy, Universal Newsreel",
+   "date": "OCTOBER 1946",
+   "credit": "Universal Newsreel, 8 October 1946, 'Twenty-one Nazi Chiefs Guilty', narrator Ed Herlihy (public domain, via Internet Archive)",
+   "text": "For five savage and bloody years humanity has waited for this moment of retribution when the insane ambitions of men like these would come up against the stone wall of world justice.",
+   "excerpt": "190-210 s of the newsreel's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "nz_guilty",
+   "from": 19.6,
+   "to": 22.4,
+   "stamp": [
+    "1 OCTOBER",
+    "1946"
+   ],
+   "sfx": "low_rumble"
+  }
+ ],
+ "tone": [
+  "Bundesarchiv Bild 183-H1216-0500-002, Adolf Hitler.jpg",
+  "Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels.jpg",
+  "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+  "Bundesarchiv Bild 102-13805, Hermann Göring.jpg",
+  "Bundesarchiv Bild 183-R14128A, Martin Bormann.jpg",
+  "Bundesarchiv Bild 183-H04810, Joachim von Ribbentrop.jpg",
+  "Bundesarchiv Bild 183-H30220, Wilhelm Keitel.jpg",
+  "Bundesarchiv Bild 146-1971-033-01, Alfred Jodl.jpg",
+  "Bundesarchiv Bild 146-1969-067-10, Alfred Rosenberg.jpg",
+  "Bundesarchiv Bild 146-1989-011-13, Hans Frank.jpg",
+  "Bundesarchiv Bild 146-1997-011-24, Julius Streicher.jpg",
+  "Bundesarchiv Bild 183-1987-0313-507, Rudolf Hess.jpg",
+  "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz.jpg"
+ ],
+ "whole": [],
+ "trims": {
+  "German War Crimes Trials. Nuernberg & Dachau - NARA - 292606.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.05
+  ],
+  "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.1
+  ]
+ },
+ "thumb": {
+  "file": "Hermann Goering - Nuremberg2.jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Bundesarchiv Bild 183-H1216-0500-002, Adolf Hitler.jpg",
+  "file2": "Hermann Goering - Nuremberg2.jpg",
+  "grade": "tone",
+  "grade2": "tone",
+  "x": 0.5,
+  "y": 0.3,
+  "x2": 0.5,
+  "y2": 0.35,
+  "plates": "HITLER|GÖRING",
+  "words": "HOW THEY DIED",
+  "text": [
+   "HOW THEY DIED"
+  ],
+  "key": [
+   "DIED"
+  ],
+  "note": "the fate of every major Nazi leader",
+  "variants": [
+   {
+    "layout": "nickname",
+    "file": "Hermann Goering - Nuremberg2.jpg",
+    "grade": "tone",
+    "x": 0.5,
+    "y": 0.35,
+    "sub": "HE CHEATED THE",
+    "key": "GALLOWS",
+    "words": "HERMANN GÖRING · 1946"
+   },
+   {
+    "layout": "split",
+    "file": "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+    "file2": "Bundesarchiv Bild 183-1987-0313-507, Rudolf Hess.jpg",
+    "grade": "tone",
+    "grade2": "tone",
+    "x": 0.5,
+    "y": 0.3,
+    "x2": 0.5,
+    "y2": 0.3,
+    "plates": "HIMMLER|HESS",
+    "words": "HOW THEY DIED",
+    "key": "",
+    "sub": ""
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "nazideaths_goering",
+   "chapter": 5,
+   "sentences": [
+    "Hermann Göring is sentenced to hang at Nuremberg.",
+    "He is guarded around the clock, day and night.",
+    "But the night before his hanging, the guards look into his cell: he is twisting in convulsions."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "nz_guilty",
+     "from": 220,
+     "to": 224
+    },
+    {
+     "s": 2,
+     "film": "kl_sent",
+     "from": 60,
+     "to": 64
+    },
+    {
+     "s": 3,
+     "film": "nz_guilty",
+     "from": 56,
+     "to": 58
+    }
+   ],
+   "top": "GÖRING CHEATED|THE GALLOWS",
+   "key": [
+    "GÖRING"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "HE HAS TAKEN",
+    "hidden": "CYANIDE"
+   },
+   "end": "HOW DID HE DO IT?",
+   "name": "Göring Was Guarded Day and Night. He Still Cheated the Gallows."
+  },
+  {
+   "id": "nazideaths_hess",
+   "chapter": 7,
+   "sentences": [
+    "Seven Nazi leaders are locked up in Spandau prison in Berlin.",
+    "One by one, the others are released.",
+    "From 1966, the whole prison guards just one man: Rudolf Hess."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "6th Inf Regt Spandau Prison 1951.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "film": "kl_sent2",
+     "from": 250,
+     "to": 254
+    },
+    {
+     "s": 3,
+     "file": "Rudolf hess.jpg",
+     "zoom": 1.3
+    }
+   ],
+   "top": "THE LAST|PRISONER",
+   "key": [
+    "PRISONER"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "93",
+    "line": "YEARS OLD. HOW DID IT END?"
+   },
+   "end": "HOW DID IT END?",
+   "name": "For 21 Years, a Whole Prison Guarded One Nazi"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 1 October 1946, in the Palace of Justice at Nuremberg, the judges pronounce their sentences on the leaders of Nazi Germany.",
+    "Twelve of them are sentenced to death, but only ten will hang.",
+    "The most powerful of them is Hermann Göring, the man Hitler once named as his successor.",
+    "Göring never reaches the gallows. How?",
+    "But the first of Hitler's leaders to die is killed three years before the war ends, on a street in Prague."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "nz_guilty",
+     "from": 26,
+     "to": 28.6,
+     "stamp": [
+      "NUREMBERG"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "nz_guilty",
+     "from": 41,
+     "to": 44
+    },
+    {
+     "s": 2,
+     "film": "nz_guilty",
+     "from": 69,
+     "to": 72.5,
+     "note": "12 DEATH SENTENCES"
+    },
+    {
+     "s": 3,
+     "file": "Hermann Goering - Nuremberg2.jpg",
+     "reveal": [
+      0.72,
+      0.26
+     ],
+     "name": "HERMANN GÖRING",
+     "role": "REICHSMARSCHALL"
+    },
+    {
+     "s": 4,
+     "film": "kl_sent",
+     "from": 30,
+     "to": 33.5
+    },
+    {
+     "s": 5,
+     "file": "Reinhard Heydrich 1940 Portrait (3x4 cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "lw",
+      "from": 144.95,
+      "to": 152.5
+     },
+     "source": "LORD JUSTICE LAWRENCE · NUREMBERG, 1 OCTOBER 1946",
+     "shots": [
+      {
+       "dur": 3.8,
+       "film": "kl_sent",
+       "from": 4,
+       "to": 7.8,
+       "source": "LORD JUSTICE LAWRENCE · NUREMBERG, 1 OCTOBER 1946"
+      },
+      {
+       "dur": 3.7,
+       "film": "nz_guilty",
+       "from": 220,
+       "to": 223.7,
+       "source": "LORD JUSTICE LAWRENCE · NUREMBERG, 1 OCTOBER 1946"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Operation Anthropoid",
+   "mode": "people",
+   "stamp": [
+    "PRAGUE"
+   ],
+   "sentences": [
+    "But in Prague, on 27 May 1942, two soldiers wait at a tram stop for Reinhard Heydrich.",
+    "Heydrich is one of the main architects of the Holocaust.",
+    "He is also Acting Reich Protector of Bohemia and Moravia, the ruler of the occupied Czech lands.",
+    "In January 1942, he chaired the Wannsee Conference, which formalised the plans for the genocide of the Jews of Europe.",
+    "His car slows to round a corner, and Jozef Gabčík raises his gun to shoot.",
+    "But the gun jams.",
+    "Jan Kubiš throws a bomb at the car, and the blast wounds Heydrich.",
+    "Fragments of the car and its upholstery are driven into his body.",
+    "He is taken to Bulovka Hospital, where surgeons operate on him.",
+    "He dies of his wounds on 4 June 1942.",
+    "Nazi intelligence falsely links the attackers to the villages of Lidice and Ležáky.",
+    "Both villages are destroyed in the reprisals.",
+    "The attackers hide in the Cathedral of Saints Cyril and Methodius in Prague, until the Germans find them."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "PRAGUE",
+        "lat": 50.08,
+        "lon": 14.44,
+        "side": "red"
+       },
+       {
+        "label": "LIDICE",
+        "lat": 50.14,
+        "lon": 14.19,
+        "side": "blue"
+       },
+       {
+        "label": "LEZAKY",
+        "lat": 49.83,
+        "lon": 15.94,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 0.8
+     }
+    },
+    {
+     "s": 2,
+     "file": "Reinhard Heydrich 1940 Portrait (3x4 cropped).jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.22,
+     "name": "REINHARD HEYDRICH",
+     "role": "SS-OBERGRUPPENFÜHRER"
+    },
+    {
+     "s": 3,
+     "map": {
+      "places": [
+       {
+        "label": "PRAGUE",
+        "lat": 50.08,
+        "lon": 14.44,
+        "side": "red"
+       },
+       {
+        "label": "BRNO",
+        "lat": 49.19,
+        "lon": 16.61,
+        "side": "red"
+       }
+      ],
+      "routes": [],
+      "pad": 1.5
+     }
+    },
+    {
+     "s": 4,
+     "map": {
+      "places": [
+       {
+        "label": "WANNSEE",
+        "lat": 52.43,
+        "lon": 13.16,
+        "side": "red"
+       },
+       {
+        "label": "PRAGUE",
+        "lat": 50.08,
+        "lon": 14.44,
+        "side": "red"
+       }
+      ],
+      "routes": [],
+      "pad": 1.2
+     }
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 146-1972-039-44, Heydrich-Attentat.jpg",
+     "zoom": 1.0,
+     "label": "PRAGUE · 27 MAY 1942"
+    },
+    {
+     "s": 6,
+     "film": "nz_guilty",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 146-1972-039-44, Heydrich-Attentat.jpg",
+     "zoom": 1.6,
+     "x": 0.45,
+     "y": 0.5,
+     "sfx": "explosion_close"
+    },
+    {
+     "s": 8,
+     "film": "nz_guilty",
+     "from": 9,
+     "to": 12
+    },
+    {
+     "s": 9,
+     "map": {
+      "places": [
+       {
+        "label": "BULOVKA HOSPITAL",
+        "lat": 50.116,
+        "lon": 14.465,
+        "side": "red"
+       }
+      ],
+      "routes": [],
+      "pad": 0.3
+     }
+    },
+    {
+     "s": 10,
+     "film": "nz_heyday",
+     "from": 62,
+     "to": 65
+    },
+    {
+     "s": 11,
+     "map": {
+      "places": [
+       {
+        "label": "LIDICE",
+        "lat": 50.14,
+        "lon": 14.19,
+        "side": "blue"
+       },
+       {
+        "label": "LEZAKY",
+        "lat": 49.83,
+        "lon": 15.94,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 0.6
+     }
+    },
+    {
+     "s": 12,
+     "film": "nz_heyday",
+     "from": 105,
+     "to": 108
+    },
+    {
+     "s": 13,
+     "map": {
+      "places": [
+       {
+        "label": "PRAGUE",
+        "lat": 50.08,
+        "lon": 14.44,
+        "side": "red"
+       }
+      ],
+      "routes": [],
+      "pad": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Bunker",
+   "mode": "people",
+   "stamp": [
+    "BERLIN"
+   ],
+   "sentences": [
+    "But by April 1945, Hitler is hiding in a bunker under Berlin, and the Battle of Berlin is lost.",
+    "On 29 April, he marries Eva Braun.",
+    "He orders a cyanide capsule to be tested on his dog, Blondi.",
+    "On 30 April, at around half past two in the afternoon, Hitler and his wife go into his study.",
+    "Eva Braun takes cyanide, and Hitler shoots himself.",
+    "His adjutant, Otto Günsche, later testifies that Hitler's body smelled of gunpowder, not of cyanide.",
+    "Their bodies are carried up to the garden behind the Reich Chancellery and burned with petrol.",
+    "Only his dental remains are known to have been found.",
+    "They are matched with his dental records in May 1945.",
+    "But the Soviets put out two stories: that he took poison, or that he escaped to another country.",
+    "In 1956, West Germany reviews the evidence.",
+    "A death certificate is issued, with a report of more than 1,500 pages."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 183-H1216-0500-002, Adolf Hitler.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "ADOLF HITLER",
+     "role": "FÜHRER"
+    },
+    {
+     "s": 2,
+     "film": "nz_heyday",
+     "from": 14,
+     "to": 17.5
+    },
+    {
+     "s": 2,
+     "film": "nz_heyday",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "s": 3,
+     "film": "nz_heyday",
+     "from": 40,
+     "to": 43.5
+    },
+    {
+     "s": 4,
+     "film": "nz_heyday",
+     "from": 47,
+     "to": 50.5,
+     "note": "30 APRIL 1945"
+    },
+    {
+     "s": 5,
+     "film": "nz_heyday",
+     "from": 95,
+     "to": 98
+    },
+    {
+     "s": 6,
+     "film": "nz_heyday",
+     "from": 86,
+     "to": 88.5
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 183-M1204-318, Berlin, zerstörte Reichskanzlei.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 183-H1216-0500-002, Adolf Hitler.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "s": 9,
+     "film": "nz_heyday",
+     "from": 102,
+     "to": 105
+    },
+    {
+     "s": 10,
+     "film": "nz_heyday",
+     "from": 65,
+     "to": 68
+    },
+    {
+     "s": 11,
+     "film": "nz_guilty",
+     "from": 162,
+     "to": 165
+    },
+    {
+     "s": 12,
+     "film": "nz_guilty",
+     "from": 166,
+     "to": 169
+    }
+   ],
+   "beats": [
+    {
+     "after": 11,
+     "quote": {
+      "text": "There can no longer be the slightest doubt that on 30 April 1945 Adolf Hitler put an end to his life in the Chancellery by his own hand, by means of a shot into his right temple.",
+      "name": "HEINRICH STEPHANUS",
+      "role": "GERMAN JUDGE, 1956"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "nz_heyday",
+       "from": 84,
+       "to": 89
+      },
+      {
+       "dur": 5,
+       "film": "nz_heyday",
+       "from": 28,
+       "to": 33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chancellor for a Day",
+   "mode": "people",
+   "stamp": [
+    "1 MAY 1945"
+   ],
+   "sentences": [
+    "But on 1 May 1945, Germany has a new Chancellor: Joseph Goebbels.",
+    "Under Hitler's will, he succeeds him, and serves for one day.",
+    "He tells the men around him what he will do.",
+    "That evening, an SS dentist injects his six children with morphine, and then they are poisoned with cyanide.",
+    "Then Goebbels and his wife, Magda, take their own lives.",
+    "The same night, Martin Bormann, Hitler's private secretary, tries to escape from Berlin.",
+    "He walks along the railway tracks to the Lehrter station.",
+    "He most likely kills himself on a bridge near the station.",
+    "Eyewitnesses report his death, but his body is not found.",
+    "For years, rumours say he escaped to South America.",
+    "At Nuremberg, he is sentenced to death in his absence.",
+    "In 1972, his remains are found in Berlin, and DNA tests confirm them in 1998."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "JOSEPH GOEBBELS",
+     "role": "REICH MINISTER OF PROPAGANDA"
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-M1204-318, Berlin, zerstörte Reichskanzlei.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 4,
+     "film": "nz_heyday",
+     "from": 50,
+     "to": 53
+    },
+    {
+     "s": 5,
+     "film": "nz_heyday",
+     "from": 55,
+     "to": 58
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 183-R14128A, Martin Bormann.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "MARTIN BORMANN",
+     "role": "HITLER'S PRIVATE SECRETARY"
+    },
+    {
+     "s": 7,
+     "film": "nz_heyday",
+     "from": 59,
+     "to": 61.5
+    },
+    {
+     "s": 8,
+     "map": {
+      "places": [
+       {
+        "label": "LEHRTER STATION",
+        "lat": 52.525,
+        "lon": 13.369,
+        "side": "red"
+       },
+       {
+        "label": "REICH CHANCELLERY",
+        "lat": 52.512,
+        "lon": 13.383,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        1,
+        0,
+        "red",
+        0.1
+       ]
+      ],
+      "pad": 0.05
+     }
+    },
+    {
+     "s": 9,
+     "film": "nz_heyday",
+     "from": 66,
+     "to": 69
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 183-R14128A, Martin Bormann.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 11,
+     "film": "nz_guilty",
+     "from": 112,
+     "to": 115
+    },
+    {
+     "s": 12,
+     "film": "nz_guilty",
+     "from": 117,
+     "to": 120
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "It is a great pity that such a man [Hitler] is not with us any longer. But there is nothing to be done. For us, everything is lost now and the only way out left for us is the one Hitler chose. I shall follow his example.",
+      "name": "JOSEPH GOEBBELS",
+      "role": "1 MAY 1945, AS RECOUNTED BY VOSS"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "nz_heyday",
+       "from": 30,
+       "to": 35
+      },
+      {
+       "dur": 5,
+       "film": "nz_heyday",
+       "from": 32.5,
+       "to": 37.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sergeant Hitzinger",
+   "mode": "people",
+   "stamp": [
+    "BREMERVÖRDE"
+   ],
+   "sentences": [
+    "But on 21 May 1945, at a checkpoint in Bremervörde, a man with a paybook in the name of Sergeant Heinrich Hitzinger is stopped.",
+    "He is Heinrich Himmler, the head of the SS, and one of the main architects of the Holocaust.",
+    "In the last weeks of the war, he tried to negotiate a peace settlement independently, through Count Folke Bernadotte of the Swedish Red Cross.",
+    "On 23 April, he met Bernadotte in Lübeck.",
+    "For two days, he is moved from camp to camp.",
+    "On 23 May, he is taken to the headquarters of the British Second Army in Lüneburg.",
+    "There, a doctor examines him.",
+    "Himmler bites into a hidden potassium cyanide pill, and collapses.",
+    "He is dead within fifteen minutes, despite efforts to expel the poison.",
+    "He is buried in an unmarked grave near Lüneburg."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "BREMERVORDE",
+        "lat": 53.48,
+        "lon": 9.14,
+        "side": "red"
+       },
+       {
+        "label": "LUNEBURG",
+        "lat": 53.25,
+        "lon": 10.41,
+        "side": "blue"
+       },
+       {
+        "label": "HAMBURG",
+        "lat": 53.55,
+        "lon": 9.99,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.2
+       ]
+      ],
+      "pad": 0.7
+     }
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "HEINRICH HIMMLER",
+     "role": "REICHSFÜHRER-SS"
+    },
+    {
+     "s": 3,
+     "film": "nz_heyday",
+     "from": 80,
+     "to": 83
+    },
+    {
+     "s": 4,
+     "map": {
+      "places": [
+       {
+        "label": "LUBECK",
+        "lat": 53.87,
+        "lon": 10.69,
+        "side": "red"
+       },
+       {
+        "label": "SWEDEN",
+        "lat": 57.7,
+        "lon": 12.0,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 2
+     }
+    },
+    {
+     "s": 5,
+     "film": "kl_loot",
+     "from": 16,
+     "to": 19
+    },
+    {
+     "s": 6,
+     "map": {
+      "places": [
+       {
+        "label": "LUNEBURG",
+        "lat": 53.25,
+        "lon": 10.41,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 1.5
+     }
+    },
+    {
+     "s": 7,
+     "film": "kl_loot",
+     "from": 22,
+     "to": 25
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 9,
+     "film": "kl_loot",
+     "from": 24,
+     "to": 26.5
+    },
+    {
+     "s": 10,
+     "film": "nz_heyday",
+     "from": 106,
+     "to": 108.5
+    }
+   ]
+  },
+  {
+   "title": "The Verdict",
+   "mode": "people",
+   "stamp": [
+    "PALACE OF JUSTICE"
+   ],
+   "sentences": [
+    "But the leaders who are caught alive face a court in the Palace of Justice at Nuremberg.",
+    "From 20 November 1945, the International Military Tribunal tries 22 of them.",
+    "Six German organisations are also put on trial.",
+    "Göring pleads not guilty.",
+    "The Palace of Justice has its own prison, where the defendants are held.",
+    "Everything is translated into English, French, Russian and German.",
+    "In the dock, he still behaves like the leader of the defendants.",
+    "On 1 October 1946, he is sentenced to death by hanging.",
+    "He asks to be shot by a firing squad instead, but the request is denied.",
+    "He is guarded around the clock.",
+    "But the night before he is to be hanged, the guards look into his cell.",
+    "They see him twisting in convulsions.",
+    "Göring has taken a potassium cyanide capsule.",
+    "No one knows for certain how he obtained the poison."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Color photograph of judges' bench at IMT.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 1,
+     "film": "nz_guilty",
+     "from": 80,
+     "to": 82.5
+    },
+    {
+     "s": 2,
+     "file": "Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg",
+     "zoom": 1.1,
+     "note": "22 DEFENDANTS"
+    },
+    {
+     "s": 3,
+     "film": "nz_guilty",
+     "from": 90,
+     "to": 93
+    },
+    {
+     "s": 4,
+     "film": "kl_plea",
+     "from": 200,
+     "to": 203
+    },
+    {
+     "s": 5,
+     "film": "nz_guilty",
+     "from": 56,
+     "to": 58
+    },
+    {
+     "s": 6,
+     "film": "nz_guilty",
+     "from": 83,
+     "to": 86
+    },
+    {
+     "s": 7,
+     "film": "nz_guilty",
+     "from": 102,
+     "to": 105.5
+    },
+    {
+     "s": 8,
+     "film": "nz_guilty",
+     "from": 215,
+     "to": 218.5
+    },
+    {
+     "s": 9,
+     "film": "nz_guilty",
+     "from": 225,
+     "to": 228
+    },
+    {
+     "s": 10,
+     "file": "German War Crimes Trials. Nuernberg & Dachau - NARA - 292606.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45,
+     "trim": [
+      0.0,
+      0.0,
+      0.0,
+      0.05
+     ]
+    },
+    {
+     "s": 11,
+     "file": "German War Crimes Trials. Nuernberg & Dachau - NARA - 292606.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.4,
+     "trim": [
+      0.0,
+      0.0,
+      0.0,
+      0.05
+     ]
+    },
+    {
+     "s": 12,
+     "file": "Bundesarchiv Bild 102-13805, Hermann Göring.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 13,
+     "film": "kl_sent",
+     "from": 50,
+     "to": 53
+    },
+    {
+     "s": 14,
+     "file": "Hermann Goering - Nuremberg2.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "audio": {
+      "src": "plea",
+      "from": 0.0,
+      "to": 6.6
+     },
+     "source": "HERMANN GÖRING · NUREMBERG, 21 NOVEMBER 1945",
+     "shots": [
+      {
+       "dur": 3.4,
+       "film": "kl_plea",
+       "from": 162.5,
+       "to": 165.9,
+       "source": "HERMANN GÖRING · NUREMBERG, 21 NOVEMBER 1945"
+      },
+      {
+       "dur": 3.2,
+       "film": "kl_plea",
+       "from": 182,
+       "to": 185.2,
+       "source": "HERMANN GÖRING · NUREMBERG, 21 NOVEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Night of 16 October",
+   "mode": "action",
+   "stamp": [
+    "16 OCTOBER"
+   ],
+   "sentences": [
+    "But for the others there is no way out, and on 16 October, after one o'clock in the morning, the hangings begin.",
+    "They take place in the gymnasium of Nuremberg prison.",
+    "The first to hang is Joachim von Ribbentrop, Hitler's foreign minister.",
+    "He is escorted up the thirteen steps of the gallows, and asked for his last words.",
+    "Field Marshal Wilhelm Keitel asked to be shot by a firing squad, and was refused.",
+    "His last words call on God to have mercy on the German people.",
+    "General Alfred Jodl, who signed Germany's surrender at Reims, hangs too.",
+    "In 1953, a German court declares him not guilty, but the ruling is revoked the same year.",
+    "Kaltenbrunner, Rosenberg, Frank, Frick, Streicher, Sauckel and Seyss-Inquart follow.",
+    "Asked for a last statement, Rosenberg says only one word: No.",
+    "Hans Frank thanks his guards for the kind treatment during his captivity.",
+    "The hangman, Master Sergeant John Woods, uses a short drop, and some of the men strangle slowly.",
+    "Three gallows stand in the gymnasium, and two of them are used in turn.",
+    "The bodies are cremated in Munich, and the ashes are scattered over the river Isar."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "kl_sent2",
+     "from": 233,
+     "to": 236.5,
+     "sfx": "low_rumble"
+    },
+    {
+     "s": 2,
+     "file": "Nuremberg trials 28-1431M original.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 183-H04810, Joachim von Ribbentrop.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "JOACHIM VON RIBBENTROP",
+     "role": "FOREIGN MINISTER"
+    },
+    {
+     "s": 4,
+     "film": "kl_sent2",
+     "from": 190,
+     "to": 193
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 183-H30220, Wilhelm Keitel.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "WILHELM KEITEL",
+     "role": "FIELD MARSHAL"
+    },
+    {
+     "s": 6,
+     "film": "nz_guilty",
+     "from": 244,
+     "to": 247
+    },
+    {
+     "s": 7,
+     "film": "nz_reims",
+     "from": 8,
+     "to": 11.5,
+     "name": "ALFRED JODL",
+     "role": "GENERAL"
+    },
+    {
+     "s": 7,
+     "film": "nz_reims",
+     "from": 47,
+     "to": 50
+    },
+    {
+     "s": 8,
+     "film": "nz_reims",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 146-1971-033-01, Alfred Jodl.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 9,
+     "file": "Ernst-Kaltenbrunner-72-916.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 146-1997-011-24, Julius Streicher.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 146-1969-067-10, Alfred Rosenberg.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv Bild 146-1989-011-13, Hans Frank.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "HANS FRANK",
+     "role": "GOVERNOR-GENERAL OF OCCUPIED POLAND"
+    },
+    {
+     "s": 12,
+     "film": "kl_sent2",
+     "from": 244,
+     "to": 247
+    },
+    {
+     "s": 13,
+     "film": "kl_sent",
+     "from": 340,
+     "to": 343
+    },
+    {
+     "s": 14,
+     "film": "kl_sent2",
+     "from": 253,
+     "to": 256
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "quote": {
+      "text": "God protect Germany. God have mercy on my soul.",
+      "name": "JOACHIM VON RIBBENTROP",
+      "role": "HIS LAST WORDS"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "file": "Bundesarchiv Bild 183-H04810, Joachim von Ribbentrop.jpg"
+      }
+     ]
+    },
+    {
+     "after": 11,
+     "audio": {
+      "src": "un",
+      "from": 5.7,
+      "to": 16.1
+     },
+     "source": "UNIVERSAL NEWSREEL · OCTOBER 1946",
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "nz_guilty",
+       "from": 231,
+       "to": 234.5,
+       "source": "UNIVERSAL NEWSREEL · OCTOBER 1946"
+      },
+      {
+       "dur": 3.4,
+       "film": "nz_guilty",
+       "from": 258,
+       "to": 261.4,
+       "source": "UNIVERSAL NEWSREEL · OCTOBER 1946"
+      },
+      {
+       "dur": 3.4,
+       "film": "kl_sent2",
+       "from": 205,
+       "to": 208.4,
+       "source": "UNIVERSAL NEWSREEL · OCTOBER 1946"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Last Prisoner",
+   "mode": "people",
+   "stamp": [
+    "SPANDAU"
+   ],
+   "sentences": [
+    "But seven of the convicted men are sent to Spandau prison, in Berlin.",
+    "Karl Dönitz, Hitler's successor as head of state, serves ten years.",
+    "He dies in December 1980, in a village near Hamburg.",
+    "Albert Speer serves twenty years, and is released at midnight on 1 October 1966.",
+    "He dies of a stroke in 1981.",
+    "Rudolf Hess flew solo to Scotland in 1941, to negotiate peace with Britain.",
+    "At Nuremberg, he is sentenced to life.",
+    "Of the seven, three serve their full sentences, and three are released early because of ill health.",
+    "From 1966, Hess is the only prisoner in Spandau.",
+    "His only companion is the American warden, Eugene Bird, who becomes a close friend.",
+    "Bird later writes a book about him: The Loneliest Man in the World.",
+    "On 17 August 1987, aged 93, he is found dead in a summer house in the prison garden: he has hanged himself.",
+    "The prison is then demolished, so that it can never become a neo-Nazi shrine.",
+    "His grave carries the words: I dared to do it."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "6th Inf Regt Spandau Prison 1951.jpg",
+     "zoom": 1.0,
+     "label": "SPANDAU · 1951"
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 146-1976-127-06A, Karl Dönitz.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "trim": [
+      0.0,
+      0.0,
+      0.0,
+      0.1
+     ],
+     "name": "KARL DÖNITZ",
+     "role": "GRAND ADMIRAL"
+    },
+    {
+     "s": 3,
+     "film": "kl_sent",
+     "from": 300,
+     "to": 303
+    },
+    {
+     "s": 4,
+     "file": "Albert-Speer-72-929.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "ALBERT SPEER",
+     "role": "ARMAMENTS MINISTER"
+    },
+    {
+     "s": 5,
+     "film": "kl_sent2",
+     "from": 200,
+     "to": 203
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 183-1987-0313-507, Rudolf Hess.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "RUDOLF HESS",
+     "role": "DEPUTY FÜHRER"
+    },
+    {
+     "s": 7,
+     "film": "nz_guilty",
+     "from": 238,
+     "to": 241.5
+    },
+    {
+     "s": 8,
+     "file": "Kriegsverbrechergefängnis Spandau - Haupteingang.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 9,
+     "file": "Berlin Brigade, Spandau Prison (1983).jpg",
+     "zoom": 1.0,
+     "label": "SPANDAU · 1983"
+    },
+    {
+     "s": 10,
+     "file": "Rudolf hess.jpg",
+     "zoom": 1.2
+    },
+    {
+     "s": 11,
+     "film": "kl_sent2",
+     "from": 210,
+     "to": 213
+    },
+    {
+     "s": 12,
+     "file": "Berlin Brigade, Spandau Prison (1983).jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 13,
+     "file": "Kriegsverbrechergefängnis Spandau - Haupteingang.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 14,
+     "file": "Bundesarchiv Bild 183-1987-0313-507, Rudolf Hess.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    }
+   ]
+  },
+  {
+   "title": "The Hunted",
+   "mode": "people",
+   "stamp": [
+    "BUENOS AIRES"
+   ],
+   "sentences": [
+    "But some escape: in Buenos Aires, Adolf Eichmann lives under the name Ricardo Klement.",
+    "He is one of the major organizers of the Holocaust.",
+    "He reached Argentina in 1948 with false papers, through an organisation run by an Austrian bishop, Alois Hudal.",
+    "Israeli agents confirm who he is by comparing the shape of his ears with photographs in his SS file.",
+    "On 11 May 1960, they capture him near his home.",
+    "He is smuggled out of Argentina on an El Al aircraft.",
+    "He is put on trial in Jerusalem on fifteen criminal charges, and found guilty on all of them.",
+    "He is hanged on 1 June 1962.",
+    "His body is cremated, and his ashes are scattered in the Mediterranean, outside Israeli waters.",
+    "Josef Mengele, the doctor of Auschwitz, is never caught.",
+    "He lives in Buenos Aires, in Paraguay, and then in Brazil, under a false name.",
+    "In 1977, his son Rolf visits him, and finds an unrepentant Nazi.",
+    "On 7 February 1979, he has a stroke while swimming off the coast of Bertioga, and drowns.",
+    "He is buried under the name of Wolfgang Gerhard.",
+    "His remains are identified in 1985, and DNA analysis confirms it in 1992.",
+    "Some of Hitler's leaders die by their own hand, some by the rope, and one is never brought before a court."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "BUENOS AIRES",
+        "lat": -34.6,
+        "lon": -58.38,
+        "side": "red"
+       },
+       {
+        "label": "BERTIOGA",
+        "lat": -23.85,
+        "lon": -46.14,
+        "side": "red"
+       },
+       {
+        "label": "JERUSALEM",
+        "lat": 31.77,
+        "lon": 35.21,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        2,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 6
+     }
+    },
+    {
+     "s": 2,
+     "film": "rl_trial",
+     "from": 48,
+     "to": 51.5,
+     "name": "ADOLF EICHMANN",
+     "role": "SS-OBERSTURMBANNFÜHRER"
+    },
+    {
+     "s": 3,
+     "film": "rl_trial",
+     "from": 14,
+     "to": 17
+    },
+    {
+     "s": 4,
+     "film": "rl_trial",
+     "from": 73,
+     "to": 76.5
+    },
+    {
+     "s": 5,
+     "film": "rl_trial",
+     "from": 79,
+     "to": 82
+    },
+    {
+     "s": 6,
+     "film": "rl_trial",
+     "from": 92,
+     "to": 95
+    },
+    {
+     "s": 7,
+     "film": "rl_trial",
+     "from": 100,
+     "to": 103
+    },
+    {
+     "s": 7,
+     "file": "Adolf Eichmann is sentenced to death at the conclusion of the Eichmann Trial USHMM 65289.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 8,
+     "film": "rl_verdict",
+     "from": 61,
+     "to": 64.5
+    },
+    {
+     "s": 9,
+     "film": "rl_verdict",
+     "from": 66,
+     "to": 69
+    },
+    {
+     "s": 10,
+     "file": "Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "JOSEF MENGELE",
+     "role": "SS DOCTOR, AUSCHWITZ"
+    },
+    {
+     "s": 11,
+     "map": {
+      "places": [
+       {
+        "label": "BUENOS AIRES",
+        "lat": -34.6,
+        "lon": -58.38,
+        "side": "red"
+       },
+       {
+        "label": "PARAGUAY",
+        "lat": -25.3,
+        "lon": -57.6,
+        "side": "red"
+       },
+       {
+        "label": "BERTIOGA",
+        "lat": -23.85,
+        "lon": -46.14,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "red",
+        0.1
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 12,
+     "film": "rl_verdict",
+     "from": 5,
+     "to": 8
+    },
+    {
+     "s": 13,
+     "file": "Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 14,
+     "film": "rl_verdict",
+     "from": 36,
+     "to": 39
+    },
+    {
+     "s": 15,
+     "film": "kl_sent2",
+     "from": 262,
+     "to": 264.5
+    },
+    {
+     "s": 16,
+     "film": "kl_sent",
+     "from": 292,
+     "to": 296
+    }
+   ]
+  }
+ ]
+}
