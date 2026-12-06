@@ -1,0 +1,1645 @@
+{
+ "priority": 10,
+ "format": "entire",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Boeing B-17 Flying Fortress",
+ "sources": [
+  "Boeing B-17 Flying Fortress",
+  "Ployer Peter Hill",
+  "Ira C. Eaker",
+  "Combined Bomber Offensive",
+  "Combat box",
+  "All American (aircraft)",
+  "Memphis Belle (aircraft)",
+  "The Memphis Belle: A Story of a Flying Fortress",
+  "Schweinfurt–Regensburg mission",
+  "Second Schweinfurt raid",
+  "Eighth Air Force",
+  "Norden bombsight",
+  "Henry H. Arnold",
+  "Curtis LeMay",
+  "Big Week"
+ ],
+ "title": "The ENTIRE History of the B-17 Flying Fortress in {N} Minutes",
+ "question": "Was daylight bombing worth what it cost the B-17 crews?",
+ "summary": "The B-17 crashed on its first big Army test in 1935, and went on to drop more bombs than any other aircraft of the Second World War. From the Model 299 and the first checklist to Pearl Harbor, the first raid on Rouen, the Memphis Belle, Schweinfurt, Black Thursday and the escorts of 1944, this is the whole story of the Flying Fortress, told with wartime film and Churchill's own voice.",
+ "tags": [
+  "B-17",
+  "B-17 Flying Fortress",
+  "Flying Fortress",
+  "Memphis Belle",
+  "Eighth Air Force",
+  "Schweinfurt",
+  "Black Thursday",
+  "daylight bombing",
+  "Ira Eaker",
+  "Boeing",
+  "WW2 bombers",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "B-17": "B seventeen",
+  "B-17s": "B seventeens",
+  "B-17G": "B seventeen G",
+  "B-18": "B eighteen",
+  "YB-17": "Y B seventeen",
+  "Schweinfurt": "Shvine-foort",
+  "Regensburg": "Ray-gens-boorg",
+  "Wilhelmshaven": "Vil-helms-hah-fen",
+  "Lorient": "Lor-ee-on",
+  "Rouen": "Roo-on",
+  "Bassingbourn": "Bassing-born",
+  "Ployer": "Ploy-er",
+  "Eaker": "Ay-ker",
+  "Tannenbaum": "Tannen-bowm",
+  "Wyler": "Wy-ler",
+  "Norden": "Nor-den",
+  "Luftwaffe": "Looft-vaffe",
+  "Messerschmitt": "Messer-shmit",
+  "Speer": "Shpeer",
+  "Biskra": "Bis-kra",
+  "Casablanca": "Casa-blanka",
+  "LeMay": "Le-May",
+  "Tibbets": "Tibbits",
+  "Doolittle": "Doo-little",
+  "Model 299": "Model two ninety-nine"
+ },
+ "films": {
+  "b_miss": {
+   "url": "https://archive.org/download/MissionA1942/MissionA1942.mp4",
+   "mono": true,
+   "credit": "Mission Accomplished: The Story of the Flying Fortress (1942): Office of War Information, Bureau of Motion Pictures (public domain, via Internet Archive / Prelinger)"
+  },
+  "b_belle": {
+   "url": "https://archive.org/download/TheMemphisBelleAStoryofaFlyingFortress/Memphis.BelleTheA.Story.Of.A.Flying.Fortress.1944.mp4",
+   "credit": "The Memphis Belle: A Story of a Flying Fortress (1944, colour): US War Department, dir. William Wyler (public domain, via Internet Archive)"
+  },
+  "b_ca4": {
+   "url": "https://archive.org/download/CombatAm1945_4/CombatAm1945_4.mp4",
+   "credit": "Combat America, part IV (1943, colour): Army Air Forces First Motion Picture Unit (public domain, via Internet Archive / Prelinger)"
+  },
+  "b_vege": {
+   "url": "https://archive.org/download/ARC-38956/ARC-38956.mov",
+   "mono": true,
+   "credit": "United News, April 1943, 'Allied Bombers Blast Germany in Daylight Raid': OWI / NARA 38956 (public domain, via Internet Archive)"
+  },
+  "b_berlin": {
+   "url": "https://archive.org/download/ARC-39002/ARC-39002.mov",
+   "mono": true,
+   "credit": "United News, 1944, 'U.S. Bombers in First Daylight Raid on Berlin': OWI / NARA 39002 (public domain, via Internet Archive)"
+  },
+  "b_5000": {
+   "url": "https://archive.org/download/ARC-39012/ARC-39012.mov",
+   "mono": true,
+   "credit": "United News, May 1944, 'Workers Build 5,000th Boeing Fort Since War': OWI / NARA 39012 (public domain, via Internet Archive)"
+  },
+  "b_cs610": {
+   "url": "https://archive.org/download/CS-610/CS-610%20B-17%20Mission%20To%20Bremen%20Germany%201943-10-08.mp4",
+   "mono": true,
+   "credit": "B-17 Mission to Bremen, 8 October 1943: Army Air Forces Combat Subject 610 / NARA (public domain, via Internet Archive)"
+  },
+  "b_cs29": {
+   "url": "https://archive.org/download/CS-29/CS-29%20Return%20From%20Mission%20To%20Wilhelmshaven%20305th%20Bomb%20Group%208th%20Air%20Force%20In%20Germany%201943-01-25.mp4",
+   "mono": true,
+   "credit": "Return from Mission to Wilhelmshaven, 305th Bomb Group (1943): Army Air Forces Combat Subject 29 / NARA (public domain, via Internet Archive)"
+  },
+  "b_yb": {
+   "url": "https://archive.org/download/gov.dod.dimoc.26144/gov.dod.dimoc.26144.mpeg",
+   "mono": true,
+   "credit": "The Air Force Story, ch. VI, 'Prelude to War 1937-1939': US Department of Defense (public domain, via Internet Archive / FedFlix)"
+  }
+ },
+ "period_audio": {
+  "churchill": {
+   "file": "Churchill Address to Congress 19 May 1943.mp3",
+   "speaker": "Winston Churchill",
+   "date": "19 MAY 1943",
+   "credit": "Prime Minister Winston Churchill, address to the US Congress, 19 May 1943: NARA 200-129 (public domain, via Internet Archive)",
+   "text": "...the United States Air Force in the United Kingdom, whose action is chiefly by day, and ours is chiefly by night.",
+   "excerpt": "1040-1100 s of the NARA 200-129 mp3"
+  },
+  "mission": {
+   "file": "Mission Accomplished OWI 1942.mp3",
+   "speaker": "the narrator of 'Mission Accomplished' (OWI, 1942)",
+   "date": "1942",
+   "credit": "Mission Accomplished: The Story of the Flying Fortress (1942): Office of War Information (public domain, via Internet Archive)",
+   "text": "Could they fly and deliver and get back in broad daylight against the full fury of the enemy? Some of the experts said no.",
+   "excerpt": "70-92 s of MissionA1942.mp4"
+  },
+  "belle": {
+   "file": "The Memphis Belle 1944.mp3",
+   "speaker": "Eugene Kern, narrator of 'The Memphis Belle' (1944)",
+   "date": "1944",
+   "credit": "The Memphis Belle: A Story of a Flying Fortress (1944): US War Department (public domain, via Internet Archive)",
+   "text": "But you fly right through it. Flak so thick you can get out and walk on it.",
+   "excerpt": "1268-1290 s of the Internet Archive mp4"
+  },
+  "arnold": {
+   "file": "Arnold Army Air Forces film October 1943.mp3",
+   "speaker": "General Henry H. Arnold",
+   "date": "OCTOBER 1943",
+   "credit": "General H. H. Arnold, Army Air Forces Special Film Project 111 (1943): NARA (public domain, via Internet Archive)",
+   "text": "...to fight, to combat the enemy planes, to destroy viciously and ruthlessly with guns and bombs.",
+   "excerpt": "80-110 s of 'SFP-111 General Arnold Addresses WACs 1943.mp4' (sound only: the picture carries a 'CP' mark)"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "b_ca4",
+   "from": 148,
+   "to": 150.8,
+   "stamp": [
+    "14 OCTOBER",
+    "1943"
+   ],
+   "sfx": "plane_flyby"
+  }
+ ],
+ "whole": [
+  "Aerial view of the Messerschmitt works at Regensburg-Prüfening, Germany, 17 August 1943 (342-FH-3A22309-25148AC).jpg"
+ ],
+ "tone": [
+  "Ira C. Eaker.jpg",
+  "80-G-38559 (25601980716).jpg",
+  "Memphis Belle crew.jpg",
+  "Eddie and Adelaide Rickenbacker and Henry Arnold cph.3a45145.jpg",
+  "Doolittle LtCol g41191.jpg"
+ ],
+ "trims": {
+  "Boeing Model 299 crash (050406-F-1234P-030).jpg": [
+   0,
+   0.06,
+   0.12,
+   0
+  ]
+ },
+ "thumb": {
+  "file": "1945-03-14 401st Bomb Group of US Air Force drop bombs on Lohne, Germany.jpg"
+ },
+ "cover": {
+  "file": "1945-03-14 401st Bomb Group of US Air Force drop bombs on Lohne, Germany.jpg",
+  "x": 0.5,
+  "y": 0.5,
+  "zoom": 1.0,
+  "color": false,
+  "text": [
+   "HISTORY OF THE",
+   "B-17 FLYING FORTRESS",
+   "IN {N} MINUTES"
+  ],
+  "key": [
+   "B-17",
+   "FLYING",
+   "FORTRESS"
+  ],
+  "sizes": [
+   96,
+   150,
+   96
+  ],
+  "mono": true
+ },
+ "promos": [
+  {
+   "id": "b17_crash",
+   "chapter": 2,
+   "sentences": [
+    "In 1935, a giant new bomber crashes on its big Army test flight.",
+    "Two of its pilots die, and the bomber is disqualified.",
+    "But from the crash comes something new: the written checklist."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Boeing Model 299 crash fire (050406-F-1234P-029).jpg",
+     "zoom": 1.15,
+     "x": 0.6
+    },
+    {
+     "s": 2,
+     "film": "b_yb",
+     "from": 62,
+     "to": 66
+    },
+    {
+     "s": 3,
+     "film": "b_belle",
+     "from": 704,
+     "to": 708
+    }
+   ],
+   "top": "THE B-17|CRASHED FIRST",
+   "key": [
+    "B-17"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "PILOTS STILL USE THE",
+    "hidden": "CHECKLIST"
+   },
+   "end": "WHAT CAME OF IT?",
+   "name": "The B-17 Crashed on Its First Big Test. Pilots Still Use What Came Out of It."
+  },
+  {
+   "id": "b17_allamerican",
+   "chapter": 5,
+   "sentences": [
+    "A German fighter slices into a B-17 over Tunisia.",
+    "Its tail is almost cut off, and the crew put on their parachutes.",
+    "The pilot makes his choice: he flies it back."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "German Focke-Wulf Fw 190A attacks Boeing B-17F Flying Fortress on 28 July 1943 (204899759).jpg",
+     "zoom": 1.3
+    },
+    {
+     "s": 2,
+     "film": "b_ca4",
+     "from": 2,
+     "to": 6
+    },
+    {
+     "s": 3,
+     "file": "19430201AllAmericanB17inFlight.jpg",
+     "zoom": 1.15
+    }
+   ],
+   "top": "ALL AMERICAN'S|BROKEN TAIL",
+   "key": [
+    "ALL",
+    "AMERICAN'S"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "300",
+    "line": "MILES ON A BROKEN TAIL"
+   },
+   "end": "DID IT MAKE IT?",
+   "name": "A German Fighter Nearly Cut Off This B-17's Tail. The Crew Flew It Back."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 14 October 1943, 291 American Flying Fortresses fly deep into Germany, in broad daylight, to bomb Schweinfurt.",
+    "Sixty of them never come back.",
+    "Their commander in England is General Ira Eaker, who has persuaded Churchill that American bombing by day can work.",
+    "So how does a bomber that crashed on its first big Army test become the plane that drops more bombs than any other in the war?",
+    "And it all begins in 1935, with a newspaper caption in Seattle."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_belle",
+     "from": 895,
+     "to": 898,
+     "stamp": [
+      "SCHWEINFURT"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "b_ca4",
+     "from": 581,
+     "to": 584.5
+    },
+    {
+     "s": 2,
+     "file": "Schweinfurt in flames while a B-17 heads for home, 14 October 1943.jpg",
+     "zoom": 1.1,
+     "note": "60 BOMBERS"
+    },
+    {
+     "s": 2,
+     "film": "b_belle",
+     "from": 1291,
+     "to": 1293.5
+    },
+    {
+     "s": 3,
+     "file": "Ira C. Eaker.jpg",
+     "reveal": [
+      0.75,
+      0.3
+     ],
+     "name": "IRA C. EAKER",
+     "role": "COMMANDER, EIGHTH AIR FORCE"
+    },
+    {
+     "s": 4,
+     "file": "Boeing Model 299 crash (050406-F-1234P-030).jpg",
+     "zoom": 1.1,
+     "trim": [
+      0,
+      0.06,
+      0.12,
+      0
+     ]
+    },
+    {
+     "s": 4,
+     "film": "b_belle",
+     "from": 1405,
+     "to": 1408
+    },
+    {
+     "s": 5,
+     "file": "Boeing Model 299 b299.jpg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "churchill",
+      "from": 21.4,
+      "to": 30.2
+     },
+     "source": "PRIME MINISTER CHURCHILL · ADDRESS TO CONGRESS, 19 MAY 1943",
+     "shots": [
+      {
+       "dur": 4.4,
+       "film": "b_vege",
+       "from": 484,
+       "to": 488.4,
+       "source": "PRIME MINISTER CHURCHILL · ADDRESS TO CONGRESS, 19 MAY 1943"
+      },
+      {
+       "dur": 4.4,
+       "film": "b_belle",
+       "from": 903,
+       "to": 907.4,
+       "source": "PRIME MINISTER CHURCHILL · ADDRESS TO CONGRESS, 19 MAY 1943"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Flying Fortress",
+   "mode": "people",
+   "stamp": [
+    "SEATTLE",
+    "1935"
+   ],
+   "sentences": [
+    "But in Seattle, in 1935, Boeing builds a new bomber for the Army, at its own expense.",
+    "The Army wants a bomber that can carry its bombs for ten hours, at 200 miles an hour.",
+    "Boeing's answer has four engines, and it is called the Model 299.",
+    "On 27 July, a reporter of The Seattle Times, Richard Williams, sees the machine guns sticking out of it.",
+    "In a picture caption, he calls it a 15-ton flying fortress.",
+    "Boeing is quick to see the value of the name, and has it trademarked.",
+    "On 28 July 1935, Boeing's chief test pilot, Leslie Tower, takes it up for the first time.",
+    "On 20 August, it flies from Seattle to Wright Field, in Ohio, in nine hours and three minutes.",
+    "Its average speed is 252 miles an hour, much faster than the competition.",
+    "In the Army's contest, it outperforms both of the other entries."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Boeing XB-17 (Model 299).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 2,
+     "film": "b_yb",
+     "from": 83,
+     "to": 86
+    },
+    {
+     "s": 3,
+     "file": "Boeing Model 299 b299.jpg",
+     "zoom": 1.4,
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "s": 4,
+     "file": "Boeing XB-17 (Model 299).jpg",
+     "zoom": 1.5,
+     "x": 0.35,
+     "y": 0.5
+    },
+    {
+     "s": 5,
+     "film": "b_yb",
+     "from": 121,
+     "to": 125,
+     "note": "FLYING FORTRESS"
+    },
+    {
+     "s": 6,
+     "film": "b_yb",
+     "from": 77,
+     "to": 80
+    },
+    {
+     "s": 7,
+     "film": "b_yb",
+     "from": 87,
+     "to": 90
+    },
+    {
+     "s": 8,
+     "map": {
+      "places": [
+       {
+        "label": "SEATTLE",
+        "lat": 47.61,
+        "lon": -122.33,
+        "side": "blue"
+       },
+       {
+        "label": "WRIGHT FIELD",
+        "lat": 39.78,
+        "lon": -84.05,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.15
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 9,
+     "film": "b_yb",
+     "from": 98,
+     "to": 102,
+     "note": "252 MPH"
+    },
+    {
+     "s": 10,
+     "film": "b_yb",
+     "from": 105,
+     "to": 108.5
+    }
+   ]
+  },
+  {
+   "title": "The Crash",
+   "mode": "action",
+   "stamp": [
+    "WRIGHT FIELD"
+   ],
+   "sentences": [
+    "But at Wright Field, on 30 October 1935, the Model 299 takes off for one more test flight.",
+    "The command pilot is Major Ployer Peter Hill, on his first flight in the new bomber.",
+    "Boeing's own test pilot, Leslie Tower, is on board too.",
+    "Soon after take-off, the plane stalls, spins into the ground and bursts into flames.",
+    "Hill dies within a few hours, and Tower on 19 November.",
+    "The cause is the gust lock, a device that holds the controls still while the plane is on the ground.",
+    "Nobody has released it.",
+    "The crashed Model 299 cannot finish the contest, and is disqualified.",
+    "The Army orders 133 twin-engined Douglas B-18 bombers instead.",
+    "The Douglas is also much cheaper.",
+    "But from the crash comes something new: the written checklist.",
+    "And in January 1936, through a legal loophole, the Air Corps orders 13 of the bombers anyway."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_yb",
+     "from": 90,
+     "to": 93
+    },
+    {
+     "s": 2,
+     "file": "Boeing Model 299 cockpit b299-6.jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 3,
+     "film": "b_yb",
+     "from": 118,
+     "to": 121
+    },
+    {
+     "s": 4,
+     "file": "Boeing Model 299 crash fire (050406-F-1234P-029).jpg",
+     "zoom": 1.05,
+     "x": 0.6,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 5,
+     "file": "Boeing Model 299 crash (050406-F-1234P-030).jpg",
+     "zoom": 1.15,
+     "trim": [
+      0,
+      0.06,
+      0.12,
+      0
+     ]
+    },
+    {
+     "s": 6,
+     "film": "b_miss",
+     "from": 326,
+     "to": 328
+    },
+    {
+     "s": 7,
+     "film": "b_miss",
+     "from": 76,
+     "to": 78,
+     "note": "GUST LOCK"
+    },
+    {
+     "s": 8,
+     "file": "Boeing Model 299 cockpit b299-6.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 9,
+     "file": "Douglas B-18 test aircraft for the 3rd Attack Group, Barksdale Field 061128-F-1234S-013.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 10,
+     "film": "b_yb",
+     "from": 145,
+     "to": 148
+    },
+    {
+     "s": 11,
+     "film": "b_belle",
+     "from": 704,
+     "to": 707
+    },
+    {
+     "s": 12,
+     "film": "b_yb",
+     "from": 66,
+     "to": 69.5,
+     "note": "13 BOMBERS"
+    }
+   ],
+   "beats": [
+    {
+     "after": 11,
+     "quote": {
+      "text": "The loss of Hill and Tower, and the Model 299, was directly responsible for the creation of the modern written checklist used by pilots to this day.",
+      "name": "DOYLE",
+      "role": "AVIATION HISTORIAN"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "b_belle",
+       "from": 700,
+       "to": 704.5
+      },
+      {
+       "dur": 4.5,
+       "film": "b_miss",
+       "from": 66,
+       "to": 70.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Langley Field",
+   "mode": "people",
+   "stamp": [
+    "LANGLEY FIELD"
+   ],
+   "sentences": [
+    "But at Langley Field, in Virginia, in 1937, the Army has just 12 of the new bombers.",
+    "Their crews use a preflight checklist, and develop the methods of heavy bombing.",
+    "In February 1938, six of them fly to Buenos Aires, in Argentina, on a goodwill flight.",
+    "In May, three of them find and photograph the Italian liner Rex, 610 miles out in the Atlantic.",
+    "Their lead navigator is a young lieutenant, Curtis LeMay.",
+    "In 1941, the Royal Air Force takes 20 of them, as the Fortress I.",
+    "Their first operation, against Wilhelmshaven on 8 July 1941, is a failure.",
+    "By September, the British have lost eight in combat, and give up daylight raids with the Fortress.",
+    "By the attack on Pearl Harbor, fewer than 200 B-17s are in service with the Army.",
+    "On 7 December 1941, 12 B-17s fly into Pearl Harbor in the middle of the Japanese attack.",
+    "One pilot thinks the Navy is giving them a 21-gun salute.",
+    "Then he realises that Pearl Harbor is under attack."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "YB-17 20th Bomb Squadron, 2nd Bomb Group.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 2,
+     "film": "b_yb",
+     "from": 140,
+     "to": 143
+    },
+    {
+     "s": 3,
+     "film": "b_yb",
+     "from": 116,
+     "to": 118.5
+    },
+    {
+     "s": 4,
+     "file": "B-17s flyby Rex.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "film": "b_yb",
+     "from": 109,
+     "to": 112.5
+    },
+    {
+     "s": 6,
+     "film": "b_cs29",
+     "from": 117,
+     "to": 120
+    },
+    {
+     "s": 7,
+     "film": "b_cs29",
+     "from": 110,
+     "to": 113
+    },
+    {
+     "s": 8,
+     "film": "b_cs29",
+     "from": 127,
+     "to": 130
+    },
+    {
+     "s": 9,
+     "file": "B-17Es at Boeing Plant, Seattle, Washington, 1943.jpg",
+     "zoom": 1.05,
+     "note": "FEWER THAN 200"
+    },
+    {
+     "s": 10,
+     "file": "NARA 80-G-32915 Burned B-17 Flying Fortress on Hickam Field after Pearl Harbor attack.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 11,
+     "film": "b_cs29",
+     "from": 37,
+     "to": 39
+    },
+    {
+     "s": 12,
+     "file": "NARA 80-G-32915 Burned B-17 Flying Fortress on Hickam Field after Pearl Harbor attack.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "title": "Daylight",
+   "mode": "action",
+   "stamp": [
+    "ENGLAND",
+    "1942"
+   ],
+   "sentences": [
+    "But in England, in 1942, the Americans still mean to bomb by day.",
+    "The British think daylight bombing is too risky, and want them to join the raids at night.",
+    "The American bomber chief in England is General Ira Eaker.",
+    "His first speech to the British is a short one.",
+    "His secret weapon is the Norden bombsight.",
+    "On the bomb run, its autopilot flies the airplane to the target.",
+    "On 17 August 1942, 12 B-17s fly the first heavy bomber raid of the Eighth Air Force.",
+    "Their target is the railway yards at Rouen, in France.",
+    "The lead bomber is flown by Major Paul Tibbets.",
+    "Eaker himself flies with them, as an observer.",
+    "Spitfires of the Royal Air Force escort them."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_miss",
+     "from": 34,
+     "to": 37
+    },
+    {
+     "s": 2,
+     "film": "b_miss",
+     "from": 56,
+     "to": 58.5
+    },
+    {
+     "s": 3,
+     "file": "Ira C. Eaker.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "IRA C. EAKER",
+     "role": "BRIGADIER GENERAL, VIII BOMBER COMMAND"
+    },
+    {
+     "s": 4,
+     "film": "b_miss",
+     "from": 511,
+     "to": 515
+    },
+    {
+     "s": 5,
+     "film": "b_miss",
+     "from": 480,
+     "to": 483
+    },
+    {
+     "s": 6,
+     "film": "b_belle",
+     "from": 1371,
+     "to": 1374.5
+    },
+    {
+     "s": 7,
+     "film": "b_miss",
+     "from": 390,
+     "to": 394,
+     "note": "12 B-17s"
+    },
+    {
+     "s": 8,
+     "map": {
+      "places": [
+       {
+        "label": "ENGLAND",
+        "lat": 52.42,
+        "lon": -0.63,
+        "side": "blue"
+       },
+       {
+        "label": "ROUEN",
+        "lat": 49.44,
+        "lon": 1.1,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.1
+       ]
+      ],
+      "pad": 2.5
+     }
+    },
+    {
+     "s": 8,
+     "film": "b_miss",
+     "from": 497,
+     "to": 500
+    },
+    {
+     "s": 9,
+     "film": "b_miss",
+     "from": 403,
+     "to": 407
+    },
+    {
+     "s": 10,
+     "film": "b_miss",
+     "from": 328,
+     "to": 332
+    },
+    {
+     "s": 11,
+     "film": "b_miss",
+     "from": 503,
+     "to": 507
+    }
+   ],
+   "beats": [
+    {
+     "after": 2,
+     "audio": {
+      "src": "mission",
+      "from": 2.45,
+      "to": 10.9
+     },
+     "source": "NARRATOR · 'MISSION ACCOMPLISHED', OFFICE OF WAR INFORMATION, 1942",
+     "shots": [
+      {
+       "dur": 4.2,
+       "film": "b_miss",
+       "from": 16,
+       "to": 20.2,
+       "source": "NARRATOR · 'MISSION ACCOMPLISHED', OFFICE OF WAR INFORMATION, 1942"
+      },
+      {
+       "dur": 4.3,
+       "film": "b_miss",
+       "from": 22,
+       "to": 26.3,
+       "source": "NARRATOR · 'MISSION ACCOMPLISHED', OFFICE OF WAR INFORMATION, 1942"
+      }
+     ]
+    },
+    {
+     "after": 4,
+     "quote": {
+      "text": "We won't do much talking until we've done more fighting. After we've gone, we hope you'll be glad we came.",
+      "name": "IRA C. EAKER",
+      "role": "HIS FIRST SPEECH IN BRITAIN"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "b_miss",
+       "from": 70,
+       "to": 74.5
+      },
+      {
+       "dur": 4,
+       "film": "b_miss",
+       "from": 342,
+       "to": 346
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Round the Clock",
+   "mode": "action",
+   "stamp": [
+    "CASABLANCA"
+   ],
+   "sentences": [
+    "But in January 1943, at Casablanca, the Allied leaders must decide how to bomb Germany.",
+    "Eaker persuades a skeptical Churchill with a memo of one page.",
+    "The Americans will bomb by day, and the Royal Air Force by night.",
+    "To protect themselves, the bombers fly in tight formations called combat boxes.",
+    "German fighter pilots call a box a flying porcupine.",
+    "One place in the box is so exposed that the crews call it coffin corner.",
+    "On 1 February 1943, over Tunisia, a German fighter attacks a B-17 called All American.",
+    "Its wing slices into the bomber, and almost cuts off its tail.",
+    "The crew put on their parachutes, expecting to bail out.",
+    "Instead, the pilot brings it back to its base in Algeria, about 300 miles away.",
+    "None of the crew is injured."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "80-G-38559 (25601980716).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 2,
+     "file": "80-G-38559 (25601980716).jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 3,
+     "film": "b_berlin",
+     "from": 34,
+     "to": 37.5
+    },
+    {
+     "s": 4,
+     "film": "b_vege",
+     "from": 484,
+     "to": 488
+    },
+    {
+     "s": 5,
+     "film": "b_ca4",
+     "from": 280,
+     "to": 282.5,
+     "note": "FLYING PORCUPINE"
+    },
+    {
+     "s": 6,
+     "film": "b_vege",
+     "from": 526,
+     "to": 529.5
+    },
+    {
+     "s": 7,
+     "map": {
+      "places": [
+       {
+        "label": "BISKRA",
+        "lat": 34.85,
+        "lon": 5.73,
+        "side": "blue"
+       },
+       {
+        "label": "TUNIS",
+        "lat": 36.8,
+        "lon": 10.18,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.15
+       ],
+       [
+        1,
+        0,
+        "blue",
+        0.15
+       ]
+      ],
+      "pad": 2.5
+     }
+    },
+    {
+     "s": 8,
+     "file": "Damaged tail of B-17.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "film": "b_ca4",
+     "from": 2,
+     "to": 5
+    },
+    {
+     "s": 10,
+     "file": "19430201AllAmericanB17inFlight.jpg",
+     "zoom": 1.05,
+     "note": "300 MILES"
+    },
+    {
+     "s": 11,
+     "file": "19430201AllAmericanB17inFlight.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "beats": [
+    {
+     "after": 2,
+     "quote": {
+      "text": "If the RAF continues night bombing and we bomb by day, we shall bomb them round the clock and the devil shall get no rest.",
+      "name": "IRA C. EAKER",
+      "role": "HIS MEMO TO CHURCHILL, JANUARY 1943"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "b_ca4",
+       "from": 150,
+       "to": 155
+      },
+      {
+       "dur": 4.5,
+       "film": "b_ca4",
+       "from": 158,
+       "to": 162.5
+      }
+     ]
+    },
+    {
+     "after": 10,
+     "quote": {
+      "text": "The plane can be cut and slashed almost to pieces by enemy fire and bring its crew home.",
+      "name": "WALLY HOFFMAN",
+      "role": "B-17 PILOT, EIGHTH AIR FORCE"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "b_ca4",
+       "from": 247,
+       "to": 251.5
+      },
+      {
+       "dur": 4,
+       "film": "b_vege",
+       "from": 497,
+       "to": 501
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Memphis Belle",
+   "mode": "people",
+   "stamp": [
+    "BASSINGBOURN"
+   ],
+   "sentences": [
+    "But at Bassingbourn, in England, a film director is going to war with one B-17 crew.",
+    "He is Major William Wyler, and the bomber is the Memphis Belle.",
+    "Its pilot, Captain Robert Morgan, has named it after his sweetheart in Memphis, Margaret Polk.",
+    "Wyler's men film in colour, with cameras in the nose, the tail and the waist.",
+    "One of his cameramen, Lieutenant Harold Tannenbaum, is killed when his bomber is shot down over France.",
+    "On 17 May 1943, Morgan's crew flies its 25th mission, to Lorient, in France.",
+    "Their tour of combat is over.",
+    "On 8 June, the Memphis Belle flies back to the United States.",
+    "There it goes on a war bond tour of 31 cities.",
+    "In 1944, Wyler's documentary shows Americans the air war in colour."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_belle",
+     "from": 2156,
+     "to": 2159
+    },
+    {
+     "s": 2,
+     "film": "b_belle",
+     "from": 428,
+     "to": 434
+    },
+    {
+     "s": 3,
+     "file": "Memphis Belle crew.jpg",
+     "zoom": 1.05,
+     "name": "ROBERT K. MORGAN",
+     "role": "PILOT, MEMPHIS BELLE"
+    },
+    {
+     "s": 4,
+     "film": "b_belle",
+     "from": 881,
+     "to": 884.5
+    },
+    {
+     "s": 5,
+     "film": "b_belle",
+     "from": 885,
+     "to": 889
+    },
+    {
+     "s": 6,
+     "film": "b_belle",
+     "from": 2127,
+     "to": 2131
+    },
+    {
+     "s": 7,
+     "film": "b_belle",
+     "from": 2133,
+     "to": 2137.5
+    },
+    {
+     "s": 8,
+     "file": "Memphis Belle.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "film": "b_belle",
+     "from": 2390,
+     "to": 2394
+    },
+    {
+     "s": 10,
+     "film": "b_belle",
+     "from": 899,
+     "to": 902.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "audio": {
+      "src": "belle",
+      "from": 11.95,
+      "to": 16.8
+     },
+     "source": "NARRATOR · 'THE MEMPHIS BELLE', WAR DEPARTMENT, 1944",
+     "shots": [
+      {
+       "dur": 5,
+       "film": "b_belle",
+       "from": 1278,
+       "to": 1283,
+       "source": "NARRATOR · 'THE MEMPHIS BELLE', WAR DEPARTMENT, 1944"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Schweinfurt",
+   "mode": "action",
+   "stamp": [
+    "17 AUGUST",
+    "1943"
+   ],
+   "sentences": [
+    "But on 17 August 1943, the Eighth Air Force strikes at German industry, far beyond the range of its fighters.",
+    "376 bombers fly to two targets: the ball-bearing plants of Schweinfurt, and the Messerschmitt works at Regensburg.",
+    "Colonel Curtis LeMay leads 146 Flying Fortresses to Regensburg.",
+    "After the target, LeMay's bombers do not turn back.",
+    "They fly on over the Alps, to North Africa.",
+    "The Schweinfurt force faces the full fury of the Luftwaffe.",
+    "That day, sixty B-17s are lost.",
+    "The gunners claim 288 German fighters.",
+    "German records show only twenty-five to twenty-seven.",
+    "In Germany, Albert Speer reports a 34 percent loss of production.",
+    "But Germany has bearings in stock all over the country, and makes up the loss.",
+    "So the Americans must go back."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_cs610",
+     "from": 61,
+     "to": 65
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "ENGLAND",
+        "lat": 52.1,
+        "lon": 0.0,
+        "side": "blue"
+       },
+       {
+        "label": "SCHWEINFURT",
+        "lat": 50.05,
+        "lon": 10.23,
+        "side": "red"
+       },
+       {
+        "label": "REGENSBURG",
+        "lat": 49.01,
+        "lon": 12.1,
+        "side": "red"
+       },
+       {
+        "label": "NORTH AFRICA",
+        "lat": 36.5,
+        "lon": 6.0,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        2,
+        "blue",
+        0.1
+       ],
+       [
+        2,
+        3,
+        "blue",
+        0.15
+       ],
+       [
+        0,
+        1,
+        "blue",
+        -0.1
+       ]
+      ],
+      "pad": 2
+     }
+    },
+    {
+     "s": 3,
+     "film": "b_cs610",
+     "from": 24,
+     "to": 28
+    },
+    {
+     "s": 4,
+     "file": "Aerial view of the Messerschmitt works at Regensburg-Prüfening, Germany, 17 August 1943 (342-FH-3A22309-25148AC).jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 5,
+     "file": "B-17s flying over the Alps after the Schweinfurt–Regensburg mission.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "B-17F formation over Schweinfurt, Germany, August 17, 1943.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "film": "b_berlin",
+     "from": 63,
+     "to": 66
+    },
+    {
+     "s": 7,
+     "film": "b_belle",
+     "from": 1298,
+     "to": 1301.5,
+     "note": "60 B-17s"
+    },
+    {
+     "s": 8,
+     "film": "b_ca4",
+     "from": 256,
+     "to": 259
+    },
+    {
+     "s": 9,
+     "film": "b_ca4",
+     "from": 271,
+     "to": 273.5,
+     "note": "25 TO 27"
+    },
+    {
+     "s": 10,
+     "film": "b_belle",
+     "from": 1430,
+     "to": 1434
+    },
+    {
+     "s": 11,
+     "film": "b_belle",
+     "from": 1385,
+     "to": 1388.5
+    },
+    {
+     "s": 12,
+     "film": "b_cs610",
+     "from": 35,
+     "to": 38.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "The plan was brutally simple: LeMay would fight his way in and Williams would fight his way out.",
+      "name": "DONALD MILLER",
+      "role": "HISTORIAN"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "b_cs610",
+       "from": 84,
+       "to": 88.5
+      },
+      {
+       "dur": 4,
+       "film": "b_belle",
+       "from": 1306,
+       "to": 1310
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Black Thursday",
+   "mode": "action",
+   "stamp": [
+    "SCHWEINFURT"
+   ],
+   "sentences": [
+    "But on 14 October 1943, when the bombers go back to Schweinfurt, most of their escorts turn back or miss them.",
+    "The German fighters attack, some of them with rockets.",
+    "The 305th Bomb Group loses thirteen of its sixteen B-17s in minutes.",
+    "Sixty bombers are shot down over Germany.",
+    "Of 2,900 men in the crews, about 650 do not return.",
+    "Some of them survive as prisoners of war.",
+    "The day comes to be known as Black Thursday.",
+    "General Hap Arnold, the head of the Army Air Forces, calls the loss of 60 bombers incidental.",
+    "But deep raids into Germany without escorts are suspended, until February 1944.",
+    "In October 1943, the Eighth Air Force loses 176 bombers.",
+    "The bombers need fighters that can fly with them all the way."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_berlin",
+     "from": 72,
+     "to": 76
+    },
+    {
+     "s": 2,
+     "film": "b_ca4",
+     "from": 584,
+     "to": 587
+    },
+    {
+     "s": 3,
+     "file": "German Focke-Wulf Fw 190A attacks Boeing B-17F Flying Fortress on 28 July 1943 (204899759).jpg",
+     "zoom": 1.1,
+     "note": "13 OF 16"
+    },
+    {
+     "s": 4,
+     "file": "Schweinfurt in flames while a B-17 heads for home, 14 October 1943.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.45,
+     "note": "60 BOMBERS"
+    },
+    {
+     "s": 5,
+     "film": "b_vege",
+     "from": 545,
+     "to": 549
+    },
+    {
+     "s": 6,
+     "film": "b_vege",
+     "from": 547,
+     "to": 550
+    },
+    {
+     "s": 7,
+     "film": "b_berlin",
+     "from": 81,
+     "to": 85,
+     "note": "BLACK THURSDAY"
+    },
+    {
+     "s": 8,
+     "file": "Eddie and Adelaide Rickenbacker and Henry Arnold cph.3a45145.jpg",
+     "zoom": 1.8,
+     "x": 0.72,
+     "y": 0.25,
+     "name": "HENRY H. ARNOLD",
+     "role": "COMMANDING GENERAL, ARMY AIR FORCES"
+    },
+    {
+     "s": 9,
+     "film": "b_berlin",
+     "from": 86,
+     "to": 89
+    },
+    {
+     "s": 10,
+     "film": "b_belle",
+     "from": 1362,
+     "to": 1365.5,
+     "note": "176 BOMBERS"
+    },
+    {
+     "s": 11,
+     "film": "b_cs610",
+     "from": 84,
+     "to": 87
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "audio": {
+      "src": "arnold",
+      "from": 10.5,
+      "to": 18.95
+     },
+     "source": "GENERAL H. H. ARNOLD · ARMY AIR FORCES FILM, 1943",
+     "shots": [
+      {
+       "dur": 4.3,
+       "film": "b_berlin",
+       "from": 44,
+       "to": 48.3,
+       "source": "GENERAL H. H. ARNOLD · ARMY AIR FORCES FILM, 1943"
+      },
+      {
+       "dur": 4.2,
+       "film": "b_ca4",
+       "from": 599,
+       "to": 603.2,
+       "source": "GENERAL H. H. ARNOLD · ARMY AIR FORCES FILM, 1943"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Escorts",
+   "mode": "action",
+   "stamp": [
+    "JANUARY",
+    "1944"
+   ],
+   "sentences": [
+    "But in January 1944, a new commander takes over the Eighth Air Force: Jimmy Doolittle.",
+    "He lets his fighter pilots fly far ahead of the bombers, to clear the skies of German fighters.",
+    "In February, during Big Week, the bombers strike the German aircraft industry.",
+    "With escorts, the loss rate falls below 7 percent.",
+    "On 6 March 1944, more than 700 heavy bombers and 800 fighters attack Berlin, by day.",
+    "They drop the first American bombs on the German capital.",
+    "The bomber has changed too.",
+    "The new B-17G has a chin turret under its nose, against attacks from the front, and thirteen machine guns.",
+    "8,680 of them are built.",
+    "In Seattle, Boeing workers cover the five thousandth B-17 with their signatures.",
+    "It goes to war with the 96th Bomb Group.",
+    "In August 1944, the Air Forces have 4,574 B-17s around the world."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Doolittle LtCol g41191.jpg",
+     "zoom": 1.15,
+     "x": 0.6,
+     "y": 0.35,
+     "name": "JIMMY DOOLITTLE",
+     "role": "COMMANDER, EIGHTH AIR FORCE"
+    },
+    {
+     "s": 2,
+     "film": "b_ca4",
+     "from": 245,
+     "to": 248
+    },
+    {
+     "s": 3,
+     "file": "Boeing B-17G Flying Fortress of the 427th BS in flight over Germany, circa in early 1944 (204843302).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "film": "b_ca4",
+     "from": 602,
+     "to": 605,
+     "note": "BELOW 7%"
+    },
+    {
+     "s": 5,
+     "film": "b_berlin",
+     "from": 76,
+     "to": 80,
+     "note": "BERLIN"
+    },
+    {
+     "s": 6,
+     "film": "b_ca4",
+     "from": 614,
+     "to": 618
+    },
+    {
+     "s": 7,
+     "film": "b_cs29",
+     "from": 688,
+     "to": 691
+    },
+    {
+     "s": 8,
+     "file": "1945-03-14 401st Bomb Group of US Air Force drop bombs on Lohne, Germany.jpg",
+     "zoom": 1.35,
+     "x": 0.2,
+     "y": 0.4,
+     "note": "13 GUNS"
+    },
+    {
+     "s": 9,
+     "file": "B-17 production LOC fsa 8d34316.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 10,
+     "film": "b_5000",
+     "from": 121,
+     "to": 124
+    },
+    {
+     "s": 10,
+     "film": "b_5000",
+     "from": 136,
+     "to": 138.5
+    },
+    {
+     "s": 11,
+     "film": "b_5000",
+     "from": 147,
+     "to": 150.5
+    },
+    {
+     "s": 12,
+     "file": "We Can Do It- Women riveters (1942).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "title": "Ten Years",
+   "mode": "people",
+   "stamp": [
+    "28 JULY",
+    "1945"
+   ],
+   "sentences": [
+    "But on 28 July 1945, ten years to the day after the first flight, the last B-17 is built.",
+    "By then, Boeing, Douglas and Vega have built 12,731 Flying Fortresses.",
+    "The B-17 has served in every combat zone of the Second World War.",
+    "Of the bombs that Allied aircraft drop on Germany and occupied Europe, more than 640,000 tons fall from B-17s.",
+    "No other aircraft of the war drops more bombs.",
+    "The price is paid by the crews.",
+    "The Eighth Air Force suffers more than 47,000 casualties, with more than 26,000 dead.",
+    "Seventeen of its men receive the Medal of Honor.",
+    "And pilots still read the written checklist that came out of the crash of the Model 299.",
+    "The bomber the Army almost turned down becomes the backbone of America's daylight war."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "b_5000",
+     "from": 124,
+     "to": 127.5
+    },
+    {
+     "s": 2,
+     "file": "B-17Es at Boeing Plant, Seattle, Washington, 1943.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.5,
+     "note": "12,731"
+    },
+    {
+     "s": 3,
+     "file": "Side machine gunner of a YB-17 bomber.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 4,
+     "film": "b_belle",
+     "from": 1412,
+     "to": 1415.5,
+     "note": "640,000 TONS"
+    },
+    {
+     "s": 5,
+     "film": "b_vege",
+     "from": 502,
+     "to": 505
+    },
+    {
+     "s": 5,
+     "file": "1945-03-14 401st Bomb Group of US Air Force drop bombs on Lohne, Germany.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 6,
+     "film": "b_belle",
+     "from": 2305,
+     "to": 2308.5
+    },
+    {
+     "s": 7,
+     "film": "b_miss",
+     "from": 70,
+     "to": 73
+    },
+    {
+     "s": 7,
+     "film": "b_belle",
+     "from": 2345,
+     "to": 2348
+    },
+    {
+     "s": 8,
+     "file": "Boeing B-17F Flying Fortresses in flight with contrails.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "film": "b_belle",
+     "from": 2133,
+     "to": 2136
+    },
+    {
+     "s": 10,
+     "film": "b_belle",
+     "from": 2150,
+     "to": 2155
+    }
+   ]
+  }
+ ]
+}
