@@ -1,0 +1,1818 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "International Military Tribunal for the Far East",
+ "sources": [
+  "International Military Tribunal for the Far East",
+  "Hideki Tojo",
+  "Isoroku Yamamoto",
+  "Operation Vengeance",
+  "Chūichi Nagumo",
+  "Tadamichi Kuribayashi",
+  "Mitsuru Ushijima",
+  "Korechika Anami",
+  "Matome Ugaki",
+  "Takijirō Ōnishi",
+  "Hirohito surrender broadcast",
+  "Surrender of Japan",
+  "Fumimaro Konoe",
+  "Tomoyuki Yamashita",
+  "Masaharu Homma",
+  "Shūmei Ōkawa",
+  "Yōsuke Matsuoka",
+  "Osami Nagano",
+  "William Webb (judge)",
+  "Radhabinod Pal",
+  "Shigenori Tōgō",
+  "Mamoru Shigemitsu",
+  "Kōki Hirota",
+  "Iwane Matsui",
+  "Sugamo Prison",
+  "Nobusuke Kishi",
+  "Hirohito",
+  "Yoshijirō Umezu"
+ ],
+ "title": "How Every Major Japanese Leader Died",
+ "question": "Which of these fates surprised you most, and who do you think escaped justice?",
+ "summary": "From Yamamoto shot down over Bougainville in 1943 to Nagumo, Kuribayashi and Ushijima on the islands, the last day of the war, Tojo's failed pistol shot, Konoe's poison, Yamashita and Homma in Manila, the Tokyo Trial, the seven men hanged at Sugamo and the ones who walked free: how every major Japanese leader of World War II died, told with US Army film, United News newsreels and the recordings of Sir William Webb, General MacArthur and the Yamashita verdict.",
+ "tags": [
+  "Japanese leaders",
+  "how they died",
+  "Tokyo trial",
+  "Hideki Tojo",
+  "Yamamoto",
+  "Yamashita",
+  "Homma",
+  "Kuribayashi",
+  "Hirohito",
+  "Sugamo Prison",
+  "Konoe",
+  "Kishi",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2"
+ ],
+ "pronounce": {
+  "Tojo": "Toe-joe",
+  "Yamamoto": "Ya-ma-mo-to",
+  "Isoroku": "Ee-so-ro-koo",
+  "Bougainville": "Boo-gan-veel",
+  "Ugaki": "Oo-ga-kee",
+  "Matome": "Ma-to-meh",
+  "Musashi": "Moo-sa-shee",
+  "Nagumo": "Na-goo-mo",
+  "Chuichi": "Choo-ee-chee",
+  "Saipan": "Sigh-pan",
+  "Kuribayashi": "Koo-ree-ba-ya-shee",
+  "Tadamichi": "Ta-da-mee-chee",
+  "Iwo Jima": "Ee-wo Jee-ma",
+  "Ushijima": "Oo-shee-jee-ma",
+  "Mitsuru": "Mee-tsoo-roo",
+  "Anami": "A-na-mee",
+  "Korechika": "Ko-reh-chee-ka",
+  "Onishi": "O-nee-shee",
+  "Takijiro": "Ta-kee-jee-ro",
+  "kamikaze": "ka-mee-ka-zee",
+  "Shigemitsu": "Shee-geh-mee-tsoo",
+  "Mamoru": "Ma-mo-roo",
+  "Umezu": "Oo-meh-zoo",
+  "Yoshijiro": "Yo-shee-jee-ro",
+  "Sugamo": "Soo-ga-mo",
+  "Konoe": "Ko-no-eh",
+  "Fumimaro": "Foo-mee-ma-ro",
+  "Yamashita": "Ya-ma-shee-ta",
+  "Tomoyuki": "To-mo-yoo-kee",
+  "Malaya": "Ma-lay-a",
+  "Baños": "Ban-yos",
+  "Homma": "Hom-ma",
+  "Masaharu": "Ma-sa-ha-roo",
+  "Bataan": "Ba-tan",
+  "musketry": "mus-ke-tree",
+  "Shumei": "Shoo-meh",
+  "Okawa": "O-ka-wa",
+  "Yosuke": "Yo-soo-keh",
+  "Matsuoka": "Ma-tsoo-o-ka",
+  "Osami": "O-sa-mee",
+  "Nagano": "Na-ga-no",
+  "Radhabinod": "Ra-dha-bee-nod",
+  "Pal": "Pahl",
+  "Shigenori": "Shee-geh-no-ree",
+  "Togo": "To-go",
+  "Koki": "Ko-kee",
+  "Hirota": "Hee-ro-ta",
+  "Iwane": "Ee-wa-neh",
+  "Matsui": "Ma-tsoo-ee",
+  "banzai": "ban-zai",
+  "Nanjing": "Nan-jing",
+  "Kenji": "Ken-jee",
+  "Doihara": "Doy-ha-ra",
+  "Seishiro": "Say-shee-ro",
+  "Itagaki": "Ee-ta-ga-kee",
+  "Heitaro": "Hay-ta-ro",
+  "Kimura": "Kee-moo-ra",
+  "Akira": "A-kee-ra",
+  "Muto": "Moo-to",
+  "Yokohama": "Yo-ko-ha-ma",
+  "Nobusuke": "No-boo-soo-keh",
+  "Kishi": "Kee-shee",
+  "Susumu": "Soo-soo-moo",
+  "Kishinami": "Kee-shee-na-mee",
+  "Sangane": "San-ga-neh",
+  "Shinzo": "Shin-zo",
+  "Hirohito": "Hee-ro-hee-to",
+  "Okinawa": "O-kee-na-wa"
+ },
+ "films": {
+  "tk_webb": {
+   "url": "https://archive.org/download/ADC-7423/ADC-7423.mp4",
+   "mono": true,
+   "credit": "War Crimes Trials (Final Session), Tokyo, 12 November 1948: US Army Signal Corps / NARA ADC-7423 (public domain, via Internet Archive)"
+  },
+  "tk_dock": {
+   "url": "https://archive.org/download/ADC-7319/ADC-7319.mp4",
+   "mono": true,
+   "credit": "War Crimes Trials (Final Session), Tokyo, 8-11 November 1948: US Army Signal Corps / NARA ADC-7319 (public domain, via Internet Archive)"
+  },
+  "tk_tojo": {
+   "url": "https://archive.org/download/ADC-6911/ADC-6911.mp4",
+   "mono": true,
+   "credit": "Tojo Defense, Tokyo War Crimes Trial, 7 January 1948: US Army Signal Corps / NARA ADC-6911 (public domain, via Internet Archive)"
+  },
+  "tk_hosp": {
+   "url": "https://archive.org/download/111-adc-9891/111-adc-9891.mp4",
+   "mono": true,
+   "credit": "Ex-Premier Hideki Tojo, 98th Evacuation Hospital, 12 September 1945: US Army Signal Corps / NARA 111-ADC-9891 (public domain, via Internet Archive)"
+  },
+  "tk_yama": {
+   "url": "https://archive.org/download/ARC-39095/ARC-39095.mp4",
+   "mono": true,
+   "credit": "United News, December 1945 (the Yamashita verdict): Office of War Information / NARA 39095 (public domain, via Internet Archive)"
+  },
+  "tk_surr": {
+   "url": "https://archive.org/download/ARC-39079/ARC-39079.mp4",
+   "mono": true,
+   "credit": "United News, 'Japanese Sign Final Surrender!', September 1945: Office of War Information / NARA 39079 (public domain, via Internet Archive)"
+  },
+  "tk_asia": {
+   "url": "https://archive.org/download/NPC-10127/428-npc-10127%20The%20Great%20Asia%20War%2001-1953.mp4",
+   "mono": true,
+   "credit": "'The Great Asia War', captured Japanese film: Naval Photographic Center / NARA 428-NPC-10127 (public domain, via Internet Archive)"
+  },
+  "z_aslito": {
+   "url": "https://archive.org/download/NPC-4451/NPC-4451.mov",
+   "credit": "Aslito airfield, Saipan, 1944: Naval Photographic Center film 4451, US National Archives (public domain, via Internet Archive)"
+  },
+  "iwo": {
+   "url": "https://archive.org/download/NPC-8708/NPC-8708.mov",
+   "credit": "USS Indianapolis (CA-35), Iwo Jima, 1945: Naval Photographic Center film 8708, US National Archives (public domain, via Internet Archive)"
+  },
+  "flak": {
+   "url": "https://archive.org/download/NPC-11755/NPC-11755.mov",
+   "credit": "Kamikaze attacks off Okinawa, 1945: Naval Photographic Center film 11755, US National Archives (public domain, via Internet Archive)"
+  },
+  "hit": {
+   "url": "https://archive.org/download/NPC-11705/NPC-11705.mov",
+   "credit": "Kamikaze attacks, 1945: Naval Photographic Center film 11705, US National Archives (public domain, via Internet Archive)"
+  },
+  "fall": {
+   "url": "https://archive.org/download/NPC-7818/NPC-7818.mov",
+   "credit": "Japanese aircraft shot down, 1944-45: Naval Photographic Center film 7818, US National Archives (public domain, via Internet Archive)"
+  },
+  "kam": {
+   "url": "https://archive.org/download/NPC-11213/NPC-11213.mov",
+   "credit": "Operation Ten-Go, April 1945: Naval Photographic Center film 11213, US National Archives (public domain, via Internet Archive)"
+  },
+  "surr": {
+   "url": "https://archive.org/download/gov.archives.arc.39075/gov.archives.arc.39075.mpeg",
+   "mono": true,
+   "crop": "720:360:0:60",
+   "credit": "Japan Surrenders (1945): Universal Newsreel / NARA 208-UN-168 (public domain, via Internet Archive)"
+  },
+  "japan": {
+   "url": "https://archive.org/download/NPC-4266/NPC-4266.mp4",
+   "credit": "Japan before the war: Naval Photographic Center film 4266, US National Archives (public domain, via Internet Archive)"
+  },
+  "tr_ruins": {
+   "url": "https://archive.org/download/NPC-14671/NPC-14671.mp4",
+   "credit": "Tokyo, September 1945: Naval Photographic Center film 14671, US National Archives (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "webb": {
+   "file": "Webb Tokyo Tribunal 12 November 1948.mp3",
+   "url": "https://archive.org/details/ADC-7423",
+   "speaker": "Sir William Webb",
+   "date": "12 NOVEMBER 1948",
+   "credit": "Sir William Webb, President of the International Military Tribunal for the Far East, reads the judgment, Tokyo, 12 November 1948: US Army Signal Corps / NARA ADC-7423 (public domain, via Internet Archive)",
+   "text": "The accused will be removed from the dock and then returned singly for sentence, in the order in which their names appear in the title of the indictment.",
+   "excerpt": "250-500 s of the reel's sound, loudness normalised"
+  },
+  "emperor": {
+   "file": "Imperial Rescript on the Termination of the War.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Imperial_Rescript_on_the_Termination_of_the_War.ogg",
+   "speaker": "Emperor Hirohito",
+   "date": "15 AUGUST 1945",
+   "credit": "Emperor Hirohito, Imperial Rescript on the Termination of the War, radio broadcast of 15 August 1945 (public domain, Wikimedia Commons)",
+   "text": "Enduring the unendurable and suffering what is insufferable."
+  },
+  "mac": {
+   "file": "MacArthur USS Missouri 2 September 1945.mp3",
+   "url": "https://archive.org/details/TheSurrenderOfJapan09-01-1945",
+   "speaker": "General Douglas MacArthur",
+   "date": "2 SEPTEMBER 1945",
+   "credit": "General Douglas MacArthur at the surrender ceremony aboard USS Missouri, 2 September 1945: radio pool recording, NARA 2363637 (public domain, via Internet Archive)",
+   "text": "...that from this solemn occasion a better world shall emerge out of the blood and carnage of the past.",
+   "excerpt": "280-400 s of the recording, loudness normalised"
+  },
+  "rey": {
+   "file": "Reynolds Yamashita sentence December 1945.mp3",
+   "url": "https://archive.org/details/ARC-39095",
+   "speaker": "Maj. Gen. Russel B. Reynolds",
+   "date": "DECEMBER 1945",
+   "credit": "Maj. Gen. Russel B. Reynolds pronounces the verdict on General Yamashita, Manila, December 1945: United News, Office of War Information / NARA 39095 (public domain, via Internet Archive)",
+   "text": "...the commission finds you guilty as charged and sentences you to death by hanging.",
+   "excerpt": "500-560 s of the newsreel's sound, loudness normalised"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "tk_webb",
+   "from": 30,
+   "to": 32.8,
+   "stamp": [
+    "12 NOVEMBER",
+    "1948"
+   ],
+   "sfx": "low_rumble"
+  }
+ ],
+ "tone": [
+  "Portrait of Yamamoto Isoroku (cropped).jpg",
+  "Chuichi Nagumo.jpg",
+  "Tadamichi Kuribayashi (cropped).jpg",
+  "Mitsuru Ushijima.jpg",
+  "Korechika Anami.jpg",
+  "Takijirō Ōnishi (cropped).jpg",
+  "Fumimaro Konoe (cropped).jpg",
+  "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
+  "Kohki Hirota suit cropped.jpg",
+  "松井 石根.jpg",
+  "General Kenji Doihara IJA.jpg",
+  "Seishiro Itagaki (cropped).jpg",
+  "Yamashita Tomoyuki.jpg",
+  "Portrait of General Masaharu Homma, 1943 (cropped).jpg",
+  "Shigenori Tōgō.jpg",
+  "KISHI Nobusuke.jpg",
+  "Hirohito in dress uniform (cropped).jpg"
+ ],
+ "whole": [
+  "Last writing of Muto, Tojo, Matsui, Doihara.jpg",
+  "Shigenori Tōgō.jpg",
+  "General Kenji Doihara IJA.jpg",
+  "Kishi and Sato.jpg"
+ ],
+ "trims": {
+  "Japanese War Crimes Trials. Manila - NARA - 292613.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.06
+  ],
+  "Japanese War Crimes Trials. Manila - NARA - 292614.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.06
+  ],
+  "Japanese War Crimes Trials. Manila - NARA - 292617.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.06
+  ],
+  "111-SCA-Album 2919 184.jpg": [
+   0.03,
+   0.03,
+   0.03,
+   0.03
+  ],
+  "Korechika Anami.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.08
+  ]
+ },
+ "thumb": {
+  "file": "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
+  "file2": "Portrait of Yamamoto Isoroku (cropped).jpg",
+  "grade": "tone",
+  "grade2": "tone",
+  "x": 0.5,
+  "y": 0.3,
+  "x2": 0.5,
+  "y2": 0.3,
+  "plates": "TOJO|YAMAMOTO",
+  "words": "HOW THEY DIED",
+  "words_pos": "bottom",
+  "text": [
+   "HOW THEY DIED"
+  ],
+  "key": [
+   "DIED"
+  ],
+  "note": "the fate of every major Japanese leader of WW2",
+  "variants": [
+   {
+    "layout": "nickname",
+    "file": "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
+    "grade": "tone",
+    "x": 0.5,
+    "y": 0.35,
+    "sub": "THE BULLET THAT",
+    "key": "MISSED",
+    "words": "HIDEKI TOJO · 1945"
+   },
+   {
+    "layout": "split",
+    "file": "Yamashita Tomoyuki.jpg",
+    "file2": "Hirohito in dress uniform (cropped).jpg",
+    "grade": "tone",
+    "grade2": "tone",
+    "x": 0.5,
+    "y": 0.3,
+    "x2": 0.5,
+    "y2": 0.3,
+    "plates": "YAMASHITA|HIROHITO",
+    "words": "HOW THEY DIED",
+    "key": "",
+    "sub": "",
+    "words_pos": "bottom"
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "japanleaders_tojo",
+   "chapter": 5,
+   "sentences": [
+    "American soldiers surround the house of Japan's wartime prime minister.",
+    "Hideki Tojo fires a pistol into his own chest.",
+    "But the bullet has one problem: it misses his heart."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tk_hosp",
+     "from": 474,
+     "to": 478
+    },
+    {
+     "s": 2,
+     "file": "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.28
+    },
+    {
+     "s": 3,
+     "film": "tk_hosp",
+     "from": 12,
+     "to": 15
+    }
+   ],
+   "top": "TOJO'S LAST|ESCAPE",
+   "key": [
+    "TOJO'S"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "THE BULLET",
+    "hidden": "MISSED"
+   },
+   "end": "WHAT HAPPENED NEXT?",
+   "name": "Tojo Tried to Escape the Trial. The Bullet Missed."
+  },
+  {
+   "id": "japanleaders_kishi",
+   "chapter": 10,
+   "sentences": [
+    "He co-signed Japan's declaration of war in 1941.",
+    "He sat in Sugamo Prison while Tojo was hanged.",
+    "Nine years later, Nobusuke Kishi becomes: Prime Minister of Japan."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "KISHI Nobusuke.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "file": "Sugamo-Prison-Tokyo-1949.png",
+     "zoom": 1.2
+    },
+    {
+     "s": 3,
+     "file": "Kishi and Sato.jpg",
+     "zoom": 1.0
+    }
+   ],
+   "top": "FROM PRISON|TO POWER",
+   "key": [
+    "POWER"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "1957",
+    "line": "FROM PRISON TO WHAT?"
+   },
+   "end": "HOW DID HE DO IT?",
+   "name": "He Signed Japan's Declaration of War. Then He Became Prime Minister."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 12 November 1948, in Tokyo, an international tribunal finishes reading its judgment on the leaders of wartime Japan.",
+    "Seven of them are sentenced to death by hanging.",
+    "The most famous of them is Hideki Tojo, Japan's prime minister from 1941 to 1944.",
+    "Three years earlier, Tojo tried to make sure he would never face this court. So why is he still alive?",
+    "But the first of Japan's war leaders to die is killed in the sky, more than two years before the surrender."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tk_dock",
+     "from": 348,
+     "to": 351,
+     "stamp": [
+      "TOKYO"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "tk_webb",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "s": 2,
+     "film": "tk_dock",
+     "from": 372,
+     "to": 375.5,
+     "note": "7 DEATH SENTENCES"
+    },
+    {
+     "s": 3,
+     "file": "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
+     "reveal": [
+      0.72,
+      0.26
+     ],
+     "name": "HIDEKI TOJO",
+     "role": "PRIME MINISTER OF JAPAN, 1941-1944"
+    },
+    {
+     "s": 4,
+     "film": "tk_dock",
+     "from": 458,
+     "to": 462
+    },
+    {
+     "s": 5,
+     "film": "tk_asia",
+     "from": 240,
+     "to": 243.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "webb",
+      "from": 228.8,
+      "to": 238.4
+     },
+     "source": "SIR WILLIAM WEBB · TOKYO TRIBUNAL, 12 NOVEMBER 1948",
+     "shots": [
+      {
+       "dur": 4.8,
+       "film": "tk_webb",
+       "from": 300,
+       "to": 304.8,
+       "source": "SIR WILLIAM WEBB · TOKYO TRIBUNAL, 12 NOVEMBER 1948"
+      },
+      {
+       "dur": 4.8,
+       "film": "tk_dock",
+       "from": 18,
+       "to": 22.8,
+       "source": "SIR WILLIAM WEBB · TOKYO TRIBUNAL, 12 NOVEMBER 1948"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Operation Vengeance",
+   "mode": "people",
+   "stamp": [
+    "BOUGAINVILLE"
+   ],
+   "sentences": [
+    "But over Bougainville, on 18 April 1943, sixteen American P-38 fighters are waiting for one airplane.",
+    "On board is Admiral Isoroku Yamamoto, the commander of Japan's Combined Fleet.",
+    "He is the man who planned the attack on Pearl Harbor.",
+    "Yet Yamamoto had opposed war against the United States.",
+    "American code breakers have read the message with his travel plans.",
+    "His bomber is shot down, and it crashes in the jungle.",
+    "A second bomber falls into the sea, and its passenger, Admiral Matome Ugaki, survives.",
+    "A Japanese search party reaches Yamamoto's wreck the next day.",
+    "He has been thrown clear of the plane, still upright in his seat under a tree.",
+    "His staff cremate his remains, and his ashes return to Tokyo aboard the battleship Musashi.",
+    "In Tokyo, Prime Minister Tojo bows low to Yamamoto's family.",
+    "Japan gives the admiral a state funeral.",
+    "Who fired the fatal shots is still argued about, and most modern historians credit Rex Barber."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "RABAUL",
+        "lat": -4.2,
+        "lon": 152.18,
+        "side": "red"
+       },
+       {
+        "label": "BOUGAINVILLE",
+        "lat": -6.22,
+        "lon": 155.55,
+        "side": "red"
+       },
+       {
+        "label": "GUADALCANAL",
+        "lat": -9.6,
+        "lon": 160.15,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.1
+       ],
+       [
+        2,
+        1,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 3
+     }
+    },
+    {
+     "s": 2,
+     "file": "Portrait of Yamamoto Isoroku (cropped).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "ISOROKU YAMAMOTO",
+     "role": "COMMANDER, COMBINED FLEET"
+    },
+    {
+     "s": 3,
+     "film": "tk_asia",
+     "from": 125,
+     "to": 129
+    },
+    {
+     "s": 3,
+     "film": "tk_asia",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "s": 4,
+     "film": "tk_asia",
+     "from": 18,
+     "to": 21
+    },
+    {
+     "s": 5,
+     "film": "tk_asia",
+     "from": 66,
+     "to": 69.5
+    },
+    {
+     "s": 6,
+     "file": "Yamamoto last image alive.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "z_aslito",
+     "from": 226,
+     "to": 229
+    },
+    {
+     "s": 7,
+     "film": "fall",
+     "from": 20,
+     "to": 23.5
+    },
+    {
+     "s": 8,
+     "film": "tk_asia",
+     "from": 48,
+     "to": 51
+    },
+    {
+     "s": 9,
+     "file": "Portrait of Yamamoto Isoroku (cropped).jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 10,
+     "file": "Yamamoto's ashes on Musashi.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 11,
+     "file": "Hideki Tojo bows to family members of Admiral Isoroku Yamamoto.jpg",
+     "zoom": 1.1,
+     "label": "TOKYO · MAY 1943"
+    },
+    {
+     "s": 12,
+     "film": "tk_asia",
+     "from": 162,
+     "to": 166
+    },
+    {
+     "s": 13,
+     "film": "tk_asia",
+     "from": 270,
+     "to": 274
+    }
+   ]
+  },
+  {
+   "title": "The Islands",
+   "mode": "action",
+   "stamp": [
+    "SAIPAN"
+   ],
+   "sentences": [
+    "But by July 1944, the Americans are on Saipan, and the admiral who led the carriers to Pearl Harbor is trapped there.",
+    "Admiral Chuichi Nagumo cannot defend his position any longer.",
+    "Refusing to be taken captive, he kills himself with a pistol on 6 July 1944.",
+    "His son Susumu is killed in battle aboard the destroyer Kishinami five months later.",
+    "In February 1945, the Marines land on Iwo Jima.",
+    "Its commander, General Tadamichi Kuribayashi, has dug his men deep into the island.",
+    "The Marines expect to capture Iwo Jima in five days, but Kuribayashi and his men hold out for 36 days.",
+    "Kuribayashi is believed to die leading a night attack, but his body is never identified.",
+    "On Okinawa, General Mitsuru Ushijima fights on until June 1945.",
+    "One of his officers asks permission to kill himself, and Ushijima refuses.",
+    "If you die, he says, there will be no one left who knows the truth about the battle of Okinawa.",
+    "In the early hours of 22 June 1945, Ushijima and his chief of staff take their own lives."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "SAIPAN",
+        "lat": 15.18,
+        "lon": 145.75,
+        "side": "blue"
+       },
+       {
+        "label": "IWO JIMA",
+        "lat": 24.78,
+        "lon": 141.32,
+        "side": "blue"
+       },
+       {
+        "label": "OKINAWA",
+        "lat": 26.33,
+        "lon": 127.8,
+        "side": "blue"
+       },
+       {
+        "label": "TOKYO",
+        "lat": 35.68,
+        "lon": 139.69,
+        "side": "red"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "blue",
+        0.15
+       ],
+       [
+        1,
+        2,
+        "blue",
+        0.15
+       ]
+      ],
+      "pad": 4
+     }
+    },
+    {
+     "s": 1,
+     "film": "z_aslito",
+     "from": 236,
+     "to": 239
+    },
+    {
+     "s": 2,
+     "file": "Chuichi Nagumo.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.25,
+     "name": "CHUICHI NAGUMO",
+     "role": "ADMIRAL"
+    },
+    {
+     "s": 3,
+     "film": "z_aslito",
+     "from": 244,
+     "to": 248
+    },
+    {
+     "s": 4,
+     "film": "z_aslito",
+     "from": 252,
+     "to": 255
+    },
+    {
+     "s": 5,
+     "film": "iwo",
+     "from": 236,
+     "to": 240,
+     "label": "IWO JIMA · FEBRUARY 1945"
+    },
+    {
+     "s": 6,
+     "file": "Tadamichi Kuribayashi (cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "TADAMICHI KURIBAYASHI",
+     "role": "GENERAL, IWO JIMA"
+    },
+    {
+     "s": 7,
+     "film": "iwo",
+     "from": 160,
+     "to": 164,
+     "note": "36 DAYS"
+    },
+    {
+     "s": 8,
+     "film": "iwo",
+     "from": 320,
+     "to": 324
+    },
+    {
+     "s": 9,
+     "file": "Mitsuru Ushijima.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "MITSURU USHIJIMA",
+     "role": "GENERAL, OKINAWA"
+    },
+    {
+     "s": 9,
+     "film": "flak",
+     "from": 240,
+     "to": 243
+    },
+    {
+     "s": 10,
+     "film": "flak",
+     "from": 60,
+     "to": 63.5
+    },
+    {
+     "s": 11,
+     "film": "kam",
+     "from": 40,
+     "to": 44
+    },
+    {
+     "s": 12,
+     "film": "flak",
+     "from": 196,
+     "to": 200
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "quote": {
+      "text": "Our ammunition is gone and our water dried up.",
+      "name": "TADAMICHI KURIBAYASHI",
+      "role": "IWO JIMA, MARCH 1945"
+     },
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "iwo",
+       "from": 244,
+       "to": 247.5
+      },
+      {
+       "dur": 3.0,
+       "file": "Tadamichi Kuribayashi (cropped).jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Last Day of the War",
+   "mode": "people",
+   "stamp": [
+    "15 AUGUST",
+    "1945"
+   ],
+   "sentences": [
+    "But on 15 August 1945, the Emperor's voice is heard on the radio, and Japan learns that it has surrendered.",
+    "It is reportedly the first time that ordinary Japanese have heard the voice of their Emperor.",
+    "The day before, the war minister, General Korechika Anami, signed the surrender document with the rest of the cabinet.",
+    "Early the next morning, Anami commits ritual suicide.",
+    "Later that day, Admiral Matome Ugaki poses for pictures beside a dive bomber.",
+    "He removes his rank insignia and takes only a short sword, given to him by Admiral Yamamoto.",
+    "Then he leads the last of his planes on one final mission against the American ships.",
+    "None of them returns.",
+    "The next day, Admiral Takijiro Onishi takes his own life.",
+    "He is known as the father of the kamikaze.",
+    "His note apologises to the approximately 4,000 pilots he had sent to their deaths.",
+    "It urges the young to work for rebuilding Japan and for peace among nations."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "surr",
+     "from": 75,
+     "to": 78
+    },
+    {
+     "s": 2,
+     "file": "Japanese civilians listening to the surrender broadcast.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "file": "Korechika Anami.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "KORECHIKA ANAMI",
+     "role": "WAR MINISTER"
+    },
+    {
+     "s": 4,
+     "film": "surr",
+     "from": 220,
+     "to": 223.5
+    },
+    {
+     "s": 5,
+     "file": "Admiral Matome Ugaki with Yokosuka D4Y3 before final Kamikaze attack off Okinawa 15 August 1945.jpg",
+     "zoom": 1.1,
+     "name": "MATOME UGAKI",
+     "role": "ADMIRAL, 5TH AIR FLEET"
+    },
+    {
+     "s": 6,
+     "file": "Imperial Japanese Navy 5th Air Fleet Headquarters.jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 7,
+     "film": "hit",
+     "from": 50,
+     "to": 53.5
+    },
+    {
+     "s": 8,
+     "film": "fall",
+     "from": 60,
+     "to": 63.5
+    },
+    {
+     "s": 9,
+     "file": "Takijirō Ōnishi (cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "TAKIJIRO ONISHI",
+     "role": "ADMIRAL"
+    },
+    {
+     "s": 10,
+     "film": "hit",
+     "from": 126,
+     "to": 129
+    },
+    {
+     "s": 11,
+     "film": "flak",
+     "from": 100,
+     "to": 103.5,
+     "note": "4,000 PILOTS"
+    },
+    {
+     "s": 12,
+     "film": "japan",
+     "from": 207,
+     "to": 211
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "emperor",
+      "from": 193.6,
+      "to": 200.5
+     },
+     "source": "EMPEROR HIROHITO · RADIO BROADCAST, 15 AUGUST 1945",
+     "shots": [
+      {
+       "dur": 3.6,
+       "file": "Japanese civilians listening to the surrender broadcast.jpg",
+       "source": "EMPEROR HIROHITO · RADIO BROADCAST, 15 AUGUST 1945"
+      },
+      {
+       "dur": 3.5,
+       "file": "Hirohito in dress uniform (cropped).jpg",
+       "source": "EMPEROR HIROHITO · RADIO BROADCAST, 15 AUGUST 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Bay",
+   "mode": "action",
+   "stamp": [
+    "TOKYO BAY"
+   ],
+   "sentences": [
+    "But on 2 September 1945, in Tokyo Bay, Japan's leaders sign the surrender aboard the battleship Missouri.",
+    "Foreign Minister Mamoru Shigemitsu signs for the government, in a top hat.",
+    "General Yoshijiro Umezu signs for the army.",
+    "General Douglas MacArthur accepts the surrender for the Allied powers.",
+    "Within days, MacArthur orders the arrest of 43 people suspected of war crimes.",
+    "One of them is Hideki Tojo."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tk_surr",
+     "from": 42,
+     "to": 45.5
+    },
+    {
+     "s": 1,
+     "film": "tk_surr",
+     "from": 120,
+     "to": 123.5
+    },
+    {
+     "s": 2,
+     "film": "tk_surr",
+     "from": 269,
+     "to": 273,
+     "name": "MAMORU SHIGEMITSU",
+     "role": "FOREIGN MINISTER"
+    },
+    {
+     "s": 2,
+     "file": "Mamoru Shigemitsu signs the Instrument of Surrender, officially ending the Second World War.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "film": "tk_surr",
+     "from": 306,
+     "to": 310
+    },
+    {
+     "s": 4,
+     "film": "tk_surr",
+     "from": 336,
+     "to": 340
+    },
+    {
+     "s": 4,
+     "file": "Douglas MacArthur signs formal surrender.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "film": "tk_surr",
+     "from": 492,
+     "to": 496
+    },
+    {
+     "s": 6,
+     "film": "tk_dock",
+     "from": 470,
+     "to": 474
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "audio": {
+      "src": "mac",
+      "from": 24.3,
+      "to": 32.8
+     },
+     "source": "GENERAL DOUGLAS MACARTHUR · USS MISSOURI, 2 SEPTEMBER 1945",
+     "shots": [
+      {
+       "dur": 4.3,
+       "film": "tk_surr",
+       "from": 162,
+       "to": 166.3,
+       "source": "GENERAL DOUGLAS MACARTHUR · USS MISSOURI, 2 SEPTEMBER 1945"
+      },
+      {
+       "dur": 4.2,
+       "film": "tk_surr",
+       "from": 252,
+       "to": 256.2,
+       "source": "GENERAL DOUGLAS MACARTHUR · USS MISSOURI, 2 SEPTEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Pistol",
+   "mode": "people",
+   "stamp": [
+    "11 SEPTEMBER",
+    "1945"
+   ],
+   "sentences": [
+    "But on 11 September 1945, American soldiers surround Tojo's house.",
+    "Tojo shoots himself in the chest with a pistol, but he misses his heart.",
+    "As he bleeds, he begins to talk, and two Japanese reporters record his words.",
+    "He says that he waits for the righteous judgment of history.",
+    "He recovers from his injuries and is moved to Sugamo Prison.",
+    "Three months later, the former prime minister Fumimaro Konoe is ordered to the same prison.",
+    "Konoe led Japan into its war with China in 1937.",
+    "In October 1941, he resigned, and Hideki Tojo replaced him.",
+    "The night before Konoe is due at Sugamo, his son searches his room for weapons and poison.",
+    "The next morning, 16 December 1945, Konoe takes potassium cyanide."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tk_hosp",
+     "from": 474,
+     "to": 478
+    },
+    {
+     "s": 2,
+     "film": "tk_hosp",
+     "from": 12,
+     "to": 16,
+     "note": "HE MISSED"
+    },
+    {
+     "s": 2,
+     "film": "tk_hosp",
+     "from": 54,
+     "to": 57
+    },
+    {
+     "s": 3,
+     "film": "tk_hosp",
+     "from": 84,
+     "to": 87.5
+    },
+    {
+     "s": 4,
+     "film": "tk_hosp",
+     "from": 42,
+     "to": 45
+    },
+    {
+     "s": 5,
+     "film": "tk_hosp",
+     "from": 102,
+     "to": 106
+    },
+    {
+     "s": 5,
+     "file": "Sugamo-Prison-Tokyo-1949.png",
+     "zoom": 1.1,
+     "label": "SUGAMO PRISON · TOKYO"
+    },
+    {
+     "s": 6,
+     "file": "Fumimaro Konoe (cropped).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "FUMIMARO KONOE",
+     "role": "PRIME MINISTER, 1937-1939 AND 1940-1941"
+    },
+    {
+     "s": 7,
+     "film": "japan",
+     "from": 264,
+     "to": 268
+    },
+    {
+     "s": 8,
+     "file": "Fumimaro Konoe and Hideki Tōjō 1941-10-20.jpg",
+     "zoom": 1.1,
+     "label": "TOKYO · 20 OCTOBER 1941"
+    },
+    {
+     "s": 9,
+     "file": "Fumimaro Konoe (cropped).jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 10,
+     "film": "tr_ruins",
+     "from": 104,
+     "to": 108
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "I am very sorry it is taking me so long to die.",
+      "name": "HIDEKI TOJO",
+      "role": "11 SEPTEMBER 1945"
+     },
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "tk_hosp",
+       "from": 30,
+       "to": 33.5
+      },
+      {
+       "dur": 3.0,
+       "film": "tk_hosp",
+       "from": 60,
+       "to": 63.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Manila",
+   "mode": "action",
+   "stamp": [
+    "MANILA"
+   ],
+   "sentences": [
+    "But the first general to face an American court is tried in Manila, in October 1945.",
+    "He is Tomoyuki Yamashita, the Tiger of Malaya.",
+    "His conquest of Malaya and Singapore in 70 days made him famous.",
+    "Now he is accused of the atrocities of his troops in the Philippines.",
+    "In December 1945, the commission gives its verdict.",
+    "Yamashita appeals to the Supreme Court of the United States, which declines to review it.",
+    "Two of its justices dissent.",
+    "President Truman denies his petition for clemency.",
+    "On 23 February 1946, Yamashita is hanged at Los Baños, south of Manila.",
+    "General Masaharu Homma is tried in the same city.",
+    "His 14th Army invaded the Philippines and carried out the Bataan Death March.",
+    "Homma is sentenced to be shot to death with musketry, which is considered more honourable than hanging.",
+    "His wife visits Douglas MacArthur to urge a careful review of the case.",
+    "On 3 April 1946, Homma is executed by firing squad."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "MANILA",
+        "lat": 14.6,
+        "lon": 120.98,
+        "side": "blue"
+       },
+       {
+        "label": "LOS BAÑOS",
+        "lat": 14.17,
+        "lon": 121.24,
+        "side": "blue"
+       },
+       {
+        "label": "BATAAN",
+        "lat": 14.68,
+        "lon": 120.48,
+        "side": "red"
+       }
+      ],
+      "routes": [],
+      "pad": 1.2
+     }
+    },
+    {
+     "s": 1,
+     "film": "tk_yama",
+     "from": 507,
+     "to": 510
+    },
+    {
+     "s": 2,
+     "file": "Yamashita Tomoyuki.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "TOMOYUKI YAMASHITA",
+     "role": "THE TIGER OF MALAYA"
+    },
+    {
+     "s": 3,
+     "file": "General Yamashita Surrenders.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 4,
+     "film": "tk_yama",
+     "from": 389,
+     "to": 393
+    },
+    {
+     "s": 4,
+     "film": "tk_yama",
+     "from": 419,
+     "to": 422
+    },
+    {
+     "s": 5,
+     "film": "tk_yama",
+     "from": 455,
+     "to": 459
+    },
+    {
+     "s": 6,
+     "file": "Japanese War Crimes Trials. Manila - NARA - 292613.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 7,
+     "film": "tk_yama",
+     "from": 395,
+     "to": 398
+    },
+    {
+     "s": 8,
+     "film": "tk_yama",
+     "from": 548,
+     "to": 552
+    },
+    {
+     "s": 9,
+     "film": "tk_yama",
+     "from": 560,
+     "to": 563.5
+    },
+    {
+     "s": 10,
+     "file": "Portrait of General Masaharu Homma, 1943 (cropped).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "MASAHARU HOMMA",
+     "role": "GENERAL, 14TH ARMY"
+    },
+    {
+     "s": 11,
+     "film": "tk_yama",
+     "from": 431,
+     "to": 434.5
+    },
+    {
+     "s": 12,
+     "file": "111-SCA-Album 2919 184.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.45,
+     "label": "MANILA · 11 FEBRUARY 1946"
+    },
+    {
+     "s": 13,
+     "film": "tk_yama",
+     "from": 467,
+     "to": 470.5
+    },
+    {
+     "s": 14,
+     "film": "tk_yama",
+     "from": 566,
+     "to": 568.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "audio": {
+      "src": "rey",
+      "from": 34.7,
+      "to": 40.2
+     },
+     "source": "MAJ. GEN. RUSSEL B. REYNOLDS · MANILA, DECEMBER 1945",
+     "shots": [
+      {
+       "dur": 3.0,
+       "film": "tk_yama",
+       "from": 524,
+       "to": 527.0,
+       "source": "MAJ. GEN. RUSSEL B. REYNOLDS · MANILA, DECEMBER 1945"
+      },
+      {
+       "dur": 3.0,
+       "film": "tk_yama",
+       "from": 544,
+       "to": 547.0,
+       "source": "MAJ. GEN. RUSSEL B. REYNOLDS · MANILA, DECEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Tokyo Trial",
+   "mode": "people",
+   "stamp": [
+    "APRIL",
+    "1946"
+   ],
+   "sentences": [
+    "But the biggest trial of all convenes in Tokyo on 29 April 1946.",
+    "Its judges come from eleven nations, and its president is the Australian Sir William Webb.",
+    "In the dock sit Tojo and the other leaders of wartime Japan.",
+    "One of them, Shumei Okawa, comes to court in pyjamas.",
+    "He slaps the head of Hideki Tojo, and he is later found mentally unfit for trial.",
+    "Two other defendants, Yosuke Matsuoka and Osami Nagano, die before the verdict.",
+    "Tojo has already said that it is natural he should bear entire responsibility for the war.",
+    "The trial lasts two and a half years.",
+    "In November 1948, Webb reads the judgment on Tojo.",
+    "The reading of the judgment runs from 4 to 12 November 1948."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tk_tojo",
+     "from": 200,
+     "to": 204
+    },
+    {
+     "s": 2,
+     "file": "International-Military-Tribunal-Far-East-11-Judges-July-29-1946.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "film": "tk_webb",
+     "from": 100,
+     "to": 103.5,
+     "name": "SIR WILLIAM WEBB",
+     "role": "PRESIDENT OF THE TRIBUNAL"
+    },
+    {
+     "s": 3,
+     "file": "IMTFE defendants.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "film": "tk_tojo",
+     "from": 352,
+     "to": 355.5
+    },
+    {
+     "s": 4,
+     "file": "Okawa Shumei in court.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "SHUMEI OKAWA",
+     "role": "DEFENDANT"
+    },
+    {
+     "s": 5,
+     "film": "tk_tojo",
+     "from": 96,
+     "to": 99.5
+    },
+    {
+     "s": 6,
+     "film": "tk_dock",
+     "from": 108,
+     "to": 112
+    },
+    {
+     "s": 7,
+     "film": "tk_tojo",
+     "from": 280,
+     "to": 284
+    },
+    {
+     "s": 8,
+     "film": "tk_tojo",
+     "from": 72,
+     "to": 76
+    },
+    {
+     "s": 8,
+     "film": "tk_tojo",
+     "from": 584,
+     "to": 587
+    },
+    {
+     "s": 9,
+     "film": "tk_webb",
+     "from": 400,
+     "to": 404
+    },
+    {
+     "s": 10,
+     "film": "tk_webb",
+     "from": 480,
+     "to": 484
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "audio": {
+      "src": "webb",
+      "from": 14.7,
+      "to": 18.8
+     },
+     "source": "SIR WILLIAM WEBB · TOKYO TRIBUNAL, 12 NOVEMBER 1948",
+     "shots": [
+      {
+       "dur": 4.5,
+       "film": "tk_dock",
+       "from": 462,
+       "to": 466.5,
+       "source": "SIR WILLIAM WEBB · TOKYO TRIBUNAL, 12 NOVEMBER 1948"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Verdict",
+   "mode": "people",
+   "stamp": [
+    "12 NOVEMBER",
+    "1948"
+   ],
+   "sentences": [
+    "But the verdicts are not unanimous, and on 12 November 1948, the last sentences are read.",
+    "The judge from India, Radhabinod Pal, holds that every one of the accused must be found not guilty.",
+    "Sixteen men are sentenced to life imprisonment.",
+    "Shigenori Togo, the foreign minister when the war began, is sentenced to 20 years.",
+    "Mamoru Shigemitsu, the man who signed the surrender, gets seven.",
+    "And seven men are sentenced to death by hanging.",
+    "One of them is Tojo, who listens to his sentence through headphones.",
+    "Another is Koki Hirota, a former prime minister, the only civilian among them."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "tk_webb",
+     "from": 20,
+     "to": 23.5
+    },
+    {
+     "s": 2,
+     "film": "tk_webb",
+     "from": 160,
+     "to": 164
+    },
+    {
+     "s": 3,
+     "film": "tk_dock",
+     "from": 216,
+     "to": 220
+    },
+    {
+     "s": 4,
+     "file": "Shigenori Tōgō.jpg",
+     "zoom": 1.0,
+     "name": "SHIGENORI TOGO",
+     "role": "FOREIGN MINISTER, 1941"
+    },
+    {
+     "s": 5,
+     "film": "tk_dock",
+     "from": 78,
+     "to": 82
+    },
+    {
+     "s": 6,
+     "film": "tk_dock",
+     "from": 162,
+     "to": 166,
+     "note": "DEATH BY HANGING"
+    },
+    {
+     "s": 7,
+     "file": "Japanese War Crimes Trials. Manila - NARA - 292614.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 8,
+     "file": "Japanese War Crimes Trials. Manila - NARA - 292617.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35,
+     "name": "KOKI HIROTA",
+     "role": "PRIME MINISTER, 1936-1937"
+    }
+   ]
+  },
+  {
+   "title": "Sugamo",
+   "mode": "people",
+   "stamp": [
+    "SUGAMO"
+   ],
+   "sentences": [
+    "But on the night of 22 December 1948, in Sugamo Prison, four of the condemned men meet in the prison chapel.",
+    "As the oldest of the group, General Iwane Matsui is asked to lead three cheers of banzai to the Emperor.",
+    "Matsui commanded the army that captured Nanjing in 1937.",
+    "Shortly after midnight, the seven are hanged.",
+    "With Tojo, Hirota and Matsui die the generals Kenji Doihara, Seishiro Itagaki, Heitaro Kimura and Akira Muto.",
+    "MacArthur bars photography of any kind.",
+    "That afternoon, a US Army aircraft scatters their ashes over the Pacific Ocean, about thirty miles east of Yokohama.",
+    "The fate of Tojo's remains is only made public in 2021.",
+    "Yet some of his ashes were stolen from the crematorium, and are buried today at Mount Sangane."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Sugamo-Prison-Tokyo-1949.png",
+     "zoom": 1.25,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 1,
+     "file": "Last writing of Muto, Tojo, Matsui, Doihara.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 2,
+     "file": "松井 石根.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "IWANE MATSUI",
+     "role": "GENERAL"
+    },
+    {
+     "s": 3,
+     "film": "tk_dock",
+     "from": 138,
+     "to": 142
+    },
+    {
+     "s": 4,
+     "film": "tk_dock",
+     "from": 324,
+     "to": 328
+    },
+    {
+     "s": 5,
+     "file": "General Kenji Doihara IJA.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 5,
+     "file": "Seishiro Itagaki (cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 5,
+     "file": "Akira Mutō at the International Military Tribunal for the Far East, January 1947 (cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 6,
+     "film": "tk_webb",
+     "from": 516,
+     "to": 520
+    },
+    {
+     "s": 7,
+     "map": {
+      "places": [
+       {
+        "label": "TOKYO",
+        "lat": 35.68,
+        "lon": 139.69,
+        "side": "red"
+       },
+       {
+        "label": "YOKOHAMA",
+        "lat": 35.44,
+        "lon": 139.64,
+        "side": "red"
+       },
+       {
+        "label": "PACIFIC OCEAN",
+        "lat": 35.3,
+        "lon": 140.3,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        1,
+        2,
+        "blue",
+        0.2
+       ]
+      ],
+      "pad": 0.8
+     }
+    },
+    {
+     "s": 7,
+     "film": "tk_asia",
+     "from": 125,
+     "to": 128
+    },
+    {
+     "s": 8,
+     "file": "Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
+     "zoom": 1.8,
+     "x": 0.5,
+     "y": 0.22
+    },
+    {
+     "s": 9,
+     "film": "tk_dock",
+     "from": 486,
+     "to": 490
+    }
+   ]
+  },
+  {
+   "title": "Walking Free",
+   "mode": "people",
+   "stamp": [
+    "DECEMBER",
+    "1948"
+   ],
+   "sentences": [
+    "But in December 1948, the same month Tojo is hanged, another prisoner walks out of Sugamo: Nobusuke Kishi.",
+    "In 1941, Kishi voted in the cabinet for war with the United States and co-signed the declaration of war.",
+    "He is never charged or tried.",
+    "In 1957, Kishi becomes Prime Minister of Japan.",
+    "His grandson, Shinzo Abe, will later serve as prime minister too.",
+    "Togo dies in Sugamo Prison in 1950.",
+    "Shigemitsu is paroled the same year, and from 1954 he is Japan's foreign minister again.",
+    "He takes the country into the United Nations, which Japan joins as its 80th member in 1956.",
+    "The men sentenced to life are paroled between 1952 and 1958.",
+    "And the Emperor, in whose name the war was waged, is never prosecuted.",
+    "Hirohito reigns until his death, on 7 January 1989.",
+    "He outlives his prime minister, Tojo, by forty years."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Kishi and Sato.jpg",
+     "zoom": 1.0,
+     "label": "TOKYO · DECEMBER 1948"
+    },
+    {
+     "s": 2,
+     "file": "KISHI Nobusuke.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "NOBUSUKE KISHI",
+     "role": "MINISTER, TOJO CABINET"
+    },
+    {
+     "s": 3,
+     "film": "tk_dock",
+     "from": 270,
+     "to": 273.5
+    },
+    {
+     "s": 4,
+     "file": "KISHI Nobusuke.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 5,
+     "film": "tk_surr",
+     "from": 360,
+     "to": 363
+    },
+    {
+     "s": 6,
+     "file": "Shigenori Tōgō.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 7,
+     "film": "tk_surr",
+     "from": 274,
+     "to": 278
+    },
+    {
+     "s": 8,
+     "film": "tk_surr",
+     "from": 120,
+     "to": 123
+    },
+    {
+     "s": 9,
+     "film": "tk_dock",
+     "from": 294,
+     "to": 298
+    },
+    {
+     "s": 10,
+     "file": "Macarthur hirohito.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.35,
+     "label": "TOKYO · 27 SEPTEMBER 1945"
+    },
+    {
+     "s": 11,
+     "file": "Hirohito in dress uniform (cropped).jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "HIROHITO",
+     "role": "EMPEROR OF JAPAN, 1926-1989"
+    },
+    {
+     "s": 12,
+     "film": "tk_dock",
+     "from": 466,
+     "to": 470
+    }
+   ]
+  }
+ ]
+}
