@@ -113,7 +113,7 @@ C = [
    pic(3, PAULUS, reveal=[0.72, 0.26], name="FRIEDRICH PAULUS", role="FIELD MARSHAL, SIXTH ARMY"),
    film(4, "ng_paulus", 330, 4),
    pic(5, FRITSCH, zoom=1.1, x=0.5, y=0.3)],
-  "beats": [voice(1, "paulus", 4.6, 14.2, PA_SRC, (4.8, "ng_paulus", 341), (4.8, "ng_paulus", 349))]},
+  "beats": [voice(1, "paulus", 4.1, 14.5, PA_SRC, (4.8, "ng_paulus", 341), (4.8, "ng_paulus", 349))]},
 
  {"title": "The First to Fall", "mode": "people", "stamp": ["WARSAW"], "sentences": [
   "But near Warsaw, on 22 September 1939, General Werner von Fritsch is with his regiment at the front.",
@@ -146,12 +146,12 @@ C = [
   "shots": [
    {"s": 1, "map": M_STAL},
    pic(1, PAULUS_SCOPE, zoom=1.1),
-   film(2, "ng_vru", 55, 3.5),
+   film(2, "ng_dietl", 105, 3.5),
    pic(3, PAULUS, zoom=1.5, x=0.5, y=0.25),
    film(4, "ng_paulus", 336, 3.5),
    pic(5, PAULUS_CAP, zoom=1.1, label="STALINGRAD · 31 JANUARY 1943"),
    pic(6, PAULUS_POW, zoom=1.1, note="ONLY 6,000 CAME HOME"),
-   film(7, "ng_paulus", 360, 4),
+   film(7, "ng_gen", 274, 4),
    pic(8, PAULUS_NUR, zoom=1.1),
    film(8, "ng_paulus", 400, 3)],
   "beats": [quote(4, "One can't help feeling it's an invitation to suicide. However I'm not going to do them such a favour.",
@@ -191,8 +191,8 @@ C = [
    pic(6, WITZ, zoom=1.1, x=0.5, y=0.35, name="ERWIN VON WITZLEBEN", role="FIELD MARSHAL"),
    pic(6, HOEPNER, zoom=1.1, x=0.5, y=0.35),
    pic(7, WITZ, zoom=1.6, x=0.5, y=0.25),
-   film(8, "ng_vru", 140, 3.5),
-   film(9, "ng_dietl", 60, 3),
+   film(8, "ng_vru", 140, 2.5),
+   film(9, "ng_dietl", 39, 3),
    pic(10, FROMM, zoom=1.5, x=0.5, y=0.25)],
   "beats": [quote(7, "You can turn us over to the executioner.", "ERWIN VON WITZLEBEN", "PEOPLE'S COURT, AUGUST 1944",
                   (3.5, HOEPNER, 0))]},
@@ -221,7 +221,7 @@ C = [
    film(7, "ng_rommel", 655, 2.5),
    film(8, "ng_rommel", 676, 2),
    pic(9, ROMMEL, zoom=1.7, x=0.5, y=0.25),
-   film(10, "ng_rommel", 659, 3),
+   film(10, "ng_rommel", 660, 2),
    film(11, "ng_rommel", 670, 4),
    pic(12, ROMMEL_FUN, zoom=1.1, label="ULM · 18 OCTOBER 1944"),
    film(13, "ng_rommel", 685, 4),
@@ -251,7 +251,7 @@ C = [
    pic(1, KREBS_CHU, zoom=1.1, label="BERLIN · 1 MAY 1945"),
    pic(2, KREBS, zoom=1.1, x=0.5, y=0.3, name="HANS KREBS", role="CHIEF OF THE GENERAL STAFF"),
    pic(3, KREBS, zoom=1.6, x=0.5, y=0.25),
-   film(4, "ng_vru", 140, 3.5),
+   film(4, "ng_vru", 140, 2.5),
    film(5, "ng_rommel", 703, 4)]},
 
  {"title": "The Last Week", "mode": "action", "stamp": ["MAY", "1945"], "sentences": [
@@ -273,7 +273,7 @@ C = [
    film(5, "ng_kess", 334, 4),
    film(6, "ng_kess", 369, 4),
    film(7, "ng_kess", 387, 4)],
-  "beats": [voice(4, "vru", 24.1, 27.9, VR_SRC, (3.8, "ng_vru", 258))]},
+  "beats": [voice(4, "vru", 24.2, 27.9, VR_SRC, (3.8, "ng_vru", 258))]},
 
  {"title": "Behind Barbed Wire", "mode": "people", "stamp": ["1945"], "sentences": [
   "But by the end of 1945, the rest of the German general staff sits in Allied camps.",
@@ -342,7 +342,7 @@ def insert(k, at, text, shots):
 # Stalingrad: the march east, the Free Germany committee
 insert(2, 7, ["Half of them die on the march to the prison camps, and nearly as many die in captivity.",
               "Paulus himself is said to tell another general that he has no intention of shooting himself for this Bohemian corporal."],
-       [film(7, "ng_vru", 263, 3.5), film(8, "ng_paulus", 380, 3.5)])
+       [pic(7, PAULUS_CAP, zoom=1.5, x=0.5, y=0.5), film(8, "ng_paulus", 380, 3.5)])
 insert(2, 11, "He becomes a vocal critic of the Nazi regime, and joins the Soviet-sponsored National Committee for a Free Germany.",
        [film(11, "ng_paulus", 420, 3.5)])
 # Air crashes: the Diamonds, no survivors
@@ -351,7 +351,7 @@ insert(3, 2, "On 20 April, at Hitler's birthday celebrations at the Obersalzberg
 insert(3, 6, "There are no survivors on board.", [film(6, "ng_dietl", 160, 3)])
 # 20 July: Tresckow's words, Hoepner, the film
 insert(4, 6, "Before he dies, he tells a friend: the whole world will vilify us now, but I am still totally convinced that we did the right thing.",
-       [film(6, "ng_vru", 142, 3)])
+       [pic(6, TRESCKOW, zoom=1.6, x=0.5, y=0.25)])
 insert(4, 8, "Hoepner had refused an opportunity to commit suicide, and demanded a trial.", [film(8, "ng_dietl", 44, 3)])
 insert(4, 11, "Much of the trial is filmed for the newsreels, but Goebbels decides against releasing the footage.",
        [film(11, "ng_rommel", 662, 3)])
@@ -460,7 +460,7 @@ STORY = {
    "sentences": ["Two generals drive up to Erwin Rommel's house.",
                  "They bring a cyanide capsule, and a choice.",
                  "Rommel makes his decision: he puts on his Afrika Korps jacket."],
-   "shots": [pic(1, ROMMEL_AW, zoom=1.1), pic(2, ROMMEL, zoom=1.3, x=0.5, y=0.28), film(3, "ng_rommel", 659, 3)],
+   "shots": [pic(1, ROMMEL_AW, zoom=1.1), pic(2, ROMMEL, zoom=1.3, x=0.5, y=0.28), film(3, "ng_rommel", 660, 2.5)],
    "top": "ROMMEL'S|LAST CHOICE", "key": ["ROMMEL'S"],
    "cta": {"kind": "redacted", "line": "ROMMEL CHOOSES", "hidden": "POISON"}, "end": "WHAT DID HE CHOOSE?",
    "name": "Hitler Gave Rommel a Choice: a Trial or Poison"},

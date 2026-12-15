@@ -215,7 +215,7 @@ C = [
    film(3, "bg_enemy", 290, 3),
    pic(4, MPS, zoom=1.1),
    film(5, "bg_univ", 78, 4),
-   film(6, "bg_univ", 84, 3),
+   film(6, "bg_univ", 96, 3),
    film(7, "bg_univ", 87, 3.5),
    film(8, "pt_bulge", 272, 3.5),
    film(9, "bg_enemy", 540, 4)],
@@ -359,7 +359,7 @@ insert(1, 6, ["They offer a less ambitious plan that does not aim to cross the M
        [film(6, "tg_747", 312, 3.5), film(7, "tg_747", 416, 4)])
 insert(1, 11, ["The newest German tank, the Tiger II, consumes two US gallons of fuel per mile.",
                "On 10 December, Hitler arrives on the western front to supervise the offensive, now set for 16 December."],
-       [film(11, "tg_747", 704, 3), film(12, "bg_enemy", 185, 3.5)])
+       [film(11, "tg_747", 704, 3), film(12, "tg_747", 380, 3.5)])
 # chapter 3 (Peiper): his detour
 insert(3, 2, "After capturing Honsfeld, Peiper detoured from his assigned route to get there.", [film(2, "bg_enemy", 280, 3)])
 # chapter 4 (Greif): the Aywaille team
@@ -480,7 +480,7 @@ STORY = {
    "sentences": ["German commandos in American uniforms are loose behind the lines.",
                  "Sentries start testing every officer they stop.",
                  "One American general fails the test and is held at gunpoint: over baseball."],
-   "shots": [film(1, "bg_univ", 72, 4), pic(2, MPS, zoom=1.2), film(3, "bg_univ", 78, 3)],
+   "shots": [film(1, "bg_univ", 72, 3.2), pic(2, MPS, zoom=1.2), film(3, "bg_univ", 78, 3)],
    "top": "FAKE|AMERICANS", "key": ["FAKE"],
    "cta": {"kind": "question"}, "end": "WHAT DID HE GET WRONG?",
    "name": "Germans in American Uniforms. One Baseball Question Could Get You Arrested."}],

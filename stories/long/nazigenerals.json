@@ -291,8 +291,8 @@
     {
      "s": 3,
      "film": "ng_rommel",
-     "from": 659,
-     "to": 662
+     "from": 660,
+     "to": 662.5
     }
    ],
    "top": "ROMMEL'S|LAST CHOICE",
@@ -410,8 +410,8 @@
      "after": 1,
      "audio": {
       "src": "paulus",
-      "from": 4.6,
-      "to": 14.2
+      "from": 4.1,
+      "to": 14.5
      },
      "source": "FIELD MARSHAL FRIEDRICH PAULUS · NUREMBERG, 11 FEBRUARY 1946",
      "shots": [
@@ -594,9 +594,9 @@
     },
     {
      "s": 2,
-     "film": "ng_vru",
-     "from": 55,
-     "to": 58.5
+     "film": "ng_dietl",
+     "from": 105,
+     "to": 108.5
     },
     {
      "s": 3,
@@ -625,9 +625,10 @@
     },
     {
      "s": 7,
-     "film": "ng_vru",
-     "from": 263,
-     "to": 266.5
+     "file": "Пленение генерал-фельдмаршала Паулюса в г. Сталинграде.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.5
     },
     {
      "s": 8,
@@ -637,9 +638,9 @@
     },
     {
      "s": 9,
-     "film": "ng_paulus",
-     "from": 360,
-     "to": 364
+     "film": "ng_gen",
+     "from": 274,
+     "to": 278
     },
     {
      "s": 10,
@@ -814,9 +815,10 @@
     },
     {
      "s": 6,
-     "film": "ng_vru",
-     "from": 142,
-     "to": 145
+     "file": "Bundesarchiv Bild 146-1976-130-53, Henning v. Tresckow.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
     },
     {
      "s": 7,
@@ -851,7 +853,7 @@
      "s": 10,
      "film": "ng_vru",
      "from": 140,
-     "to": 143.5
+     "to": 142.5
     },
     {
      "s": 11,
@@ -862,8 +864,8 @@
     {
      "s": 12,
      "film": "ng_dietl",
-     "from": 60,
-     "to": 63
+     "from": 39,
+     "to": 42
     },
     {
      "s": 13,
@@ -979,7 +981,7 @@
     {
      "s": 10,
      "film": "ng_rommel",
-     "from": 659,
+     "from": 660,
      "to": 662
     },
     {
@@ -1133,7 +1135,7 @@
      "s": 5,
      "film": "ng_vru",
      "from": 140,
-     "to": 143.5
+     "to": 142.5
     },
     {
      "s": 6,
@@ -1277,7 +1279,7 @@
      "after": 5,
      "audio": {
       "src": "vru",
-      "from": 24.1,
+      "from": 24.2,
       "to": 27.9
      },
      "source": "UNITED NEWS · MAY 1945",
