@@ -31,14 +31,30 @@
 | вт 8.12 21:00 | The ENTIRE History of the B-17 Flying Fortress | F1 | B-29 — наш найкращий | ✅ у черзі YouTube: zrL2SU4KJXs, тизери -qgTsM7IKxw (21:30), cjYyWz1VaD4 (00:00) |
 | ср 9.12 02:00 | How Every Major Nazi Leader Died | F5 | тест формату | ✅ у черзі YouTube: M3BSEzeAnAw, тизери PX4158eH5mM (02:30), 6SQ4dmd_Xjs (05:00) |
 | ср 9.12 21:00 | The ENTIRE History of the Mitsubishi Zero | F1 | тиждень Перл-Гарбору | ✅ у черзі YouTube: RcorYWEFRYs, тизери NUNqlag_u1g (21:30), wqQMUqSuZbQ (00:00) |
-| чт 10.12 02:00 | The Last Hours of Prince of Wales and Repulse | F2 | 10.12 — 85 років | план |
-| чт 10.12 21:00 | The ENTIRE History of the Red Army in WW2 | F1 | — | план |
-| пт 11.12 02:00 | The Last Soldiers of WW2 (Onoda) | F6 | тест | план |
-| пт 11.12 21:00 | The ENTIRE History of the Me 262 | F1 | — | план |
-| сб 12.12 02:00 | What Happened to Joachim Peiper | F4 | Мальмеді 17.12 | план |
-| сб 12.12 21:00 | The Winter War Explained in N Minutes | F1 | — | план |
-| нд 13.12 02:00 | The Man Who Was Never Found (Glenn Miller) | F3 | зник 15.12.1944 | план |
-| нд 13.12 21:00 | The ENTIRE History of the Battle of the Bulge | F1 | 16.12 | план |
+| чт 10.12 – вт 15.12 | (Prince of Wales, Red Army, Onoda, Me 262, Peiper, Winter War, Glenn Miller, Bulge) | | | ❌ пропущено: щоденна задача 7–11.12 щоразу зупинялась через ~49 хв (чекала дозволу), 15.12 06:30 — «sign_in_required»; теми перенесено нижче |
 
 Заміна теми: немає вільної архівної плівки або промови → наступна тема з того самого формату в topics.md
 (записати сюди, чому).
+
+## План 16–23.12 (Андрій, 15.12: «How Every Major Nazi Leader Died набирає хороші перегляди, роби більше подібних»)
+
+Nazi leaders (F5) — 925 переглядів за 6 днів, медіана каналу ~35. Тому F5 («How Every … Died» / долі багатьох людей,
+розділена обкладинка двох облич, голос суду / вироку доби) — кожен другий слот. Між ними — F1 і річниці. Правило
+ротації (не 3 однакові поспіль) тримається.
+
+| Вихід (Лондон) | Тема | Формат | Чому | Стан |
+|---|---|---|---|---|
+| ср 16.12 21:00 | How Every Major Japanese Leader Died | F5 | двійник Nazi leaders; вирок Токійського трибуналу | ⏳ дослідження |
+| чт 17.12 02:00 | The ENTIRE History of the Battle of the Bulge | F1 | 16.12.1944 — початок (82 роки) | план |
+| чт 17.12 21:00 | How Every Major Nazi General Died | F5 | у ніші 3,3 млн (12,6x) | ⏳ дослідження |
+| пт 18.12 02:00 | What Happened to Joachim Peiper | F4 | Мальмеді 17.12.1944 | план |
+| пт 18.12 21:00 | How Every Major Allied Leader Died | F5 | Рузвельт, Черчилль, Сталін, Паттон, Айк, Макартур | план |
+| сб 19.12 02:00 | The ENTIRE History of the Me 262 | F1 | — | план |
+| сб 19.12 21:00 | What Happened to the Enola Gay Crew | F5 | atomic — наш сильний | план |
+| нд 20.12 02:00 | The ENTIRE History of the Red Army in WW2 | F1 | — | план |
+| нд 20.12 21:00 | What Happened to the People in Hitler's Bunker | F5 | кінець Рейху — 1,47x у ніші | план |
+| пн 21.12 02:00 | The Winter War Explained in N Minutes | F1 | — | план |
+| пн 21.12 21:00 | How Every Major Italian Fascist Died | F5 | Муссоліні, Чано, Граціані | план |
+| вт 22.12 02:00 | The Man Who Was Never Found (Glenn Miller) | F3 | зник 15.12.1944 | план |
+| вт 22.12 21:00 | How Every Top Luftwaffe Ace Died | F5 | — | план |
+| ср 23.12 02:00 | The Last Hours of Prince of Wales and Repulse | F2 | — | план |
