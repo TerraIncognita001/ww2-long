@@ -943,6 +943,42 @@
    "title": "He Signed Japan's Declaration of War. Then He Became Prime Minister.",
    "seconds": 13.3,
    "publish_at": "2026-12-17T00:00:00Z"
+  },
+  {
+   "id": "dl81o6yJZuM",
+   "date": "2026-12-16",
+   "format": "long",
+   "title": "The ENTIRE History of the Battle of the Bulge in 10 Minutes",
+   "topic": "Battle of the Bulge",
+   "seconds": 627.4,
+   "words": 1404,
+   "tts": "edge",
+   "release": "2026-12-17T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-17T02:00:00Z",
+    "q": "If the skies had stayed cloudy for another week, could the Germans have reached the Meuse?"
+   }
+  },
+  {
+   "id": "2fseypdLc2w",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "dl81o6yJZuM",
+   "title": "The Germans Gave Bastogne Two Hours to Surrender. The Answer Was One Word.",
+   "seconds": 12.1,
+   "publish_at": "2026-12-17T02:30:00Z"
+  },
+  {
+   "id": "4R_NufXibRU",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "dl81o6yJZuM",
+   "title": "Germans in American Uniforms. One Baseball Question Could Get You Arrested.",
+   "seconds": 14.1,
+   "publish_at": "2026-12-17T05:00:00Z"
   }
  ],
  "metrics": {},
