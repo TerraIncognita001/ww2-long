@@ -1,6 +1,6 @@
 # ww2-long: список завдань
 
-Оновлено: 16 грудня 2026 · канал TheWarStoryTeller · **10–15.12 відео не виходили (щоденна задача зупинялась) · далі: ср 16.12 21:00 How Every Major Japanese Leader Died, чт 17.12 02:00 Battle of the Bulge, чт 17.12 21:00 How Every Major Nazi General Died**
+Оновлено: 16 грудня 2026 · канал TheWarStoryTeller · **10–15.12 відео не виходили (щоденна задача зупинялась) · у черзі YouTube: ср 16.12 21:00 Japanese Leaders, чт 17.12 02:00 Battle of the Bulge, чт 17.12 21:00 Nazi Generals · пишу: пт 18.12 02:00 Joachim Peiper**
 
 Пріоритети: **P1** впливає на вихід відео або перегляди вже зараз · **P2** якість · **P3** не горить.
 
@@ -45,7 +45,8 @@
 | чт 10.12 – вт 15.12 | — | ❌ пропущено 12 слотів: щоденна задача `ww2-long-storywriter-daily` 7–11.12 щоразу зупинялась через ~49 хв (чекала дозволу), 15.12 06:30 пропущена — «sign_in_required» (застосунок просив увійти) · **Андрій: перевір вхід у Claude і режим дозволів задачі** |
 | ср 16.12 21:00 Лондон | **How Every Major Japanese Leader Died** (F5 — як Nazi leaders: 925 переглядів за 6 днів; голос судді Вебба 12.11.1948 + Макартур + вирок Ямаситі) | ✅ у черзі YouTube: JFehZI0jKfQ (10:42) + тизери 12CwKj0X6QQ (21:30), vMUAn0jVVAo (00:00) — постав їм «Related video» у Studio |
 | чт 17.12 02:00 Лондон | **The Battle of the Bulge** (річниця 16.12; власний голос Маколіффа «Nuts!») | ✅ у черзі YouTube: dl81o6yJZuM (10:27) + тизери 2fseypdLc2w (02:30), 4R_NufXibRU (05:00) — «Related video» у Studio |
-| чт 17.12 21:00 Лондон | **How Every Major Nazi General Died** (F5; у ніші 3,3 млн; голос Паулюса в Нюрнберзі) | ✍️ сценарій готовий (1 401 слово, check OK) · ⏳ озвучка в черзі |
+| чт 17.12 21:00 Лондон | **How Every Major Nazi General Died** (F5; у ніші 3,3 млн; голос Паулюса в Нюрнберзі) | ✅ у черзі YouTube: ECM4oCT610I (9:59) + тизери XMJ8Be6uKb4 (21:30), CgforZWsATE (00:00) — «Related video» у Studio |
+| пт 18.12 02:00 Лондон | **What Happened to Joachim Peiper** (F4; голос армійського фільму «The Enemy Strikes» 1945 + плівка суду в Дахау 1946) | ✍️ пишу сценарій |
 | далі | **ГРАФІК: [docs/plan/schedule.md](plan/schedule.md)** — розпорядок дня і теми на тиждень | |
 
 ## Відкрите — історії (черга)
