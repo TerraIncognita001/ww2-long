@@ -47,8 +47,8 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 | ср 16.12 21:00 | How Every Major Japanese Leader Died | F5 | двійник Nazi leaders; вирок Токійського трибуналу | ✅ JFehZI0jKfQ |
 | чт 17.12 02:00 | The ENTIRE History of the Battle of the Bulge | F1 | 16.12.1944 — початок (82 роки) | ✅ dl81o6yJZuM |
 | чт 17.12 21:00 | How Every Major Nazi General Died | F5 | у ніші 3,3 млн (12,6x) | ✅ у черзі YouTube: ECM4oCT610I, тизери XMJ8Be6uKb4 (21:30), CgforZWsATE (00:00) |
-| пт 18.12 02:00 | What Happened to Joachim Peiper | F4 | Мальмеді 17.12.1944 | ✍️ сценарій |
-| пт 18.12 21:00 | How Every Major Allied Leader Died | F5 | Рузвельт, Черчилль, Сталін, Паттон, Айк, Макартур | план |
+| пт 18.12 02:00 | What Happened to Joachim Peiper | F4 | Мальмеді 17.12.1944 | ✅ SMnf5XiAhRQ + тизери 48bb7FYTc0c, rjVe_761blE |
+| пт 18.12 21:00 | How Every Major Allied Leader Died | F5 | Рузвельт, Черчилль, Сталін, Паттон, Айк, Макартур | 🎙️ рендер |
 | сб 19.12 02:00 | The ENTIRE History of the Me 262 | F1 | — | план |
 | сб 19.12 21:00 | What Happened to the Enola Gay Crew | F5 | atomic — наш сильний | план |
 | нд 20.12 02:00 | The ENTIRE History of the Red Army in WW2 | F1 | — | план |

@@ -1,6 +1,6 @@
 # ww2-long: список завдань
 
-Оновлено: 16 грудня 2026 · канал TheWarStoryTeller · **10–15.12 відео не виходили (щоденна задача зупинялась) · у черзі YouTube: ср 16.12 21:00 Japanese Leaders, чт 17.12 02:00 Battle of the Bulge, чт 17.12 21:00 Nazi Generals · пишу: пт 18.12 02:00 Joachim Peiper**
+Оновлено: 16 грудня 2026 · канал TheWarStoryTeller · **10–15.12 відео не виходили (щоденна задача зупинялась) · у черзі YouTube: ср 16.12 21:00 Japanese Leaders, чт 17.12 02:00 Battle of the Bulge, чт 17.12 21:00 Nazi Generals, пт 18.12 02:00 Joachim Peiper · рендер: пт 18.12 21:00 Allied Leaders**
 
 Пріоритети: **P1** впливає на вихід відео або перегляди вже зараз · **P2** якість · **P3** не горить.
 
@@ -46,7 +46,8 @@
 | ср 16.12 21:00 Лондон | **How Every Major Japanese Leader Died** (F5 — як Nazi leaders: 925 переглядів за 6 днів; голос судді Вебба 12.11.1948 + Макартур + вирок Ямаситі) | ✅ у черзі YouTube: JFehZI0jKfQ (10:42) + тизери 12CwKj0X6QQ (21:30), vMUAn0jVVAo (00:00) — постав їм «Related video» у Studio |
 | чт 17.12 02:00 Лондон | **The Battle of the Bulge** (річниця 16.12; власний голос Маколіффа «Nuts!») | ✅ у черзі YouTube: dl81o6yJZuM (10:27) + тизери 2fseypdLc2w (02:30), 4R_NufXibRU (05:00) — «Related video» у Studio |
 | чт 17.12 21:00 Лондон | **How Every Major Nazi General Died** (F5; у ніші 3,3 млн; голос Паулюса в Нюрнберзі) | ✅ у черзі YouTube: ECM4oCT610I (9:59) + тизери XMJ8Be6uKb4 (21:30), CgforZWsATE (00:00) — «Related video» у Studio |
-| пт 18.12 02:00 Лондон | **What Happened to Joachim Peiper** (F4; голос армійського фільму «The Enemy Strikes» 1945 + плівка суду в Дахау 1946) | ✍️ пишу сценарій |
+| пт 18.12 02:00 Лондон | **What Happened to Joachim Peiper** (F4; голос армійського фільму «The Enemy Strikes» 1945 + плівка суду в Дахау 1946) | ✅ у черзі YouTube: SMnf5XiAhRQ (10:50) + тизери 48bb7FYTc0c (02:30), rjVe_761blE (05:00) — «Related video» у Studio |
+| пт 18.12 21:00 Лондон | **How Every Major Allied Leader Died** (F5; похорон Рузвельта 1945 + Трумен у Конгресі 16.04.1945) | 🎙️ озвучка і рендер |
 | далі | **ГРАФІК: [docs/plan/schedule.md](plan/schedule.md)** — розпорядок дня і теми на тиждень | |
 
 ## Відкрите — історії (черга)
