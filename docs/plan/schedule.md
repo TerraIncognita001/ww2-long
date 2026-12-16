@@ -44,7 +44,7 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 
 | Вихід (Лондон) | Тема | Формат | Чому | Стан |
 |---|---|---|---|---|
-| ср 16.12 21:00 | How Every Major Japanese Leader Died | F5 | двійник Nazi leaders; вирок Токійського трибуналу | ⏳ дослідження |
+| ср 16.12 21:00 | How Every Major Japanese Leader Died | F5 | двійник Nazi leaders; вирок Токійського трибуналу | ✅ JFehZI0jKfQ |
 | чт 17.12 02:00 | The ENTIRE History of the Battle of the Bulge | F1 | 16.12.1944 — початок (82 роки) | план |
 | чт 17.12 21:00 | How Every Major Nazi General Died | F5 | у ніші 3,3 млн (12,6x) | ⏳ дослідження |
 | пт 18.12 02:00 | What Happened to Joachim Peiper | F4 | Мальмеді 17.12.1944 | план |
