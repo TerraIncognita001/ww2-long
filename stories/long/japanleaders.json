@@ -162,6 +162,8 @@
   },
   "z_aslito": {
    "url": "https://archive.org/download/NPC-4451/NPC-4451.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
    "credit": "Aslito airfield, Saipan, 1944: Naval Photographic Center film 4451, US National Archives (public domain, via Internet Archive)"
   },
   "iwo": {
@@ -170,14 +172,20 @@
   },
   "flak": {
    "url": "https://archive.org/download/NPC-11755/NPC-11755.mov",
+   "mono": true,
+   "crop": "1200:675:40:20",
    "credit": "Kamikaze attacks off Okinawa, 1945: Naval Photographic Center film 11755, US National Archives (public domain, via Internet Archive)"
   },
   "hit": {
    "url": "https://archive.org/download/NPC-11705/NPC-11705.mov",
+   "mono": true,
+   "crop": "1200:675:40:20",
    "credit": "Kamikaze attacks, 1945: Naval Photographic Center film 11705, US National Archives (public domain, via Internet Archive)"
   },
   "fall": {
    "url": "https://archive.org/download/NPC-7818/NPC-7818.mov",
+   "mono": true,
+   "crop": "996:560:142:0",
    "credit": "Japanese aircraft shot down, 1944-45: Naval Photographic Center film 7818, US National Archives (public domain, via Internet Archive)"
   },
   "kam": {
@@ -192,10 +200,13 @@
   },
   "japan": {
    "url": "https://archive.org/download/NPC-4266/NPC-4266.mp4",
+   "mono": true,
+   "crop": "496:279:72:0",
    "credit": "Japan before the war: Naval Photographic Center film 4266, US National Archives (public domain, via Internet Archive)"
   },
   "tr_ruins": {
    "url": "https://archive.org/download/NPC-14671/NPC-14671.mp4",
+   "mono": true,
    "credit": "Tokyo, September 1945: Naval Photographic Center film 14671, US National Archives (public domain, via Internet Archive)"
   }
  },
