@@ -71,7 +71,7 @@ M_STAL = {"places": [{"label": "STALINGRAD", "lat": 48.71, "lon": 44.51, "side":
 M_END = {"places": [{"label": "LENSAHN", "lat": 54.22, "lon": 10.88, "side": "red"},
                     {"label": "BERLIN", "lat": 52.52, "lon": 13.4, "side": "red"},
                     {"label": "RUHR", "lat": 51.43, "lon": 7.0, "side": "red"},
-                    {"label": "BAD TÖLZ", "lat": 47.76, "lon": 11.56, "side": "blue"},
+                    {"label": "BAD TÖLZ", "lat": 47.76, "lon": 11.56, "side": "blue", "text": "left"},
                     {"label": "SAALFELDEN", "lat": 47.43, "lon": 12.85, "side": "blue"}], "routes": [], "pad": 1.2}
 
 
@@ -442,7 +442,7 @@ STORY = {
           "excerpt": "270-345 s of the newsreel's sound, loudness normalised"}},
  "pre": [{"dur": 2.8, "film": "ng_paulus", "from": 280, "to": 282.8, "stamp": ["11 FEBRUARY", "1946"], "sfx": "low_rumble"}],
  "tone": [ROMMEL, KLUGE, BECK, PAULUS, REICH, KREBS, BRAU, RUND, MANSTEIN, SCHOERNER, DIETL, TRESCKOW, FROMM, WITZ,
-          HOEPNER],
+          HOEPNER, MODEL],
  "whole": [LIST, LEEB],
  "trims": {},
  "thumb": {"file": ROMMEL},

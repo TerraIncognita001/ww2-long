@@ -207,7 +207,8 @@
   "Bundesarchiv Bild 146-1976-130-53, Henning v. Tresckow.jpg",
   "Bundesarchiv Bild 146-1969-168-07, Friedrich Fromm.jpg",
   "Bundesarchiv Bild 151-12-16, Volksgerichtshof, Erwin v. Witzleben.jpg",
-  "Bundesarchiv Bild 151-25-07, Berlin, Volksgerichtshof, Erich Hoepner.jpg"
+  "Bundesarchiv Bild 151-25-07, Berlin, Volksgerichtshof, Erich Hoepner.jpg",
+  "Walther Model on the front.jpg"
  ],
  "whole": [
   "Wilhelm List, defendant in the Hostages Trial.jpg",
@@ -1190,7 +1191,8 @@
         "label": "BAD TÖLZ",
         "lat": 47.76,
         "lon": 11.56,
-        "side": "blue"
+        "side": "blue",
+        "text": "left"
        },
        {
         "label": "SAALFELDEN",

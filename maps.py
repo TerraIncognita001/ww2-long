@@ -139,7 +139,7 @@ def frame(bm, xy, ps, routes, t, dur):
         d.ellipse((x - r, y - r, x + r, y + r), fill=SIDE.get(p.get("side"), RED) + (int(255 * a),),
                   outline=(255, 255, 255, int(255 * a)),
                   width=3 * k)
-        right = x < SIZE[0] * k * 0.7
+        right = {"right": True, "left": False}.get(p.get("text"), x < SIZE[0] * k * 0.7)   # place "text": "left" = label on the left (two near places)
         d.text((x + (22 if right else -22) * k, y - 4 * k), p["label"], font=f, anchor="lm" if right else "rm",
                fill=INK + (int(255 * a),), stroke_width=4 * k, stroke_fill=(245, 238, 220, int(220 * a)))
     ov = ov.reduce(k)
