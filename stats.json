@@ -979,6 +979,42 @@
    "title": "Germans in American Uniforms. One Baseball Question Could Get You Arrested.",
    "seconds": 14.1,
    "publish_at": "2026-12-17T05:00:00Z"
+  },
+  {
+   "id": "ECM4oCT610I",
+   "date": "2026-12-16",
+   "format": "long",
+   "title": "How Every Major Nazi General Died",
+   "topic": "1940 Field Marshal Ceremony",
+   "seconds": 598.9,
+   "words": 1401,
+   "tts": "edge",
+   "release": "2026-12-17T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-17T21:00:00Z",
+    "q": "Which general's fate surprised you most, and who do you think got off too lightly?"
+   }
+  },
+  {
+   "id": "XMJ8Be6uKb4",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "ECM4oCT610I",
+   "title": "Hitler Gave Rommel a Choice: a Trial or Poison",
+   "seconds": 10.6,
+   "publish_at": "2026-12-17T21:30:00Z"
+  },
+  {
+   "id": "CgforZWsATE",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "ECM4oCT610I",
+   "title": "Hitler Made Him a Field Marshal So He Would Kill Himself",
+   "seconds": 14.9,
+   "publish_at": "2026-12-18T00:00:00Z"
   }
  ],
  "metrics": {},
