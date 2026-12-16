@@ -694,11 +694,7 @@
    "words": 1409,
    "tts": "edge",
    "release": "2026-12-06T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-06T21:00:00Z",
-    "q": "Should Iva Toguri ever have been tried for treason, or was she the scapegoat for a name the GIs invented?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "WdEr56nLwM4",
@@ -730,11 +726,7 @@
    "words": 1520,
    "tts": "edge",
    "release": "2026-12-07T02:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-07T02:00:00Z",
-    "q": "Should Wernher von Braun be remembered for the Moon, or for the tunnels of the Mittelwerk?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "beWRcHE6e1Y",
@@ -766,11 +758,7 @@
    "words": 1444,
    "tts": "edge",
    "release": "2026-12-07T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-07T21:00:00Z",
-    "q": "Was the Doolittle Raid worth sixteen bombers and the revenge Japan took on China?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "791K0FsNF9I",
@@ -802,11 +790,7 @@
    "words": 1478,
    "tts": "edge",
    "release": "2026-12-08T02:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-08T02:00:00Z",
-    "q": "Was Patton's death just a tragic accident, or do you think there is more to the story?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "-xVkkmczatk",
@@ -838,11 +822,7 @@
    "words": 1456,
    "tts": "edge",
    "release": "2026-12-08T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-08T21:00:00Z",
-    "q": "Was daylight bombing worth what it cost the B-17 crews?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "-qgTsM7IKxw",
@@ -874,11 +854,7 @@
    "words": 1401,
    "tts": "edge",
    "release": "2026-12-09T02:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-09T02:00:00Z",
-    "q": "Which of these fates surprised you most, and who do you think escaped justice?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "PX4158eH5mM",
@@ -910,11 +886,7 @@
    "words": 1663,
    "tts": "edge",
    "release": "2026-12-09T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-09T21:00:00Z",
-    "q": "Was the Zero's lightness its greatest strength, or the flaw that doomed it?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "NUNqlag_u1g",
@@ -935,6 +907,42 @@
    "title": "A Bullet Hit This Zero Ace in the Head 560 Miles From Home",
    "seconds": 14.3,
    "publish_at": "2026-12-10T00:00:00Z"
+  },
+  {
+   "id": "JFehZI0jKfQ",
+   "date": "2026-12-16",
+   "format": "long",
+   "title": "How Every Major Japanese Leader Died",
+   "topic": "International Military Tribunal for the Far East",
+   "seconds": 642.3,
+   "words": 1417,
+   "tts": "edge",
+   "release": "2026-12-16T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-16T21:00:00Z",
+    "q": "Which of these fates surprised you most, and who do you think escaped justice?"
+   }
+  },
+  {
+   "id": "12CwKj0X6QQ",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "JFehZI0jKfQ",
+   "title": "Tojo Tried to Escape the Trial. The Bullet Missed.",
+   "seconds": 12.7,
+   "publish_at": "2026-12-16T21:30:00Z"
+  },
+  {
+   "id": "vMUAn0jVVAo",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "JFehZI0jKfQ",
+   "title": "He Signed Japan's Declaration of War. Then He Became Prime Minister.",
+   "seconds": 13.3,
+   "publish_at": "2026-12-17T00:00:00Z"
   }
  ],
  "metrics": {},
