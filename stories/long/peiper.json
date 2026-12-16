@@ -1,0 +1,1707 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Joachim Peiper",
+ "sources": [
+  "Joachim Peiper",
+  "Kampfgruppe Peiper"
+ ],
+ "title": "What Happened to Joachim Peiper, the SS Commander of Malmedy?",
+ "question": "Sentenced to hang in 1946, free in 1956: was the commutation of Peiper's sentence justice or politics?",
+ "summary": "The life and death of Joachim Peiper: Himmler's adjutant, the 'Blowtorch Battalion' at Kharkov, Boves, the Malmedy massacre of 17 December 1944, the trap at La Gleize, his capture under false papers, the Dachau trial and death sentence, his release in 1956, Porsche and Volkswagen, and the fire in Traves on 14 July 1976, told with US Army film of the Malmedy trial, captured German newsreels and the Stars and Stripes.",
+ "tags": [
+  "Joachim Peiper",
+  "Malmedy massacre",
+  "Kampfgruppe Peiper",
+  "Battle of the Bulge",
+  "Waffen-SS",
+  "war criminal",
+  "Dachau trial",
+  "what happened to",
+  "Himmler",
+  "Boves",
+  "Traves",
+  "WW2 history",
+  "WW2 documentary",
+  "world war 2",
+  "Nazi war criminals"
+ ],
+ "pronounce": {
+  "Peiper": "Pie-per",
+  "Joachim": "Yo-a-khim",
+  "Malmedy": "Mal-meh-dee",
+  "Himmler": "Him-ler",
+  "Heinrich": "Hine-rikh",
+  "Sigurd": "See-gurd",
+  "Hinrichsen": "Hin-rikh-sen",
+  "Poznań": "Poz-nan",
+  "Leibstandarte": "Libe-shtan-dar-te",
+  "Kharkov": "Kar-kov",
+  "Boves": "Bo-ves",
+  "Cuneo": "Koo-neh-o",
+  "Meuse": "Merz",
+  "Liège": "Lee-ezh",
+  "Huy": "Wee",
+  "Honsfeld": "Hons-felt",
+  "Baugnez": "Bo-nyay",
+  "Stavelot": "Stav-lo",
+  "Amblève": "Am-blev",
+  "Stoumont": "Stoo-mon",
+  "Gleize": "Glez",
+  "McCown": "Mac-Cown",
+  "Krämer": "Kray-mer",
+  "Rottach-Egern": "Rot-takh Ay-gern",
+  "Waffen-SS": "Vaf-fen S S",
+  "Schwäbisch Hall": "Shvay-bish Hal",
+  "Dachau": "Da-khow",
+  "Dietrich": "Dee-trikh",
+  "Guderian": "Goo-day-ree-an",
+  "Porsche": "Por-sha",
+  "Traves": "Trahv",
+  "Buschmann": "Boosh-man",
+  "L'Humanité": "Loo-ma-nee-tay",
+  "Ferry": "Fer-ry"
+ },
+ "films": {
+  "bg_enemy": {
+   "url": "https://archive.org/download/BPR-1155/BPR-1155%20MISC-1155%20The%20Enemy%20Strikes%201944.mp4",
+   "mono": true,
+   "credit": "'The Enemy Strikes' (1944/45, captured German film inside): War Department / Army Pictorial Service, NARA BPR-1155 (public domain, via Internet Archive)"
+  },
+  "bg_univ": {
+   "url": "https://archive.org/download/1945-01-11_German_Drive_Rolled_Back_By_Allies/1945-01-11_German_Drive_Rolled_Back_By_Allies.mp4",
+   "mono": true,
+   "credit": "Universal Newsreel, 11 January 1945, 'German Drive Rolled Back by Allies' (public domain, via Internet Archive)"
+  },
+  "bg_ansm": {
+   "url": "https://archive.org/download/TheArmy-NavyScreenMagazine55/01%20Bastogne.mp4",
+   "mono": true,
+   "crop": "600:450:0:0",
+   "credit": "Army-Navy Screen Magazine 55, 'Bastogne' (1945): US Army / NARA (public domain, via Internet Archive)"
+  },
+  "bg_white": {
+   "url": "https://archive.org/download/111-adc-3087/111-adc-3087.mp4",
+   "mono": true,
+   "credit": "White tanks and German prisoners in the Ardennes, January 1945: US Army Signal Corps / NARA 111-ADC-3087 (public domain, via Internet Archive)"
+  },
+  "tg_747": {
+   "url": "https://archive.org/download/1945-01-04-Die-Deutsche-Wochenschau-747/1945-01-04-DieDeutscheWochenschauNr.74711m54s720x544.mkv",
+   "mono": true,
+   "crop": "690:388:15:75",
+   "credit": "Die Deutsche Wochenschau 747 (January 1945) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "pt_bulge": {
+   "url": "https://archive.org/download/ARC-39153/ARC-39153.mov",
+   "mono": true,
+   "credit": "United News, December 1944, Battle of the Bulge and Bastogne: OWI / NARA 39153 (public domain, via Internet Archive)"
+  },
+  "pp_kharkov": {
+   "url": "https://archive.org/download/1943-03-24-Die-Deutsche-Wochenschau-655/1943-03-24-DieDeutscheWochenschauNr.65522m03s720x544.mkv",
+   "mono": true,
+   "crop": "690:388:15:75",
+   "credit": "Die Deutsche Wochenschau 655 (24 March 1943, Waffen-SS at Kharkov) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "pp_italy": {
+   "url": "https://archive.org/download/1943-09-22-Die-Deutsche-Wochenschau-681/1943-09-22-DieDeutscheWochenschauNr.68124m53s720x544.mkv",
+   "mono": true,
+   "crop": "690:388:15:75",
+   "credit": "Die Deutsche Wochenschau 681 (22 September 1943, German forces in northern Italy) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "pp_dock": {
+   "url": "https://archive.org/download/ADC-6087/ADC-6087.mov",
+   "mono": true,
+   "credit": "Malmedy War Crimes Trial, Dachau, 11 July 1946: US Army Signal Corps / NARA 19885, ADC-6087 (public domain, via Internet Archive)"
+  },
+  "pp_court": {
+   "url": "https://archive.org/download/ADC-5973/ADC-5973.mov",
+   "mono": true,
+   "credit": "Malmedy War Crimes Trial, Dachau, 18 May 1946: US Army Signal Corps / NARA 19771, ADC-5973 (public domain, via Internet Archive)"
+  },
+  "pp_open": {
+   "url": "https://archive.org/download/ADC-5967/ADC-5967.mov",
+   "mono": true,
+   "credit": "Malmedy War Crimes Trial, Dachau, 16 May 1946: US Army Signal Corps / NARA 19765, ADC-5967 (public domain, via Internet Archive)"
+  },
+  "ng_gen": {
+   "url": "https://archive.org/download/ARC-39091/ARC-39091.mp4",
+   "mono": true,
+   "credit": "United News, November 1945, '287 German Generals in U.S. Detention Camp': Office of War Information / NARA 39091 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "enemy": {
+   "file": "The Enemy Strikes Malmedy 1945.mp3",
+   "url": "https://archive.org/details/BPR-1155",
+   "speaker": "Narrator of the War Department film 'The Enemy Strikes'",
+   "date": "1945",
+   "credit": "'The Enemy Strikes' (1944/45): War Department / Army Pictorial Service, NARA BPR-1155 (public domain, via Internet Archive)",
+   "text": "Unarmed and defenseless American prisoners, comrades of these men, fell to the machine guns of our enemies.",
+   "excerpt": "320-345 s of the film's sound"
+  },
+  "pros": {
+   "file": "Malmedy Trial Prosecution 16 May 1946.mp3",
+   "url": "https://archive.org/details/ADC-5967",
+   "speaker": "The prosecution, Malmedy massacre trial",
+   "date": "16 MAY 1946",
+   "credit": "Malmedy War Crimes Trial, Dachau, 16 May 1946: US Army Signal Corps / NARA 19765, ADC-5967 (public domain, via Internet Archive)",
+   "text": "Each accused became a cogwheel in a monstrous slaughter machine.",
+   "excerpt": "30-60 s of the film's sound"
+  },
+  "everett": {
+   "file": "Malmedy Trial Everett 11 July 1946.mp3",
+   "url": "https://archive.org/details/ADC-6087",
+   "speaker": "Lt. Col. Willis M. Everett, chief defence counsel",
+   "date": "11 JULY 1946",
+   "credit": "Malmedy War Crimes Trial, Dachau, 11 July 1946, closing argument of the defence: US Army Signal Corps / NARA 19885, ADC-6087 (public domain, via Internet Archive)",
+   "text": "Does the Army of the United States generally conduct its affairs in this manner? You and I know the answer.",
+   "excerpt": "160-190 s of the film's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "bg_enemy",
+   "from": 195,
+   "to": 197.8,
+   "stamp": [
+    "17 DECEMBER",
+    "1944"
+   ],
+   "sfx": "explosion_far"
+  }
+ ],
+ "tone": [
+  "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+  "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+  "Bundesarchiv Bild 183-J27366, Sepp Dietrich.jpg",
+  "Heinz Guderian portrait.jpg"
+ ],
+ "whole": [
+  "Bundesarchiv Bild 183-J15480, Mailand, Besetzung durch SS- Leibstandarte \"Adolf Hitler\".jpg"
+ ],
+ "trims": {
+  "Bundesarchiv Bild 101III-Mayr-035-08, Griechenland, Heinrich Himmler, Jochen Peiper.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ],
+  "Bundesarchiv Bild 101III-Mayr-035-09, Griechenland, Heinrich Himmler, Jochen Peiper.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ],
+  "Bundesarchiv Bild 101III-Weill-059-18, Metz, Heinrich Himmler auf Panzer.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ],
+  "Bundesarchiv Bild 101III-Mayr-035-05, Griechenland, Offiziere der Waffen-SS.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ],
+  "Bundesarchiv Bild 101III-Weill-058-24, Metz, Heinrich Himmler mit Offizieren.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ],
+  "Bundesarchiv Bild 101III-Weill-062-18, Luxemburg, Himmler mit Offizieren der Waffen-SS.jpg": [
+   0.0,
+   0.0,
+   0.0,
+   0.05
+  ],
+  "German War Crimes Trials. Nuernberg & Dachau - NARA - 292604.jpg": [
+   0.0,
+   0.03,
+   0.0,
+   0.03
+  ]
+ },
+ "thumb": {
+  "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+  "file2": "Joachim Peiper's mugshot.jpg",
+  "grade": "tone",
+  "grade2": "mono",
+  "x": 0.5,
+  "y": 0.7,
+  "x2": 0.5,
+  "y2": 0.3,
+  "plates": "1944|1945",
+  "words": "SENTENCED TO HANG",
+  "words_pos": "bottom",
+  "text": [
+   "JOACHIM PEIPER",
+   "SENTENCED TO HANG"
+  ],
+  "key": [
+   "HANG"
+  ],
+  "note": "sentenced to hang, free ten years later",
+  "variants": [
+   {
+    "layout": "nickname",
+    "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+    "grade": "tone",
+    "x": 0.5,
+    "y": 0.6,
+    "sub": "SENTENCED TO",
+    "key": "HANG",
+    "words": "JOACHIM PEIPER · 1946"
+   },
+   {
+    "layout": "split",
+    "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+    "file2": "Joachim Peiper, while standing before American judges.jpg",
+    "grade": "tone",
+    "grade2": "mono",
+    "x": 0.5,
+    "y": 0.65,
+    "x2": 0.5,
+    "y2": 0.4,
+    "plates": "SS COMMANDER|ON TRIAL",
+    "words": "WHAT HAPPENED?",
+    "key": "",
+    "sub": "",
+    "words_pos": "bottom"
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "peiper_hang",
+   "chapter": 7,
+   "sentences": [
+    "An American tribunal sentences the SS commander of Malmedy to hang.",
+    "Then a former Nazi general lobbies for him.",
+    "Ten years later, the man sentenced to death walks out: on parole."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pp_dock",
+     "from": 216,
+     "to": 220
+    },
+    {
+     "s": 2,
+     "file": "Heinz Guderian portrait.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 3,
+     "film": "pp_court",
+     "from": 270,
+     "to": 273.5
+    }
+   ],
+   "top": "SENTENCED|TO HANG",
+   "key": [
+    "HANG"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "1956",
+    "line": "THE YEAR HE WALKED FREE. HOW?"
+   },
+   "end": "HOW DID HE GET OUT?",
+   "name": "Sentenced to Hang for Malmedy, Free Ten Years Later"
+  },
+  {
+   "id": "peiper_fire",
+   "chapter": 10,
+   "sentences": [
+    "In 1976, an old SS commander lives in a French village.",
+    "Then flyers tell his neighbours who he is.",
+    "On Bastille Day, his house burns, and inside lies a man: holding a pistol."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Joachim Peiper's mugshot.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "film": "pp_court",
+     "from": 12,
+     "to": 15.5
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "top": "SS COMMANDER|IN FRANCE",
+   "key": [
+    "FRANCE"
+   ],
+   "cta": {
+    "kind": "question"
+   },
+   "end": "WHO WAS FOUND INSIDE?",
+   "name": "The SS Commander Who Hid in a French Village"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 17 December 1944, near the Belgian town of Malmedy, an SS battle group captures a convoy of American soldiers.",
+    "In the days that follow, the battle group will be blamed for the deaths of 362 prisoners of war and 111 civilians.",
+    "Its commander is Joachim Peiper, a twenty-nine-year-old SS officer, once Heinrich Himmler's favourite adjutant.",
+    "An American tribunal sentences him to hang, yet in 1976 he dies in a burning house in France. How?",
+    "And it all begins at a Nazi party rally, where Himmler first notices him."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "bg_enemy",
+     "from": 215,
+     "to": 218,
+     "stamp": [
+      "MALMEDY"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "bg_enemy",
+     "from": 250,
+     "to": 253
+    },
+    {
+     "s": 2,
+     "film": "bg_enemy",
+     "from": 290,
+     "to": 293.5,
+     "note": "362 PRISONERS"
+    },
+    {
+     "s": 2,
+     "film": "tg_747",
+     "from": 296,
+     "to": 299
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+     "reveal": [
+      0.72,
+      0.26
+     ],
+     "name": "JOACHIM PEIPER",
+     "role": "SS-OBERSTURMBANNFÜHRER"
+    },
+    {
+     "s": 4,
+     "file": "Joachim Peiper, while standing before American judges.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "film": "pp_dock",
+     "from": 30,
+     "to": 33
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 101III-Mayr-035-08, Griechenland, Heinrich Himmler, Jochen Peiper.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "enemy",
+      "from": 8.8,
+      "to": 16.1
+     },
+     "source": "'THE ENEMY STRIKES' · WAR DEPARTMENT FILM, 1945",
+     "shots": [
+      {
+       "dur": 3.6,
+       "film": "bg_enemy",
+       "from": 305,
+       "to": 308.6,
+       "source": "'THE ENEMY STRIKES' · WAR DEPARTMENT FILM, 1945"
+      },
+      {
+       "dur": 3.7,
+       "film": "tg_747",
+       "from": 344,
+       "to": 347.7,
+       "source": "'THE ENEMY STRIKES' · WAR DEPARTMENT FILM, 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Himmler's Favourite",
+   "mode": "people",
+   "stamp": [
+    "NUREMBERG",
+    "1934"
+   ],
+   "sentences": [
+    "But in 1934, at the Nuremberg Rally, a young SS man is promoted, and catches the eye of Heinrich Himmler.",
+    "Joachim Peiper was born in Berlin in 1915, the son of a former army officer.",
+    "He volunteered for the SS in October 1933.",
+    "To Himmler, the handsome and self-confident young man personifies the master race.",
+    "The military psychologists are less impressed.",
+    "They warn that he may become a difficult subordinate, or an arrogant superior.",
+    "In June 1938, Peiper becomes one of Himmler's adjutants.",
+    "A year later, he marries Sigurd Hinrichsen in an SS ceremony, with Himmler as the guest of honour.",
+    "When Germany invades Poland, Peiper travels in Himmler's personal train.",
+    "In December 1939, near Poznań, he watches the patients of a psychiatric hospital being killed with poison gas.",
+    "After the war, he describes it to his interrogators without emotion."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "HEINRICH HIMMLER",
+     "role": "REICHSFÜHRER-SS"
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 101III-Mayr-035-05, Griechenland, Offiziere der Waffen-SS.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 101III-Weill-059-18, Metz, Heinrich Himmler auf Panzer.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 101III-Mayr-035-09, Griechenland, Heinrich Himmler, Jochen Peiper.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 183-L15327, Spanien, Heinrich Himmler bei Franco.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "film": "bg_enemy",
+     "from": 180,
+     "to": 183.5
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 101III-Mayr-035-08, Griechenland, Heinrich Himmler, Jochen Peiper.jpg",
+     "zoom": 1.0,
+     "label": "GREECE · 1941"
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 183-L15327, Spanien, Heinrich Himmler bei Franco.jpg",
+     "zoom": 1.0,
+     "label": "SPAIN · OCTOBER 1940"
+    },
+    {
+     "s": 9,
+     "film": "tg_747",
+     "from": 664,
+     "to": 668
+    },
+    {
+     "s": 10,
+     "map": {
+      "places": [
+       {
+        "label": "BERLIN",
+        "lat": 52.52,
+        "lon": 13.4,
+        "side": "red"
+       },
+       {
+        "label": "POZNAŃ",
+        "lat": 52.41,
+        "lon": 16.93,
+        "side": "red"
+       },
+       {
+        "label": "KHARKOV",
+        "lat": 49.99,
+        "lon": 36.23,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "red",
+        0.2
+       ]
+      ],
+      "pad": 2.5
+     }
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv Bild 101III-Weill-058-24, Metz, Heinrich Himmler mit Offizieren.jpg",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "title": "The Blowtorch Battalion",
+   "mode": "action",
+   "stamp": [
+    "KHARKOV",
+    "1943"
+   ],
+   "sentences": [
+    "But in the summer of 1941, his job is darker still.",
+    "Peiper delivers to Himmler the daily reports of the killing squads in the occupied Soviet Union.",
+    "In October 1941, he joins the Leibstandarte, Hitler's own SS division, on the Eastern Front.",
+    "His attacks win ground, but they cost many tanks and many men.",
+    "In February 1943, near Kharkov, his battalion rescues an encircled German infantry division.",
+    "It also earns a nickname: the Blowtorch Battalion.",
+    "Reportedly, the name comes from the burning of two Soviet villages, and the killing of their people.",
+    "Ukrainian sources say that 872 men, women and children are killed there by troops of his division.",
+    "On 9 March 1943, Peiper receives the Knight's Cross.",
+    "That month, he writes in a letter: Our reputation precedes us as a wave of terror."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pp_kharkov",
+     "from": 964,
+     "to": 967.5
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 101III-Zschaeckel-198-19, Russland, bei Charkow, Heinrich Himmler.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "film": "pp_kharkov",
+     "from": 972,
+     "to": 976
+    },
+    {
+     "s": 4,
+     "film": "pp_kharkov",
+     "from": 1024,
+     "to": 1028
+    },
+    {
+     "s": 4,
+     "film": "pp_kharkov",
+     "from": 1032,
+     "to": 1035
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 183-J22454, Charkow, Schützenpanzerwagen der SS.jpg",
+     "zoom": 1.1,
+     "label": "KHARKOV · MARCH 1943"
+    },
+    {
+     "s": 6,
+     "film": "pp_kharkov",
+     "from": 1088,
+     "to": 1092
+    },
+    {
+     "s": 7,
+     "film": "pp_kharkov",
+     "from": 1180,
+     "to": 1183.5
+    },
+    {
+     "s": 8,
+     "film": "pp_kharkov",
+     "from": 1072,
+     "to": 1075.5,
+     "note": "872 PEOPLE"
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 101III-Ludwig-008-35A, Russland, bei Charkow, Soldaten der Waffen-SS.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 101III-Zschaeckel-189-13, Russland, Charkow, Waffen-SS mit Panzer IV.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "quote": {
+      "text": "Heartfelt congratulations for the Knight's Cross, my dear Jochen! I am proud of you!",
+      "name": "HEINRICH HIMMLER",
+      "role": "LIVE RADIO BROADCAST, MARCH 1943"
+     },
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "pp_kharkov",
+       "from": 1052,
+       "to": 1055.5
+      },
+      {
+       "dur": 3.5,
+       "film": "pp_kharkov",
+       "from": 1060,
+       "to": 1063.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Boves",
+   "mode": "action",
+   "stamp": [
+    "BOVES",
+    "1943"
+   ],
+   "sentences": [
+    "But in September 1943, Italy signs an armistice with the Allies, and German forces occupy the north of the country.",
+    "Peiper's battle group is stationed at Cuneo, near the village of Boves.",
+    "On 19 September, Italian partisans capture two of his soldiers.",
+    "Peiper threatens to destroy the village unless they are released.",
+    "The parish priest negotiates, and the prisoners come back.",
+    "Even so, his battle group kills 24 men of Boves, and the village burns.",
+    "Their report calls it a fight against bandits and partisans.",
+    "In November, in Ukraine, Peiper takes command of the 1st SS Panzer Regiment.",
+    "After a month of his attacks, it has only twelve working tanks.",
+    "He is relieved of combat duty, yet in January 1944, Hitler presents him with the Oak Leaves."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pp_italy",
+     "from": 800,
+     "to": 804
+    },
+    {
+     "s": 1,
+     "film": "pp_italy",
+     "from": 808,
+     "to": 811
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "CUNEO",
+        "lat": 44.39,
+        "lon": 7.55,
+        "side": "red"
+       },
+       {
+        "label": "BOVES",
+        "lat": 44.33,
+        "lon": 7.55,
+        "side": "blue",
+        "text": "left"
+       },
+       {
+        "label": "TURIN",
+        "lat": 45.07,
+        "lon": 7.69,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 0.5
+     }
+    },
+    {
+     "s": 3,
+     "film": "pp_italy",
+     "from": 836,
+     "to": 839.5
+    },
+    {
+     "s": 4,
+     "film": "pp_italy",
+     "from": 888,
+     "to": 891.5
+    },
+    {
+     "s": 5,
+     "film": "pp_italy",
+     "from": 860,
+     "to": 864
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 183-J15480, Mailand, Besetzung durch SS- Leibstandarte \"Adolf Hitler\".jpg",
+     "zoom": 1.0,
+     "label": "ITALY · SEPTEMBER 1943"
+    },
+    {
+     "s": 7,
+     "film": "pp_italy",
+     "from": 896,
+     "to": 899.5
+    },
+    {
+     "s": 8,
+     "film": "pp_kharkov",
+     "from": 1028,
+     "to": 1031.5
+    },
+    {
+     "s": 9,
+     "film": "pp_kharkov",
+     "from": 1084,
+     "to": 1087.5,
+     "note": "12 TANKS"
+    },
+    {
+     "s": 10,
+     "film": "pp_kharkov",
+     "from": 1068,
+     "to": 1071.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "pp_italy",
+       "from": 812,
+       "to": 815.5
+      },
+      {
+       "dur": 3.5,
+       "film": "pp_italy",
+       "from": 816,
+       "to": 819.5,
+       "sfx": "low_rumble"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Road to the Meuse",
+   "mode": "action",
+   "stamp": [
+    "ARDENNES"
+   ],
+   "sentences": [
+    "But in June 1944, the Allies invade France, and Peiper's war in the West goes badly.",
+    "After the fighting around Caen, he suffers a nervous breakdown and is relieved of command.",
+    "In October, he is back, and in December Hitler gambles on one last offensive in the Ardennes.",
+    "Peiper commands the best-equipped battle group, with seventy-ton Tiger II tanks.",
+    "His goal is the bridges on the Meuse river, between Liège and Huy.",
+    "His column is about twenty-five kilometres long, on narrow roads.",
+    "Peiper complains that the roads are suitable for bicycles, not for tanks.",
+    "His chief of staff tells him: Just make it to the Meuse, even if you have only one tank left.",
+    "On 17 December, he captures Honsfeld, and its American fuel.",
+    "At the Baugnez crossroads near Malmedy, his men overrun a convoy of about thirty American vehicles.",
+    "The prisoners are ordered to stand in a meadow, and the Germans open fire with machine guns.",
+    "Eighty-four soldiers are killed.",
+    "Survivors reach the American lines that day, and their story spreads rapidly along the front."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "bg_enemy",
+     "from": 520,
+     "to": 523.5
+    },
+    {
+     "s": 2,
+     "film": "tg_747",
+     "from": 576,
+     "to": 579.5
+    },
+    {
+     "s": 3,
+     "film": "bg_enemy",
+     "from": 200,
+     "to": 203.5
+    },
+    {
+     "s": 4,
+     "file": "King tiger wessell stavelot.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "map": {
+      "places": [
+       {
+        "label": "HONSFELD",
+        "lat": 50.39,
+        "lon": 6.28,
+        "side": "red"
+       },
+       {
+        "label": "BAUGNEZ",
+        "lat": 50.41,
+        "lon": 6.07,
+        "side": "red"
+       },
+       {
+        "label": "STAVELOT",
+        "lat": 50.39,
+        "lon": 5.93,
+        "side": "red"
+       },
+       {
+        "label": "LA GLEIZE",
+        "lat": 50.41,
+        "lon": 5.84,
+        "side": "red",
+        "text": "left"
+       },
+       {
+        "label": "LIÈGE",
+        "lat": 50.63,
+        "lon": 5.57,
+        "side": "blue"
+       },
+       {
+        "label": "HUY",
+        "lat": 50.52,
+        "lon": 5.24,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "red",
+        0.1
+       ],
+       [
+        2,
+        3,
+        "red",
+        0.1
+       ]
+      ],
+      "pad": 0.25
+     }
+    },
+    {
+     "s": 6,
+     "film": "bg_enemy",
+     "from": 235,
+     "to": 238.5
+    },
+    {
+     "s": 7,
+     "film": "bg_enemy",
+     "from": 265,
+     "to": 268.5
+    },
+    {
+     "s": 8,
+     "film": "tg_747",
+     "from": 312,
+     "to": 315.5
+    },
+    {
+     "s": 9,
+     "file": "Fuel dump near Stavelot.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 9,
+     "file": "1st SS Panzer Division Honsfield.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 10,
+     "film": "bg_enemy",
+     "from": 280,
+     "to": 283.5
+    },
+    {
+     "s": 11,
+     "film": "pt_bulge",
+     "from": 320,
+     "to": 324
+    },
+    {
+     "s": 12,
+     "film": "tg_747",
+     "from": 368,
+     "to": 371.5
+    },
+    {
+     "s": 13,
+     "film": "pt_bulge",
+     "from": 326,
+     "to": 328.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 12,
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "pt_bulge",
+       "from": 312,
+       "to": 315.5
+      },
+      {
+       "dur": 3.5,
+       "film": "pt_bulge",
+       "from": 316,
+       "to": 319.5,
+       "sfx": "low_rumble"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trapped at La Gleize",
+   "mode": "action",
+   "stamp": [
+    "LA GLEIZE"
+   ],
+   "sentences": [
+    "But at Stavelot, Peiper pauses for the night, and the Americans use the time.",
+    "They blow up the bridges ahead of him.",
+    "His battle group is trapped in the deep valley of the Amblève river.",
+    "The weather improves, and Allied aircraft destroy or damage many of his vehicles.",
+    "On 19 December, he takes Stoumont after heavy fighting.",
+    "But the Americans cut his only supply road, at Stavelot.",
+    "Without fuel or ammunition, he falls back to La Gleize.",
+    "On 21 December, his men capture an American battalion commander, Lieutenant Colonel Hal McCown.",
+    "On 24 December, Peiper abandons his vehicles and escapes on foot, with McCown as a hostage.",
+    "According to Peiper, 717 men return out of 3,000.",
+    "Yet in the recommendation for his next award, the killings at Baugnez are described in glowing terms.",
+    "In January 1945, the Swords are added to his Knight's Cross."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "bg_enemy",
+     "from": 305,
+     "to": 308.5
+    },
+    {
+     "s": 2,
+     "film": "bg_univ",
+     "from": 102,
+     "to": 105.5
+    },
+    {
+     "s": 3,
+     "film": "bg_enemy",
+     "from": 320,
+     "to": 323.5
+    },
+    {
+     "s": 4,
+     "film": "bg_ansm",
+     "from": 360,
+     "to": 363.5
+    },
+    {
+     "s": 4,
+     "film": "bg_univ",
+     "from": 140.5,
+     "to": 143.5
+    },
+    {
+     "s": 5,
+     "file": "M7 105-MM. SP HOWITZER OF THE 30TH DIVISION IN ACTION near la Gleize.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "bg_white",
+     "from": 80,
+     "to": 83.5
+    },
+    {
+     "s": 7,
+     "film": "bg_enemy",
+     "from": 375,
+     "to": 378.5
+    },
+    {
+     "s": 8,
+     "film": "bg_univ",
+     "from": 174,
+     "to": 177.5
+    },
+    {
+     "s": 9,
+     "film": "bg_white",
+     "from": 50,
+     "to": 53.5
+    },
+    {
+     "s": 10,
+     "film": "bg_enemy",
+     "from": 410,
+     "to": 413.5,
+     "note": "717 OF 3,000"
+    },
+    {
+     "s": 11,
+     "film": "tg_747",
+     "from": 480,
+     "to": 483.5
+    },
+    {
+     "s": 12,
+     "film": "tg_747",
+     "from": 704,
+     "to": 707.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "pics/stars_and_stripes_1944-12-20.jpg",
+       "focus": [
+        0.41,
+        0.165,
+        0.91,
+        0.225
+       ],
+       "trim": [
+        0.0,
+        0.0,
+        0.0,
+        0.45
+       ],
+       "sfx": "typewriter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Checkpoint",
+   "mode": "people",
+   "stamp": [
+    "22 MAY",
+    "1945"
+   ],
+   "sentences": [
+    "But in May 1945, the war is lost, and Peiper refuses the order to surrender with his men.",
+    "He leaves his unit, crosses the Austrian border in secret, and walks for days toward the Bavarian Alps.",
+    "On 22 May, he walks into an American checkpoint at Rottach-Egern.",
+    "He wears no rank and no SS badges, and he shows false papers.",
+    "He claims to be a low-ranking soldier of the army.",
+    "But the Americans find out who he is.",
+    "Among four million prisoners of war, he heads the list of men the US Army is looking for.",
+    "On 21 August 1945, he is identified as the suspected author of the Malmedy massacre.",
+    "Under interrogation, he says the Americans should have taken the Waffen-SS into their army, to fight the Russians.",
+    "In December 1945, he is moved to the prison at Schwäbisch Hall."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ng_gen",
+     "from": 284,
+     "to": 287.5
+    },
+    {
+     "s": 2,
+     "map": {
+      "places": [
+       {
+        "label": "ROTTACH-EGERN",
+        "lat": 47.69,
+        "lon": 11.77,
+        "side": "red"
+       },
+       {
+        "label": "DACHAU",
+        "lat": 48.26,
+        "lon": 11.43,
+        "side": "blue"
+       },
+       {
+        "label": "LANDSBERG",
+        "lat": 48.05,
+        "lon": 10.87,
+        "side": "blue",
+        "text": "left"
+       }
+      ],
+      "routes": [],
+      "pad": 0.5
+     }
+    },
+    {
+     "s": 3,
+     "film": "ng_gen",
+     "from": 298,
+     "to": 301.5
+    },
+    {
+     "s": 4,
+     "file": "Joachim Peiper's mugshot.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 5,
+     "film": "ng_gen",
+     "from": 306,
+     "to": 309.5
+    },
+    {
+     "s": 6,
+     "film": "ng_gen",
+     "from": 317,
+     "to": 320.5
+    },
+    {
+     "s": 7,
+     "film": "ng_gen",
+     "from": 331,
+     "to": 335,
+     "note": "4,000,000 PRISONERS"
+    },
+    {
+     "s": 8,
+     "file": "Malmedy 2 Joachim Peiper.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 9,
+     "film": "ng_gen",
+     "from": 336,
+     "to": 339.5
+    },
+    {
+     "s": 10,
+     "file": "Malmedy 1 court.jpg",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "title": "Dachau",
+   "mode": "people",
+   "stamp": [
+    "DACHAU",
+    "1946"
+   ],
+   "sentences": [
+    "But on 16 May 1946, at the former Dachau concentration camp, 74 defendants go on trial for Malmedy.",
+    "Among them are Peiper and his old commander, Sepp Dietrich.",
+    "The defence lawyer, Lieutenant Colonel Willis Everett, tries to show that their sworn statements were forced out of them.",
+    "Hal McCown, Peiper's former hostage, testifies that he saw no mistreatment of American prisoners.",
+    "But two witnesses say they heard Peiper order the killing of prisoners.",
+    "Peiper says their testimony was coerced.",
+    "On 16 July 1946, the tribunal sentences him to be hanged.",
+    "In 1948, General Lucius Clay confirms only twelve of the death sentences, and Peiper's is one of them.",
+    "Then a campaign for his release begins.",
+    "Heinz Guderian even plans to cable President Truman.",
+    "In 1951, the death sentence is commuted to life in prison, and in 1954 to thirty-five years.",
+    "On 22 December 1956, he is released on parole.",
+    "When two American soldiers tell him that he is free, he stares at them in silence."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pp_dock",
+     "from": 12,
+     "to": 16
+    },
+    {
+     "s": 1,
+     "file": "Tribunal militaire de Dachau.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-J27366, Sepp Dietrich.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "SEPP DIETRICH",
+     "role": "COMMANDER, 6TH SS PANZER ARMY"
+    },
+    {
+     "s": 3,
+     "file": "Malmedyprocessen.jpg",
+     "zoom": 1.2,
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "s": 4,
+     "film": "pp_court",
+     "from": 258,
+     "to": 262
+    },
+    {
+     "s": 5,
+     "file": "Malmedy 4 Joachim Peiper und Ellis.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "file": "Malmedy 5 Joachim Peiper.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 7,
+     "film": "pp_dock",
+     "from": 216,
+     "to": 220
+    },
+    {
+     "s": 8,
+     "file": "General Herbert, General Clay, and General Ganeval - USACE-p15141coll5-419.jpeg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 9,
+     "film": "pp_court",
+     "from": 270,
+     "to": 273.5
+    },
+    {
+     "s": 10,
+     "file": "Heinz Guderian portrait.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "HEINZ GUDERIAN",
+     "role": "FORMER GENERAL"
+    },
+    {
+     "s": 11,
+     "file": "Malmedy 3 Joachim Peiper.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 12,
+     "file": "Landsberg Prison (west side).jpg",
+     "zoom": 1.1,
+     "label": "LANDSBERG PRISON"
+    },
+    {
+     "s": 13,
+     "file": "Malmedy 2 Joachim Peiper.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.35
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "pros",
+      "from": 16.0,
+      "to": 23.1
+     },
+     "source": "PROSECUTION · MALMEDY TRIAL, DACHAU, 16 MAY 1946",
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "pp_open",
+       "from": 46.0,
+       "to": 49.5,
+       "source": "PROSECUTION · MALMEDY TRIAL, DACHAU, 16 MAY 1946"
+      },
+      {
+       "dur": 3.6,
+       "film": "pp_open",
+       "from": 49.5,
+       "to": 53.1,
+       "source": "PROSECUTION · MALMEDY TRIAL, DACHAU, 16 MAY 1946"
+      }
+     ]
+    },
+    {
+     "after": 3,
+     "audio": {
+      "src": "everett",
+      "from": 9.8,
+      "to": 19.4
+     },
+     "source": "LT. COL. WILLIS M. EVERETT, DEFENCE · DACHAU, 11 JULY 1946",
+     "shots": [
+      {
+       "dur": 4.8,
+       "film": "pp_dock",
+       "from": 169.8,
+       "to": 174.60000000000002,
+       "source": "LT. COL. WILLIS M. EVERETT, DEFENCE · DACHAU, 11 JULY 1946"
+      },
+      {
+       "dur": 4.8,
+       "film": "pp_dock",
+       "from": 174.6,
+       "to": 179.4,
+       "source": "LT. COL. WILLIS M. EVERETT, DEFENCE · DACHAU, 11 JULY 1946"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Porsche",
+   "mode": "people",
+   "stamp": [
+    "STUTTGART",
+    "1957"
+   ],
+   "sentences": [
+    "But in January 1957, a former officer of the SS security service helps him get a job at Porsche, in Stuttgart.",
+    "Italian trade union workers complain: they remember Boves.",
+    "Ferry Porsche himself steps in to promote him into management.",
+    "But the unions refuse to work with him, and the company dismisses him.",
+    "Peiper sues, and the court orders Porsche to compensate him.",
+    "His friends of the old Waffen-SS find him a new job, training car salesmen for Volkswagen.",
+    "In private, he works to rehabilitate the Waffen-SS.",
+    "In 1964, the village of Boves raises a monument to the victims of the massacre.",
+    "West German prosecutors accuse Peiper of the killings.",
+    "In 1968, a court in Stuttgart finds no evidence that he ordered them himself."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "TRAVES",
+        "lat": 47.61,
+        "lon": 5.96,
+        "side": "red"
+       },
+       {
+        "label": "STUTTGART",
+        "lat": 48.78,
+        "lon": 9.18,
+        "side": "blue"
+       },
+       {
+        "label": "PARIS",
+        "lat": 48.86,
+        "lon": 2.35,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 1.0
+     }
+    },
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 101III-Weill-062-18, Luxemburg, Himmler mit Offizieren der Waffen-SS.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "film": "pp_italy",
+     "from": 860,
+     "to": 863.5
+    },
+    {
+     "s": 3,
+     "file": "German War Crimes Trials. Nuernberg & Dachau - NARA - 292604.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "file": "Wolfsburg VW-Werk 1957.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 5,
+     "film": "pp_court",
+     "from": 135,
+     "to": 138.5
+    },
+    {
+     "s": 6,
+     "file": "Wolfsburg VW-Werk 1957.jpg",
+     "zoom": 1.4,
+     "x": 0.6,
+     "y": 0.5
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 101III-Mayr-035-09, Griechenland, Heinrich Himmler, Jochen Peiper.jpg",
+     "zoom": 1.4,
+     "x": 0.6,
+     "y": 0.4
+    },
+    {
+     "s": 8,
+     "film": "pp_italy",
+     "from": 864,
+     "to": 867.5
+    },
+    {
+     "s": 9,
+     "film": "pp_court",
+     "from": 150,
+     "to": 153.5
+    },
+    {
+     "s": 10,
+     "file": "Malmedyprocessen.jpg",
+     "zoom": 1.0
+    }
+   ]
+  },
+  {
+   "title": "Traves",
+   "mode": "people",
+   "stamp": [
+    "TRAVES",
+    "1972"
+   ],
+   "sentences": [
+    "But in 1972, Peiper and his wife move to Traves, a village in eastern France, where he owns a house.",
+    "He translates military history books, under a false name: Rainer Buschmann.",
+    "Yet he and his wife live there under their real name.",
+    "In 1974, a former member of the French Resistance recognises him.",
+    "On 21 June 1976, flyers in the village tell his neighbours that he is a Nazi war criminal.",
+    "The next day, the communist newspaper L'Humanité confirms that he lives there.",
+    "Peiper readily gives interviews to journalists.",
+    "He says he has paid for Malmedy with twelve years in prison.",
+    "He also says: In 1940, French people weren't brave, that's why I'm here.",
+    "His words anger the press, and the people of the village."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Malmedy 5 Joachim Peiper.jpg",
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.4
+    },
+    {
+     "s": 2,
+     "file": "Malmedy 3 Joachim Peiper.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 101III-Weill-062-18, Luxemburg, Himmler mit Offizieren der Waffen-SS.jpg",
+     "zoom": 1.5,
+     "x": 0.6,
+     "y": 0.4
+    },
+    {
+     "s": 4,
+     "film": "pp_court",
+     "from": 12,
+     "to": 15.5
+    },
+    {
+     "s": 5,
+     "file": "Malmedy 4 Joachim Peiper und Ellis.jpg",
+     "zoom": 1.4,
+     "x": 0.4,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "film": "pp_dock",
+     "from": 222,
+     "to": 225.5
+    },
+    {
+     "s": 7,
+     "film": "pp_court",
+     "from": 168,
+     "to": 171.5
+    },
+    {
+     "s": 8,
+     "film": "pp_dock",
+     "from": 90,
+     "to": 93.5,
+     "note": "12 YEARS"
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 101III-Mayr-035-05, Griechenland, Offiziere der Waffen-SS.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.4
+    },
+    {
+     "s": 10,
+     "film": "pp_court",
+     "from": 276,
+     "to": 279.5
+    }
+   ]
+  },
+  {
+   "title": "Bastille Day",
+   "mode": "people",
+   "stamp": [
+    "14 JULY",
+    "1976"
+   ],
+   "sentences": [
+    "But on Bastille Day, 14 July 1976, his house in Traves is attacked and set on fire.",
+    "When the fire is out, firefighters find the remains of a man holding a pistol and a rifle.",
+    "He has died from smoke inhalation.",
+    "A group calling itself The Avengers claims the attack.",
+    "Because of the destruction, some French police officials doubt that the man is Peiper.",
+    "Today, some admirers of the Waffen-SS still idolise him as a war hero.",
+    "In 2019, the US Department of Defense posts his photograph in a tribute to the Battle of the Bulge.",
+    "After a backlash on social media, it apologises and deletes it.",
+    "At Dachau, the tribunal found Joachim Peiper responsible for Malmedy."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "map": {
+      "places": [
+       {
+        "label": "TRAVES",
+        "lat": 47.61,
+        "lon": 5.96,
+        "side": "red"
+       },
+       {
+        "label": "STUTTGART",
+        "lat": 48.78,
+        "lon": 9.18,
+        "side": "blue"
+       },
+       {
+        "label": "PARIS",
+        "lat": 48.86,
+        "lon": 2.35,
+        "side": "blue"
+       }
+      ],
+      "routes": [],
+      "pad": 1.0
+     }
+    },
+    {
+     "s": 1,
+     "file": "Joachim Peiper's mugshot.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "film": "pp_dock",
+     "from": 150,
+     "to": 153.5
+    },
+    {
+     "s": 3,
+     "file": "Joachim Peiper, while standing before American judges.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 4,
+     "film": "pp_court",
+     "from": 264,
+     "to": 267.5
+    },
+    {
+     "s": 5,
+     "file": "Malmedy 1 court.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "film": "bg_enemy",
+     "from": 290,
+     "to": 293.5
+    },
+    {
+     "s": 7,
+     "file": "King tiger wessell stavelot.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 8,
+     "film": "bg_enemy",
+     "from": 545,
+     "to": 548.5
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 183-R65485, Joachim Peiper.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ]
+  }
+ ]
+}
