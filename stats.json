@@ -1015,6 +1015,42 @@
    "title": "Hitler Made Him a Field Marshal So He Would Kill Himself",
    "seconds": 14.9,
    "publish_at": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "SMnf5XiAhRQ",
+   "date": "2026-12-16",
+   "format": "long",
+   "title": "What Happened to Joachim Peiper, the SS Commander of Malmedy?",
+   "topic": "Joachim Peiper",
+   "seconds": 650.6,
+   "words": 1481,
+   "tts": "edge",
+   "release": "2026-12-18T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-18T02:00:00Z",
+    "q": "Sentenced to hang in 1946, free in 1956: was the commutation of Peiper's sentence justice or politics?"
+   }
+  },
+  {
+   "id": "48bb7FYTc0c",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "SMnf5XiAhRQ",
+   "title": "Sentenced to Hang for Malmedy, Free Ten Years Later",
+   "seconds": 13.7,
+   "publish_at": "2026-12-18T02:30:00Z"
+  },
+  {
+   "id": "rjVe_761blE",
+   "date": "2026-12-16",
+   "format": "short",
+   "promo": true,
+   "long": "SMnf5XiAhRQ",
+   "title": "The SS Commander Who Hid in a French Village",
+   "seconds": 14.0,
+   "publish_at": "2026-12-18T05:00:00Z"
   }
  ],
  "metrics": {},
