@@ -1287,6 +1287,42 @@
    "title": "The Boy Who Went Skiing With Uncle Fritz",
    "seconds": 11.9,
    "publish_at": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "V-XOL1ke1to",
+   "date": "2026-12-24",
+   "format": "long",
+   "title": "The ENTIRE History of the Stuka in 11 Minutes",
+   "topic": "Junkers Ju 87",
+   "seconds": 705.9,
+   "words": 1686,
+   "tts": "edge",
+   "release": "2026-12-28T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-28T02:00:00Z",
+    "q": "At Sedan, was it the bombs, the siren or the rumour that broke the French line?"
+   }
+  },
+  {
+   "id": "dFJ9v0r-zw4",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "V-XOL1ke1to",
+   "title": "Why did a French division run from the Stuka?",
+   "seconds": 11.6,
+   "publish_at": "2026-12-28T02:30:00Z"
+  },
+  {
+   "id": "0FqbnmCj8bE",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "V-XOL1ke1to",
+   "title": "28 Stukas meet 18 Hurricanes, 18 August 1940",
+   "seconds": 13.6,
+   "publish_at": "2026-12-28T05:00:00Z"
   }
  ],
  "metrics": {},
