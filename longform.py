@@ -311,6 +311,31 @@ def fetch_media(d):
     return films, got
 
 
+ALONE = None
+
+
+def alone():
+    """Dec 24: on Andrii's PC two sessions may render: work/ and VoiceStudio are shared, so a render waits for the
+    one before it. A lock of the system on work/render.lock: it is gone by itself when that render ends or dies."""
+    global ALONE
+    if os.name != "nt" or env("L_INTRO_ONLY") or env("GITHUB_ACTIONS"):
+        return                                         # the teasers' sources run inside a render that has the lock
+    import msvcrt, time
+    ALONE, waited = open(W / "render.lock", "a+"), False
+    while True:
+        try:
+            ALONE.seek(0)
+            msvcrt.locking(ALONE.fileno(), msvcrt.LK_NBLCK, 1)
+            break
+        except OSError:
+            if not waited:
+                print("another render runs on this PC: waiting for it", flush=True)
+            waited = True
+            time.sleep(20)
+    if waited:
+        time.sleep(30)                                 # its script still copies the finished files out of work/
+
+
 # ---- the voice ------------------------------------------------------------------------------------------
 VOICE_PACK = pathlib.Path("voice")                     # committed: <hash>.mp3 + <hash>.json (the words' times)
 
@@ -1458,6 +1483,8 @@ def thumbnail(d, got, more=False):
             paths.append(thumb_variant(v, got, k))
         except Exception as e:
             print(f"thumbnail {k + 1} failed:", type(e).__name__, str(e)[:120])
+            if k == 0 and not env("L_AUTO"):           # Dec 24: a hand story never goes out with a wrong cover
+                raise SystemExit("the main thumbnail failed: the video is NOT made")
     return paths[0] if paths else None
 
 
@@ -1673,6 +1700,7 @@ def main():
     if not story:
         raise SystemExit("no ready long story")
     print("long story:", story)
+    alone()
     d = json.loads(pathlib.Path(story).read_text(encoding="utf-8"))
     topic = load_topic(d)
     hard, soft = check(d, topic["text"], facts_hard=False)

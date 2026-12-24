@@ -69,8 +69,8 @@ def cover(im, w, h, x=0.5, y=0.5, zoom=1.0):
     sw, sh = im.size
     s = max(w / sw, h / sh) * max(1.0, zoom)
     cw, ch = w / s, h / s
-    l = min(max(x * sw - cw / 2, 0), sw - cw); t = min(max(y * sh - ch / 2, 0), sh - ch)
-    return im.resize((w, h), Image.LANCZOS, box=(l, t, l + cw, t + ch))
+    l = max(min(x * sw - cw / 2, sw - cw), 0); t = max(min(y * sh - ch / 2, sh - ch), 0)   # never -1e-13 (Dec 24)
+    return im.resize((w, h), Image.LANCZOS, box=(l, t, min(l + cw, sw), min(t + ch, sh)))
 
 
 def shade(im, side="left", strength=0.85, reach=0.6):
