@@ -141,8 +141,20 @@ archive film + photos only, no AI pictures).
   lines, yellow text/boxes, slab/square fonts. thumbs.py `entire` + fonts stay in the code, not used.
 - Shorts: 2 PROMO TEASERS per long video (below; the old clips.py Shorts stopped Nov 14).
 
+## AUTOPILOT (Andrii, Dec 24: 'кодного дня писав нові відео, впускав нові відео та мав запас як мінімум на 3 дня. раз на 15 днів переглядай перфоменс ... адаптовуйся ... працював без мого втручання') - HARD RULE
+- Scheduled task `ww2-long-autopilot` (07:00, 13:00, 19:00 London; it replaces `ww2-long-storywriter-daily`) keeps the
+  YouTube queue 4 days ahead, NEVER under 3 days (6 videos): `python tools/autopilot.py status` = reserve, empty slots
+  (with release_date / publish_ny), review due?, lock. Videos wait on YouTube with publishAt, so a PC that is off for
+  a day or two stops nothing.
+- One worker at a time: `autopilot.py lock <who>` before any work (refresh at every step), `unlock` at the end.
+  Local render = `bash tools/render_local.sh <who> <story>` (waits while Andrii plays, starts VoiceStudio, voice/ = cache).
+- EVERY 15 DAYS the results are reviewed (docs/plan/performance.md, 'LAST REVIEW:' line): stats workflow ->
+  `autopilot.py perf <dir>` -> formats and topics that win get more slots, losers fewer -> topics.md + schedule.md.
+- Why (Dec 24): 31 runs of the old task stopped at their first Bash command (no Auto permission mode: 49 min of waiting
+  for 'Allow'), no video 18-24 Dec. A run never asks a question: it decides, or skips the step and reports it.
+
 ## AUTONOMOUS TOPICS AND FORMATS (Andrii, Dec 4: 'бот завжди пише нові відео сам ... вибирає актуальні теми та формати ... дозволяю тобі все') - HARD RULE
-- The scheduled task `ww2-long-storywriter-daily` (06:30 and 15:30 London) fills every empty slot of the next 48 h by
+- The scheduled task (until Dec 24 `ww2-long-storywriter-daily`, now `ww2-long-autopilot`, above) fills every empty slot by
   itself (up to 4 videos a run): it CHOOSES topics and formats, writes, voices (VoiceStudio on this PC), renders, checks
   and queues them (long.yml by hand-trigger), and prepares Andrii's 30-minute engagement pack (work/engage/).
 - Choice from data: docs/plan/topics.md (formats ranked + scored backlog + rotation rule), refreshed every Monday from

@@ -8,6 +8,9 @@ uploaded 7-365 days ago. Each video's views are divided by its channel's median 
 multiplier of a cluster and the share of videos at 2x or more mean more than the single top numbers.
 Raw files (scratchpad, not in the repo): rows.json, analysis.txt, clusters.txt, channels.txt, demand.txt.
 
+> **24.12.2026: ваги форматів і порядок тем — у [performance.md](performance.md) (перегляд раз на 15 днів) і [schedule.md](schedule.md).
+> Де вони розходяться з цим файлом (4.12), діють вони.** F5 «How Every X Died» тепер ДОВЕДЕНИЙ формат, не тест.
+
 ## (a) Findings
 
 ### Our own channel (public view counts, 4 Dec)

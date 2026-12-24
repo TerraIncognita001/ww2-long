@@ -10,11 +10,15 @@ playing() { # a known game, or the GPU busy although no render of ours runs yet 
   local n=0; for i in 1 2 3 4 5; do u=$(nvidia-smi --query-gpu=utilization.gpu --format=csv,noheader,nounits | head -1); [ "${u:-0}" -gt 70 ] && n=$((n+1)); sleep 2; done
   [ $n -ge 4 ]
 }
+rendering() { # another longform.py is running: work/final.mp4 and VoiceStudio are shared, so never two at a time
+  powershell.exe -NoProfile -Command "if (Get-CimInstance Win32_Process -Filter \"Name like 'python%'\" | Where-Object CommandLine -like '*longform.py*') { exit 0 } else { exit 1 }"
+}
 while true; do $PY tools/autopilot.py lock "$who" >/dev/null 2>&1; sleep 300; done & beat=$!
 trap 'kill $beat 2>/dev/null' EXIT
 bad=0
 for x in "$@"; do
   mkdir -p "work/$x"; touch "work/$x/start.stamp"
+  until ! rendering; do echo "$(date +%H:%M) another render runs: waiting"; sleep 60; done
   until ! playing; do echo "$(date +%H:%M) a game / busy GPU: waiting"; sleep 120; done
   if ! curl -s -m 5 localhost:3900/health >/dev/null; then
     echo "$(date +%H:%M) starting VoiceStudio"
