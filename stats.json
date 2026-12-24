@@ -1071,6 +1071,42 @@
    "title": "Churchill's Funeral Was Planned for 12 Years",
    "seconds": 11.6,
    "publish_at": "2026-12-25T00:00:00Z"
+  },
+  {
+   "id": "w1-UleSdRMU",
+   "date": "2026-12-24",
+   "format": "long",
+   "title": "The ENTIRE History of the King Tiger in 11 Minutes",
+   "topic": "Tiger II",
+   "seconds": 708.5,
+   "words": 1738,
+   "tts": "edge",
+   "release": "2026-12-25T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-25T21:00:00Z",
+    "q": "492 King Tigers, or thousands of simpler tanks: what should Germany have built?"
+   }
+  },
+  {
+   "id": "lXJBkpa4ZC8",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "w1-UleSdRMU",
+   "title": "Four King Tigers and a Man in a Carpet",
+   "seconds": 11.9,
+   "publish_at": "2026-12-25T21:30:00Z"
+  },
+  {
+   "id": "3zw8Lyuj6-Q",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "w1-UleSdRMU",
+   "title": "Who Destroyed the King Tigers?",
+   "seconds": 12.7,
+   "publish_at": "2026-12-26T00:00:00Z"
   }
  ],
  "metrics": {},
