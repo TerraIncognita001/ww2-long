@@ -1251,6 +1251,42 @@
    "title": "24 Hours to Learn the P-51 Mustang",
    "seconds": 12.2,
    "publish_at": "2026-12-27T00:00:00Z"
+  },
+  {
+   "id": "SRtSyivqtzU",
+   "date": "2026-12-24",
+   "format": "long",
+   "title": "What Happened to the Children of Nazi Leaders",
+   "topic": "Gudrun Burwitz",
+   "seconds": 752.0,
+   "words": 1795,
+   "tts": "edge",
+   "release": "2026-12-27T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-27T21:00:00Z",
+    "q": "Himmler's daughter defended her father, Frank's son accused his. Could you judge your own father in public?"
+   }
+  },
+  {
+   "id": "C-ZG0QyMgPE",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "SRtSyivqtzU",
+   "title": "How Eichmann's Son Gave Him Away",
+   "seconds": 12.8,
+   "publish_at": "2026-12-27T21:30:00Z"
+  },
+  {
+   "id": "ufaGZEwJXmA",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "SRtSyivqtzU",
+   "title": "The Boy Who Went Skiing With Uncle Fritz",
+   "seconds": 11.9,
+   "publish_at": "2026-12-28T00:00:00Z"
   }
  ],
  "metrics": {},
