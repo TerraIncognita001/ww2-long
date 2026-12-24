@@ -65,7 +65,7 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 
 | Орієнтовний вихід (Лондон) | Тема | Формат | Чому | Стан |
 |---|---|---|---|---|
-| чт 24.12 21:00 | How Every Major Allied Leader Died | F5 | готовий сценарій | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
+| чт 24.12 21:00 | How Every Major Allied Leader Died | F5 | готовий сценарій | ✅ o-Eyi9mr9zs + тизери bdK6fs7aws8 (21:30), pBqyA9yF7bQ (00:00) |
 | пт 25.12 02:00 | What Happened to the People in Hitler's Bunker | F4 | та сама аудиторія, що й хіт | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
 | пт 25.12 21:00 | The ENTIRE History of the King Tiger | F1 | наш Tiger 351 (№3) | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
 | сб 26.12 02:00 | What Happened to the Wives of Nazi Leaders | F4 | у ніші 2,3 млн | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
