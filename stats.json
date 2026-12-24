@@ -1179,6 +1179,42 @@
    "title": "The Firing Squad Was Ready for This SS General",
    "seconds": 12.3,
    "publish_at": "2026-12-27T05:00:00Z"
+  },
+  {
+   "id": "PG3q2xUozlw",
+   "date": "2026-12-24",
+   "format": "long",
+   "title": "What Happened to the Wives of Nazi Leaders",
+   "topic": "Emmy Göring",
+   "seconds": 668.0,
+   "words": 1672,
+   "tts": "edge",
+   "release": "2026-12-26T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-26T02:00:00Z",
+    "q": "Which of these women should have been put on trial, and for what?"
+   }
+  },
+  {
+   "id": "HPec4kJGgsI",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "PG3q2xUozlw",
+   "title": "The Woman Who Asked Hitler About the Jews",
+   "seconds": 13.6,
+   "publish_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "id": "Qq5bYfsqV1c",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "PG3q2xUozlw",
+   "title": "Heydrich's Widow Went to Court for His Pension",
+   "seconds": 12.7,
+   "publish_at": "2026-12-26T05:00:00Z"
   }
  ],
  "metrics": {},
