@@ -1038,7 +1038,8 @@ def render_card(sh, d, k, pic):
     """Title / chapter card / outro: the picture dark and soft, slowly pushing in; the text comes from the ASS."""
     from PIL import ImageEnhance, ImageFilter, ImageOps
     out = W / f"s{k:04d}.mp4"
-    im = ImageOps.fit(pic, (round(SIZE[0] * 1.08), round(SIZE[1] * 1.08)))
+    cy = sh.get("pic_y", 0.12 if pic.height > 0.9 * pic.width else 0.5)   # Dec 24: a tall photo keeps its heads
+    im = ImageOps.fit(pic, (round(SIZE[0] * 1.08), round(SIZE[1] * 1.08)), centering=(0.5, cy))
     if sh["kind"] == "card":
         im = im.filter(ImageFilter.GaussianBlur(6))
     im = ImageEnhance.Brightness(ImageEnhance.Color(im).enhance(0.5)).enhance(0.42 if sh["kind"] == "card" else 0.55)
@@ -1603,6 +1604,8 @@ def make_video(d):
     for sh in shots:                                   # cards: the chapter's first picture; title/outro: the thumb
         if sh["kind"] in ("title", "outro"):
             sh["pic"] = P.still(got[d["thumb"]["file"]][0])
+            if "y" in d["thumb"]:
+                sh["pic_y"] = float(d["thumb"]["y"])
         elif sh["kind"] == "card":
             first = next((x for x in shots if x["kind"] in ("film", "photo") and x["chapter"] == sh["chapter"]), None)
             sh["pic"] = still_of(first) if first else P.still(got[d["thumb"]["file"]][0])
