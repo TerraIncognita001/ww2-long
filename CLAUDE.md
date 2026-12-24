@@ -148,6 +148,8 @@ archive film + photos only, no AI pictures).
   a day or two stops nothing.
 - One worker at a time: `autopilot.py lock <who>` before any work (refresh at every step), `unlock` at the end.
   Local render = `bash tools/render_local.sh <who> <story>` (waits while Andrii plays, starts VoiceStudio, voice/ = cache).
+- BEFORE any render: `bash tools/plan_check.sh <story> ...` (1 min, no voice, next to a running render): article not
+  found (`topic` = a real Wikipedia title), photo > 10 s, > 2 showings, < 6 pictures a minute. Dec 24: 2 renders were lost.
 - EVERY 15 DAYS the results are reviewed (docs/plan/performance.md, 'LAST REVIEW:' line): stats workflow ->
   `autopilot.py perf <dir>` -> formats and topics that win get more slots, losers fewer -> topics.md + schedule.md.
 - Why (Dec 24): 31 runs of the old task stopped at their first Bash command (no Auto permission mode: 49 min of waiting
