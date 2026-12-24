@@ -1,6 +1,6 @@
 # ww2-long: список завдань
 
-Оновлено: 24 грудня 2026, 16:00 · канал TheWarStoryTeller · **на YouTube стоять 2 відео (24.12 21:00, 25.12 21:00), завантажуються ще 2 · озвучка: Wives, P-51, Children · пишу: Stuka, Nuremberg Defendants · ціль: 3–4 дні запасу**
+Оновлено: 24 грудня 2026, 16:00 · канал TheWarStoryTeller · **на YouTube стоять 3 відео (до пт 25.12 21:00), SS Commanders завантажується · озвучка: Wives, P-51, Children · пишу: Stuka, Nuremberg Defendants · ціль: 3–4 дні запасу**
 
 Пріоритети: **P1** впливає на вихід відео або перегляди вже зараз · **P2** якість · **P3** не горить.
 
@@ -48,7 +48,7 @@
 | чт 17.12 21:00 Лондон | **How Every Major Nazi General Died** (F5; у ніші 3,3 млн; голос Паулюса в Нюрнберзі) | ✅ у черзі YouTube: ECM4oCT610I (9:59) + тизери XMJ8Be6uKb4 (21:30), CgforZWsATE (00:00) — «Related video» у Studio |
 | пт 18.12 02:00 Лондон | **What Happened to Joachim Peiper** (F4; голос армійського фільму «The Enemy Strikes» 1945 + плівка суду в Дахау 1946) | ✅ у черзі YouTube: SMnf5XiAhRQ (10:50) + тизери 48bb7FYTc0c (02:30), rjVe_761blE (05:00) — «Related video» у Studio |
 | пт 18.12 21:00 Лондон | **How Every Major Allied Leader Died** (F5; похорон Рузвельта 1945 + Трумен у Конгресі 16.04.1945) | ❌ 18.12 не вийшло (рендер обірвався) → ✅ у черзі YouTube на чт 24.12 21:00: o-Eyi9mr9zs (10:40) + тизери bdK6fs7aws8 (21:30), pBqyA9yF7bQ (00:00) — «Related video» у Studio |
-| пт 25.12 02:00 | **What Happened to the People in Hitler's Bunker** (11:38) | ⏫ завантажується на YouTube |
+| пт 25.12 02:00 | **What Happened to the People in Hitler's Bunker** (11:38; хроніка 1945) | ✅ у черзі YouTube: kgaalg78fbQ + тизери uVI6QAhDd38 (02:30), n1_A9kHCGk8 (05:00) — «Related video» у Studio |
 | пт 25.12 21:00 | **The King Tiger** (11:48; диктор Wochenschau 1944) | ✅ у черзі YouTube: w1-UleSdRMU + тизери lXJBkpa4ZC8 (21:30), 3zw8Lyuj6-Q (00:00) — «Related video» у Studio |
 | сб 26.12 02:00 | **What Happened to the Wives of Nazi Leaders** | 🎙️ озвучка |
 | сб 26.12 21:00 | **The P-51 Mustang** (замість Me 262: до нього немає промови прямо по темі) | 🎙️ озвучка |
