@@ -99,9 +99,9 @@ SEIZED = "(public domain in the US as seized enemy property, via Internet Archiv
 FILMS = {
     "ju_573": {"url": ws("1941-08-27", 573), "mono": True, "crop": "700:394:10:70",
                "credit": "Die Deutsche Wochenschau 573 (August 1941) " + SEIZED},
-    "ju_506": {"url": IA + "dws-15.5.40/DWS-15.5.40.ia.mp4", "mono": True, "crop": "612:344:6:20",
+    "ju_506": {"url": IA + "dws-15.5.40/DWS-15.5.40.ia.mp4", "mono": True, "crop": "504:284:4:60",
                "credit": "UfA-Tonwoche 506 (15 May 1940) " + SEIZED},
-    "ju_471": {"url": IA + "dws-14.9.39/DWS-14.9.39.mp4", "mono": True, "crop": "612:344:6:40",
+    "ju_471": {"url": IA + "dws-14.9.39/DWS-14.9.39.mp4", "mono": True, "crop": "504:284:4:60",
                "credit": "UfA-Tonwoche 471 (14 September 1939) " + SEIZED},
     "ju_tobis": {"url": IA + "19400522TobisWochenschauNr.2213m02s720x544/1940-05-22%20-%20Tobis%20Wochenschau%20Nr.%2022%20%2813m%2002s%2C%20720x544%29.avi",
                  "mono": True, "crop": "690:388:15:75", "credit": "Tobis Wochenschau 22 (22 May 1940) " + SEIZED},

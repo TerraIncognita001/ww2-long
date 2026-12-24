@@ -153,6 +153,9 @@ archive film + photos only, no AI pictures).
 - VOICE FIRST, RENDER NEXT TO IT: `.venv/Scripts/python tools/voice_story.py stories/long/<x>.json ...` voices the chapters into
   voice/ while another story renders (Dec 24: chosen-format voiced on the same VoiceStudio 11:30-15:17, a phrase took 10 min
   instead of < 1, a 900 s timeout killed the 4-hour Bunker render; a timeout is now asked again, 4 tries).
+- FAINT LOGOS (Dec 24): `python tools/logo_scan.py <story>` BEFORE a render, then LOOK at work/logos_*.jpg (green = our crop): the IA files
+  'DWS-*.mp4' (newsreels 471, 506) carry a see-through channel logo at the top right and English subtitles: crop 504:284:4:60.
+  After a render: `bash tools/review_sheets.sh <story>` = sheet, intro, teasers, blank pictures.
 - EVERY 15 DAYS the results are reviewed (docs/plan/performance.md, 'LAST REVIEW:' line): stats workflow ->
   `autopilot.py perf <dir>` -> formats and topics that win get more slots, losers fewer -> topics.md + schedule.md.
 - Why (Dec 24): 31 runs of the old task stopped at their first Bash command (no Auto permission mode: 49 min of waiting

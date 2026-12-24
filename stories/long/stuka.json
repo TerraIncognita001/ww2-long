@@ -81,13 +81,13 @@
   "ju_506": {
    "url": "https://archive.org/download/dws-15.5.40/DWS-15.5.40.ia.mp4",
    "mono": true,
-   "crop": "612:344:6:20",
+   "crop": "504:284:4:60",
    "credit": "UfA-Tonwoche 506 (15 May 1940) (public domain in the US as seized enemy property, via Internet Archive)"
   },
   "ju_471": {
    "url": "https://archive.org/download/dws-14.9.39/DWS-14.9.39.mp4",
    "mono": true,
-   "crop": "612:344:6:40",
+   "crop": "504:284:4:60",
    "credit": "UfA-Tonwoche 471 (14 September 1939) (public domain in the US as seized enemy property, via Internet Archive)"
   },
   "ju_tobis": {
