@@ -66,18 +66,17 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 | Орієнтовний вихід (Лондон) | Тема | Формат | Чому | Стан |
 |---|---|---|---|---|
 | чт 24.12 21:00 | How Every Major Allied Leader Died | F5 | готовий сценарій | ✅ o-Eyi9mr9zs + тизери bdK6fs7aws8 (21:30), pBqyA9yF7bQ (00:00) |
-| пт 25.12 02:00 | What Happened to the People in Hitler's Bunker | F4 | та сама аудиторія, що й хіт | 🎙️ сценарій готовий, рендер: робить сесія WW2-long, автопілот не чіпає |
-| пт 25.12 21:00 | The ENTIRE History of the King Tiger | F1 | наш Tiger 351 (№3) | 🎙️ сценарій готовий, рендер: робить сесія WW2-long, автопілот не чіпає |
+| пт 25.12 02:00 | What Happened to the People in Hitler's Bunker | F4 | та сама аудиторія, що й хіт | ⏫ завантажується на YouTube (run 51619200819) |
+| пт 25.12 21:00 | The ENTIRE History of the King Tiger | F1 | наш Tiger 351 (№3) | ✅ w1-UleSdRMU + тизери lXJBkpa4ZC8 (21:30), 3zw8Lyuj6-Q (00:00) |
 | сб 26.12 02:00 | What Happened to the Wives of Nazi Leaders | F4 | у ніші 2,3 млн | 🎙️ сценарій готовий, рендер: робить сесія WW2-long, автопілот не чіпає |
-| сб 26.12 21:00 | The ENTIRE History of the Me 262 | F1 | літаки в нас 193–198 | ⏳ пишеться: сесія сторіврайтера 24.12, інші не чіпають |
-| нд 27.12 02:00 | How Every Feared SS Commander Died | F5 | у ніші 491 тис. | ⏳ пишеться: сесія сторіврайтера 24.12, інші не чіпають |
-| нд 27.12 21:00 | The ENTIRE History of the P-51 Mustang | F1 | після B-29 і B-17 | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
-| пн 28.12 02:00 | What Happened to the Children of Nazi Leaders | F4 | у ніші 2,5 млн; лише публічні факти зі статей | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
-| пн 28.12 21:00 | The ENTIRE History of the Stuka | F1 | техніка | план |
+| сб 26.12 21:00 | The ENTIRE History of the P-51 Mustang | F1 | після B-29 і B-17; став замість Me 262 (немає промови прямо по темі; питання до Андрія) | 🎙️ озвучка, рендер: сесія WW2-long |
+| нд 27.12 02:00 | How Every Feared SS Commander Died | F5 | у ніші 491 тис. | ⏫ у черзі на завантаження: сесія WW2-long |
+| нд 27.12 21:00 | What Happened to the Children of Nazi Leaders | F4 | у ніші 2,5 млн; лише публічні факти зі статей | 🎙️ озвучка, рендер: сесія WW2-long |
+| пн 28.12 02:00 | The ENTIRE History of the Stuka | F1 | техніка (щоб не було трьох нацистських тем поспіль) | ✍️ пише сесія WW2-long |
+| пн 28.12 21:00 | How Every Defendant at Nuremberg Ended | F5 | суд + долі; плівка ADC вже є | ✍️ пише сесія WW2-long |
 | вт 29.12 02:00 | How Every Major Fascist Leader Died | F5 | у ніші 371 тис. (Муссоліні, Чано, Антонеску…) | план |
 | вт 29.12 21:00 | The ENTIRE History of the Red Army in WW2 | F1 | ціла армія | план |
 | ср 30.12 02:00 | What Happened to the Enola Gay Crew | F4 | B-29 — наш сильний | план |
 | ср 30.12 21:00 | The ENTIRE History of the T-34 | F1 | танки | план |
 | чт 31.12 02:00 | How Every Top Luftwaffe Ace Died | F5 | техніка + долі | план |
 | чт 31.12 21:00 | The Winter War Explained in N Minutes | F1 | ціла війна | план |
-| пт 1.01 02:00 | How Every Defendant at Nuremberg Ended | F5 | суд + долі; плівка ADC вже є | план |
