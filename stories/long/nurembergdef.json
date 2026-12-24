@@ -499,7 +499,7 @@
      "file": "Rudolf Hess at Nuremberg prison.jpg",
      "reveal": [
       0.62,
-      0.2
+      0.31
      ],
      "name": "RUDOLF HESS",
      "role": "ONCE HITLER'S DEPUTY"
@@ -595,8 +595,8 @@
      "s": 3,
      "file": "Bundesarchiv Bild 183-2008-0922-501, Robert Ley.jpg",
      "reveal": [
-      0.62,
-      0.26
+      0.8,
+      0.44
      ],
      "name": "ROBERT LEY",
      "role": "HEAD OF THE GERMAN LABOUR FRONT"
@@ -699,8 +699,8 @@
      "s": 2,
      "file": "Krupp von Bohlen LCCN2014703648.jpg",
      "reveal": [
-      0.6,
-      0.25
+      0.75,
+      0.4
      ],
      "name": "GUSTAV KRUPP",
      "role": "ARMS MAKER"
@@ -850,8 +850,8 @@
      "s": 2,
      "file": "Bundesarchiv Bild 183-R14128A, Martin Bormann.jpg",
      "reveal": [
-      0.6,
-      0.25
+      0.68,
+      0.36
      ],
      "name": "MARTIN BORMANN",
      "role": "HITLER'S PRIVATE SECRETARY"
@@ -980,8 +980,8 @@
      "s": 2,
      "file": "Bundesarchiv Bild 183-H04810, Joachim von Ribbentrop.jpg",
      "reveal": [
-      0.55,
-      0.2
+      0.6,
+      0.28
      ],
      "name": "JOACHIM VON RIBBENTROP",
      "role": "FOREIGN MINISTER"
@@ -1011,8 +1011,8 @@
      "s": 6,
      "file": "Bundesarchiv Bild 183-H30220, Wilhelm Keitel.jpg",
      "reveal": [
-      0.55,
-      0.2
+      0.62,
+      0.3
      ],
      "name": "WILHELM KEITEL",
      "role": "FIELD MARSHAL"
@@ -1104,8 +1104,8 @@
      "s": 2,
      "file": "Bundesarchiv Bild 146-1971-033-01, Alfred Jodl.jpg",
      "reveal": [
-      0.6,
-      0.25
+      0.62,
+      0.3
      ],
      "name": "ALFRED JODL",
      "role": "CHIEF OF OPERATIONS"
@@ -1236,8 +1236,8 @@
      "s": 2,
      "file": "Bundesarchiv Bild 146-1989-011-13, Hans Frank.jpg",
      "reveal": [
-      0.55,
-      0.22
+      0.75,
+      0.4
      ],
      "name": "HANS FRANK",
      "role": "GOVERNOR OF OCCUPIED POLAND"
@@ -1283,8 +1283,8 @@
      "s": 7,
      "file": "Bundesarchiv Bild 146-1969-067-10, Alfred Rosenberg.jpg",
      "reveal": [
-      0.6,
-      0.25
+      0.7,
+      0.36
      ],
      "name": "ALFRED ROSENBERG",
      "role": "PARTY THINKER"
@@ -1381,8 +1381,8 @@
      "s": 5,
      "file": "Bundesarchiv Bild 146II-277, Albert Speer.jpg",
      "reveal": [
-      0.55,
-      0.25
+      0.75,
+      0.43
      ],
      "name": "ALBERT SPEER",
      "role": "MINISTER OF ARMAMENTS"
@@ -1483,8 +1483,8 @@
      "s": 2,
      "file": "Bundesarchiv Bild 146-1997-011-24, Julius Streicher.jpg",
      "reveal": [
-      0.6,
-      0.25
+      0.65,
+      0.31
      ],
      "name": "JULIUS STREICHER",
      "role": "PUBLISHER OF DER STÜRMER"
@@ -1743,8 +1743,8 @@
      "s": 2,
      "file": "Hans Fritzsche.jpg",
      "reveal": [
-      0.55,
-      0.2
+      0.75,
+      0.42
      ],
      "name": "HANS FRITZSCHE",
      "role": "RADIO COMMENTATOR"

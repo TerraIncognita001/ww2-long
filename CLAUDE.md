@@ -153,6 +153,9 @@ archive film + photos only, no AI pictures).
 - VOICE FIRST, RENDER NEXT TO IT: `.venv/Scripts/python tools/voice_story.py stories/long/<x>.json ...` voices the chapters into
   voice/ while another story renders (Dec 24: chosen-format voiced on the same VoiceStudio 11:30-15:17, a phrase took 10 min
   instead of < 1, a 900 s timeout killed the 4-hour Bunker render; a timeout is now asked again, 4 tries).
+- PICTURE IN TIME (Dec 24): shots end on the 30 fps grid (each one was a frame too long: the picture 1.2 s late after 13 min, name
+  plates over the wrong face). render.log 'picture against the plan at the last shot' must be within 0.15 s ('DRIFT' = look).
+- PORTRAIT TILTS: `reveal` [from, to]: `to` = the height of the FACE's middle in the photo (0-1), read off a grid, never a guess.
 - FAINT LOGOS (Dec 24): `python tools/logo_scan.py <story>` BEFORE a render, then LOOK at work/logos_*.jpg (green = our crop): the IA files
   'DWS-*.mp4' (newsreels 471, 506) carry a see-through channel logo at the top right and English subtitles: crop 504:284:4:60.
   After a render: `bash tools/review_sheets.sh <story>` = sheet, intro, teasers, blank pictures.

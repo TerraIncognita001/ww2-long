@@ -802,6 +802,12 @@ def render_film(m, d, k):
     return out
 
 
+def frames_of(p):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=nb_frames",
+                        "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip().strip(",")
+    return int(r) if r.isdigit() else 0
+
+
 def blurred(im):
     from PIL import ImageEnhance, ImageFilter, ImageOps
     bg = ImageOps.fit(im, (384, 216)).filter(ImageFilter.GaussianBlur(8)).resize(SIZE)
@@ -1621,24 +1627,29 @@ def make_video(d):
 
     def render(a):
         k, sh = a
+        # Dec 24: every shot ends ON the 30 fps grid (its -t rounded up a frame: 200 shots = the picture 1.2 s late)
+        end = shots[k + 1]["start"] if k + 1 < len(shots) else total + 0.1
+        dur = (max(1, round(end * 30) - round(sh["start"] * 30)) - 0.3) / 30
         if sh["kind"] == "film":
-            return render_film(sh, sh["dur"], k)
+            return render_film(sh, dur, k)
         if sh["kind"] == "photo" and sh.get("focus"):
-            return render_paper(sh, sh["dur"], k)
+            return render_paper(sh, dur, k)
         if sh["kind"] == "photo" and sh.get("reveal"):
-            return render_reveal(sh, sh["dur"], k)
+            return render_reveal(sh, dur, k)
         if sh["kind"] == "photo":
-            return render_photo(sh, sh["dur"], k)
+            return render_photo(sh, dur, k)
         if sh["kind"] == "map":
             import maps
-            return maps.render(sh, sh["dur"], k, ENC)
-        return render_card(sh, sh["dur"], k, sh["pic"])
+            return maps.render(sh, dur, k, ENC)
+        return render_card(sh, dur, k, sh["pic"])
     with ThreadPoolExecutor(max_workers=1) as ex:
         audio = ex.submit(mix_audio, d, segs, shots, total)
         with stage("shots"):
             parts = pmap(render, list(enumerate(shots)), workers=int(env("L_WORKERS", "4")))
         audio.result()
     hush_mix(d, segs)                                  # INTRO rule: silence + the period voice alone
+    late = sum(frames_of(W / p.name) for p in parts[:-1]) / 30 - shots[-1]["start"]
+    print(f"picture against the plan at the last shot: {late:+.2f} s" + (" <- DRIFT" if abs(late) > 0.15 else ""))
     (W / "shots.txt").write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
     ass = build_ass(d, shots, segs)
     fonts = pathlib.Path("..") / FONTS                 # ff runs inside work/: relative paths, no Windows drive colon
