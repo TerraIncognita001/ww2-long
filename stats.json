@@ -1323,6 +1323,42 @@
    "title": "28 Stukas meet 18 Hurricanes, 18 August 1940",
    "seconds": 13.6,
    "publish_at": "2026-12-28T05:00:00Z"
+  },
+  {
+   "id": "YhYFYQtrKhA",
+   "date": "2026-12-24",
+   "format": "long",
+   "title": "How Every Defendant at Nuremberg Ended",
+   "topic": "List of defendants at the International Military Tribunal",
+   "seconds": 811.7,
+   "words": 1851,
+   "tts": "edge",
+   "release": "2026-12-28T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-28T21:00:00Z",
+    "q": "Who got the wrong sentence at Nuremberg: Speer, Schacht or Papen?"
+   }
+  },
+  {
+   "id": "vWUhbtnox4c",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "YhYFYQtrKhA",
+   "title": "The Refugee Who Arrested a Nazi Governor",
+   "seconds": 13.2,
+   "publish_at": "2026-12-28T21:30:00Z"
+  },
+  {
+   "id": "VdH1l_yT0As",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "YhYFYQtrKhA",
+   "title": "His Widow Took the Nuremberg Verdict to Court",
+   "seconds": 12.9,
+   "publish_at": "2026-12-29T00:00:00Z"
   }
  ],
  "metrics": {},
