@@ -135,6 +135,11 @@ def generate(text, seed, out):
             elif k == 3:
                 raise
             time.sleep(20 * (k + 1))
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:   # Dec 24: another bot voiced at the same
+            print(f"  voice server {type(e).__name__} (try {k + 1}/4): {text[:60]}")        # time, one phrase waited > 900 s and
+            if k == 3:                                 # the whole 4-hour render was lost: wait and ask again
+                raise
+            time.sleep(30)
     tmp = out.with_suffix(".part")
     tmp.write_bytes(data)
     tmp.replace(out)
