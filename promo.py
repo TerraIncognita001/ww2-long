@@ -90,11 +90,12 @@ def end_card(p, e0, dur):
     k = c.get("kind", "question")
     d = lambda layer, st, style, pos, txt, fad=200: \
         f"Dialogue: {layer},{t_(e0 + st)},{t_(dur)},{style},,0,0,0,,{{\\pos(540,{pos})\\fad({fad},0)}}{txt}"
+    fit = lambda s: (f"{{\\fs{int(130 * 25 / len(s))}}}" if len(s) > 25 else "") + s   # Dec 24: 30 letters ran off the sides
     ev = []
     if k == "question":                                # the open question of the teaser over the thumbnail
-        ev.append(d(2, 0, "End", 560, p["end"]))
+        ev.append(d(2, 0, "End", 560, fit(p["end"])))
     elif k == "redacted":                              # the answer shown but blacked out, like a classified file
-        ev.append(d(2, 0, "End", 400, c["line"]))
+        ev.append(d(2, 0, "End", 400, fit(c["line"])))
         w = 46 * len(c["hidden"]) + 40
         ev.append(f"Dialogue: 3,{t_(e0 + 0.35)},{t_(dur)},End,,0,0,0,,{{\\an5\\pos(540,560)\\bord0\\shad0"
                   f"\\c&H2A2A2A&\\3c{STAMP}\\bord4\\fad(120,0)\\p1}}m 0 0 l {w} 0 {w} 120 0 120{{\\p0}}")
@@ -102,9 +103,9 @@ def end_card(p, e0, dur):
                   f"\\3c{STAMP}\\bord3\\shad0\\fad(120,0)}}CLASSIFIED")
     elif k == "number":                                # one number of the answer, without what it counts
         ev.append(d(2, 0, "Big", 380, c["big"]))
-        ev.append(d(2, 0.3, "End", 590, c["line"]))
+        ev.append(d(2, 0.3, "End", 590, fit(c["line"])))
     elif k == "timestamp":                             # where in the long video the answer is
-        ev.append(d(2, 0, "End", 440, p["end"]))
+        ev.append(d(2, 0, "End", 440, fit(p["end"])))
         ev.append(d(2, 0.3, "End", 580, f"THE ANSWER: {KEY}{c['at']}{WHITE}"))
     if p.get("part") and k != "timestamp":
         ev.append(d(2, 0.2, "Small", 1290, p["part"], 250))

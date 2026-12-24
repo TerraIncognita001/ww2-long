@@ -1539,7 +1539,7 @@ def chapter_marks(d, segs):
 
 
 def metadata(d, topic, credits, marks, translations):
-    sources = ", ".join(f"https://en.wikipedia.org/wiki/{a.replace(' ', '_')}" for a in topic["articles"])
+    sources = ", ".join(f"https://en.wikipedia.org/wiki/{a.replace(' ', '_')}" for a in dict.fromkeys(topic["articles"]))
     desc = (f"{plain(d['summary'])}\n\n{plain(d.get('question', ''))} Tell me in the comments.\n\n"
             "Chapters:\n" + "\n".join(marks) + "\n\n"
             f"Sources: {sources}\n\nArchive film and photos (public domain / free licences):\n"
