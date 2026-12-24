@@ -253,7 +253,10 @@ def commons_photo(name):
         return own, own.with_name(own.name + ".credit").read_text(encoding="utf-8")
     name = str(name).replace(" ", "_")
     PHOTOS.mkdir(parents=True, exist_ok=True)
-    out = PHOTOS / (re.sub(r"[^A-Za-z0-9._-]+", "_", name)[:120] + ".jpg")
+    slug = re.sub(r"[^A-Za-z0-9._-]+", "_", name)[:120]
+    if len(re.sub(r"[^A-Za-z0-9]", "", pathlib.Path(slug).stem)) < 6:    # a Cyrillic name leaves '_.jpg': two such
+        slug = hashlib.sha1(name.encode()).hexdigest()[:10] + "_" + slug  # files took each other's place (Dec 24)
+    out = PHOTOS / (slug + ".jpg")
     meta = PHOTOS / (out.name + ".credit")
     if out.exists() and out.stat().st_size > 5000:
         return out.resolve(), meta.read_text(encoding="utf-8") if meta.exists() else name
