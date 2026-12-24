@@ -1,6 +1,6 @@
 # ww2-long: список завдань
 
-Оновлено: 24 грудня 2026, 16:00 · канал TheWarStoryTeller · **на YouTube стоять 5 відео · озвучка й рендер: P-51, Children, Stuka, Nuremberg · ціль: 3–4 дні запасу**
+Оновлено: 24 грудня 2026, 16:00 · канал TheWarStoryTeller · **на YouTube стоять 6 відео (запас 2,5 дні) · озвучка й рендер: Children, Stuka, Nuremberg · ціль: 3–4 дні запасу**
 
 Пріоритети: **P1** впливає на вихід відео або перегляди вже зараз · **P2** якість · **P3** не горить.
 
@@ -51,7 +51,7 @@
 | пт 25.12 02:00 | **What Happened to the People in Hitler's Bunker** (11:38; хроніка 1945) | ✅ у черзі YouTube: kgaalg78fbQ + тизери uVI6QAhDd38 (02:30), n1_A9kHCGk8 (05:00) — «Related video» у Studio |
 | пт 25.12 21:00 | **The King Tiger** (11:48; диктор Wochenschau 1944) | ✅ у черзі YouTube: w1-UleSdRMU + тизери lXJBkpa4ZC8 (21:30), 3zw8Lyuj6-Q (00:00) — «Related video» у Studio |
 | сб 26.12 02:00 | **What Happened to the Wives of Nazi Leaders** (11:08; хроніка 1945) | ✅ у черзі YouTube: PG3q2xUozlw + тизери HPec4kJGgsI (02:30), Qq5bYfsqV1c (05:00) — «Related video» у Studio |
-| сб 26.12 21:00 | **The P-51 Mustang** (замість Me 262: до нього немає промови прямо по темі) | 🎙️ озвучка |
+| сб 26.12 21:00 | **The P-51 Mustang** (12:30; голос генерала Дулітла; став замість Me 262) | ✅ у черзі YouTube: obJkd2TSJEw + тизери 7_sQsJ413dI (21:30), LYXXMQYYJtE (00:00) — «Related video» у Studio |
 | нд 27.12 02:00 | **How Every Feared SS Commander Died** (12:23; голос прокурора Джексона) | ✅ у черзі YouTube: Vyy1d_f1TP8 + тизери 2TEXLtJpujI (02:30), kaMwXuCVyVw (05:00) — «Related video» у Studio |
 | нд 27.12 21:00 | **What Happened to the Children of Nazi Leaders** | 🎙️ озвучка |
 | пн 28.12 02:00 · 21:00 | **The Stuka** · **Every Defendant at Nuremberg** | 🎙️ сценарії готові, черга на озвучку |

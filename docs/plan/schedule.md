@@ -69,7 +69,7 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 | пт 25.12 02:00 | What Happened to the People in Hitler's Bunker | F4 | та сама аудиторія, що й хіт | ✅ kgaalg78fbQ + тизери uVI6QAhDd38 (02:30), n1_A9kHCGk8 (05:00) |
 | пт 25.12 21:00 | The ENTIRE History of the King Tiger | F1 | наш Tiger 351 (№3) | ✅ w1-UleSdRMU + тизери lXJBkpa4ZC8 (21:30), 3zw8Lyuj6-Q (00:00) |
 | сб 26.12 02:00 | What Happened to the Wives of Nazi Leaders | F4 | у ніші 2,3 млн | ✅ PG3q2xUozlw + тизери HPec4kJGgsI (02:30), Qq5bYfsqV1c (05:00) |
-| сб 26.12 21:00 | The ENTIRE History of the P-51 Mustang | F1 | після B-29 і B-17; став замість Me 262 (немає промови прямо по темі; питання до Андрія) | 🎙️ озвучка, рендер: сесія WW2-long |
+| сб 26.12 21:00 | The ENTIRE History of the P-51 Mustang | F1 | після B-29 і B-17; став замість Me 262 (немає промови прямо по темі; питання до Андрія) | ✅ obJkd2TSJEw + тизери 7_sQsJ413dI (21:30), LYXXMQYYJtE (00:00) |
 | нд 27.12 02:00 | How Every Feared SS Commander Died | F5 | у ніші 491 тис. | ✅ Vyy1d_f1TP8 + тизери 2TEXLtJpujI (02:30), kaMwXuCVyVw (05:00) |
 | нд 27.12 21:00 | What Happened to the Children of Nazi Leaders | F4 | у ніші 2,5 млн; лише публічні факти зі статей | 🎙️ озвучка, рендер: сесія WW2-long |
 | пн 28.12 02:00 | The ENTIRE History of the Stuka | F1 | техніка (щоб не було трьох нацистських тем поспіль) | 🎙️ сценарій готовий, озвучка й рендер: сесія WW2-long |
