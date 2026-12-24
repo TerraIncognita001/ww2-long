@@ -71,7 +71,7 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 | сб 26.12 02:00 | What Happened to the Wives of Nazi Leaders | F4 | у ніші 2,3 млн | ✅ PG3q2xUozlw + тизери HPec4kJGgsI (02:30), Qq5bYfsqV1c (05:00) |
 | сб 26.12 21:00 | The ENTIRE History of the P-51 Mustang | F1 | після B-29 і B-17; став замість Me 262 (немає промови прямо по темі; питання до Андрія) | ✅ obJkd2TSJEw + тизери 7_sQsJ413dI (21:30), LYXXMQYYJtE (00:00) |
 | нд 27.12 02:00 | How Every Feared SS Commander Died | F5 | у ніші 491 тис. | ✅ Vyy1d_f1TP8 + тизери 2TEXLtJpujI (02:30), kaMwXuCVyVw (05:00) |
-| нд 27.12 21:00 | What Happened to the Children of Nazi Leaders | F4 | у ніші 2,5 млн; лише публічні факти зі статей | 🎙️ озвучка, рендер: сесія WW2-long |
+| нд 27.12 21:00 | What Happened to the Children of Nazi Leaders | F4 | у ніші 2,5 млн; лише публічні факти зі статей | ✅ SRtSyivqtzU + тизери C-ZG0QyMgPE (21:30), ufaGZEwJXmA (00:00) |
 | пн 28.12 02:00 | The ENTIRE History of the Stuka | F1 | техніка (щоб не було трьох нацистських тем поспіль) | 🎙️ сценарій готовий, озвучка й рендер: сесія WW2-long |
 | пн 28.12 21:00 | How Every Defendant at Nuremberg Ended | F5 | суд + долі; плівка ADC вже є | 🎙️ сценарій готовий, озвучка й рендер: сесія WW2-long |
 | вт 29.12 02:00 | How Every Major Fascist Leader Died | F5 | у ніші 371 тис. (Муссоліні, Чано, Антонеску…) | план |
