@@ -503,6 +503,15 @@ def plan(d, segs, films, got):
     """Shots: per sentence its pictures share its time; a photo held longer than ~1.25 x the chapter's SHOT_MAX
     becomes two shots (the second a closer crop); the first shot of the video is short; cards/outro are shots too."""
     shots, chs = [], chapters(d)
+    later = []                                         # (chapter, sentence, path) of every photo the script places:
+    for ci, c in enumerate(chs):                       # a filler must leave room for the showings still to come
+        for s in c.get("shots") or []:                 # (King Tiger, Dec 24: filler + script = a 3rd showing)
+            if got.get(str(s.get("file"))):
+                later.append((ci, int(s.get("s", 1)) - 1, str(got[str(s["file"])][0])))
+        for bt in c.get("beats") or []:
+            for s in bt.get("shots") or []:
+                if got.get(str(s.get("file"))):
+                    later.append((ci, int(bt.get("after", 0)) - 0.5, str(got[str(s["file"])][0])))
     for g in segs:
         if g["kind"] == "period":
             continue
@@ -564,17 +573,20 @@ def plan(d, segs, films, got):
         pool = []                                      # Andrii, Nov 15: a photo never longer than 10 s -> the
         for k_ in sorted(by):                          # chapter's other pictures fill the time instead
             pool += [m for m in by[k_] if all(m is not x for x in pool)]
-        nxt = [0]
+        nxt, now = [0], [0]                            # now = the sentence being laid out
 
         def other(last, limit=PHOTO_USES):             # the next picture of the chapter that is not `last` and
             for _ in range(len(pool)):                 # not yet shown `limit` times in the video
                 m = pool[nxt[0] % len(pool)]
                 nxt[0] += 1
-                if str(m.get("path")) != str(last) and (m["kind"] != "photo" or uses(shots, m) < limit):
+                p = str(m.get("path"))
+                ahead = len({(c_, s_) for c_, s_, q_ in later if q_ == p and (c_, s_) > (g["chapter"], now[0])})
+                if p != str(last) and (m["kind"] != "photo" or uses(shots, m) + ahead < limit):
                     return m
             return None
         for i, (a, b) in enumerate(zip(sent, ends), start=g.get("first", 0)):
             items = list(by.get(i) or [])
+            now[0] = i
             if not items:
                 last = shots[-1] if shots and shots[-1]["kind"] in ("film", "photo") else None
                 if last and (last["kind"] == "film" or run_of(shots) + (b - a) <= PHOTO_FILL):
