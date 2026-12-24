@@ -1,0 +1,1801 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Führerbunker",
+ "sources": [
+  "Führerbunker",
+  "Death of Adolf Hitler",
+  "Rochus Misch",
+  "Hermann Fegelein",
+  "Hanna Reitsch",
+  "Wilhelm Mohnke",
+  "Constanze Manziarly",
+  "Traudl Junge",
+  "Gerda Christian",
+  "Else Krüger",
+  "Erich Kempka",
+  "Hans Baur",
+  "Heinz Linge",
+  "Otto Günsche",
+  "Hugh Trevor-Roper",
+  "Artur Axmann",
+  "Martin Bormann",
+  "Johannes Hentschel"
+ ],
+ "title": "What Happened to the People in Hitler's Bunker",
+ "question": "The secretary, the cook, the pilot, the telephone operator: who from Hitler's bunker got off too lightly?",
+ "summary": "On 1 May 1945 the last people in Hitler's bunker try to escape through Berlin. One vanishes, one marries her interrogator, one is accused of flying Hitler to Spain, and one defends his old boss until 2013.",
+ "tags": [
+  "Hitler's bunker",
+  "Führerbunker",
+  "Traudl Junge",
+  "Rochus Misch",
+  "Constanze Manziarly",
+  "Hans Baur",
+  "Erich Kempka",
+  "Heinz Linge",
+  "Otto Günsche",
+  "Hanna Reitsch",
+  "Wilhelm Mohnke",
+  "Artur Axmann",
+  "Battle of Berlin",
+  "World War II",
+  "1945",
+  "WW2 history",
+  "documentary"
+ ],
+ "pronounce": {
+  "Rochus Misch": "Rokhus Mish",
+  "Misch": "Mish",
+  "Fegelein": "Faygeline",
+  "Reitsch": "Rytch",
+  "Greim": "Grime",
+  "Mohnke": "Moan-keh",
+  "Manziarly": "Mantsiarly",
+  "Constanze": "Konstantseh",
+  "Prinzenallee": "Printsen-allay",
+  "Junge": "Yoong-eh",
+  "Traudl": "Trowdel",
+  "Krüger": "Krooger",
+  "Kempka": "Kempkah",
+  "Berchtesgaden": "Berkhtes-gahden",
+  "Baur": "Bower",
+  "Linge": "Ling-eh",
+  "Günsche": "Goon-sheh",
+  "Axmann": "Ax-mun",
+  "Siewert": "Zeevert",
+  "Lübeck": "Loobeck",
+  "Lehrter": "Lairter",
+  "Hentschel": "Hent-shel",
+  "Tiergarten": "Teer-garten",
+  "Gretl": "Gretel",
+  "Luftwaffe": "Looftvaffeh",
+  "Dönitz": "Durnits",
+  "Führer's": "Fewrers",
+  "Scholl": "Shole",
+  "Oughton": "Awton",
+  "Wallasey": "Wolla-see",
+  "Innsbruck": "Innsbrook"
+ },
+ "films": {
+  "wo755": {
+   "url": "https://archive.org/download/1945-03-22-Die-Deutsche-Wochenschau-755/1945-03-22-DieDeutscheWochenschauNr.75510m26s720x544.mkv",
+   "mono": true,
+   "crop": "700:394:10:74",
+   "credit": "Die Deutsche Wochenschau Nr. 755, 22 March 1945 (via Internet Archive)"
+  },
+  "wg_752": {
+   "url": "https://archive.org/download/1945-02-17-Die-Deutsche-Wochenschau-752/1945-02-17-DieDeutscheWochenschauNr.75210m16s720x544.mkv",
+   "mono": true,
+   "crop": "690:388:15:75",
+   "credit": "Die Deutsche Wochenschau 752 (February 1945) (via Internet Archive)"
+  },
+  "kl_ruins": {
+   "url": "https://archive.org/download/ADC-9996/ADC-9996.mp4",
+   "mono": true,
+   "credit": "Reich Ruins, September 1945: US Army / NARA 111-ADC-9996 (public domain, via Internet Archive)"
+  },
+  "chanc": {
+   "url": "https://archive.org/download/111-adc-4990/111-adc-4990.mp4",
+   "mono": true,
+   "credit": "Reich Chancellery, Berlin, July 1945: US Army Signal Corps film 111-ADC-4990, US National Archives (public domain, via Internet Archive)"
+  },
+  "bk_9861": {
+   "url": "https://archive.org/download/111-adc-9861/111-adc-9861.mp4",
+   "mono": true,
+   "credit": "Berlin, July 1945: US Army Signal Corps film 111-ADC-9861, US National Archives (public domain, via Internet Archive)"
+  },
+  "bk_9880": {
+   "url": "https://archive.org/download/111-adc-9880/111-adc-9880.mp4",
+   "mono": true,
+   "credit": "United States Occupation of Berlin, July 1945: US Army Signal Corps film 111-ADC-9880, US National Archives (public domain, via Internet Archive)"
+  },
+  "bk_4987": {
+   "url": "https://archive.org/download/111-adc-4987/111-adc-4987.mp4",
+   "mono": true,
+   "credit": "Brandenburg Gate and the University of Berlin, 7 July 1945: US Army Signal Corps film 111-ADC-4987, US National Archives (public domain, via Internet Archive)"
+  },
+  "bk_un67": {
+   "url": "https://archive.org/download/ARC-39067/ARC-39067.mp4",
+   "mono": true,
+   "credit": "United News, June 1945: Office of War Information / NARA ARC 39067 (public domain, via Internet Archive)"
+  },
+  "al_berlin": {
+   "url": "https://archive.org/download/1945-06-14_Allies_Sign_Control_Law_For_Germany/1945-06-14_Allies_Sign_Control_Law_For_Germany.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 14 June 1945, 'Allies Sign Control Law for Germany' (public domain, via Internet Archive)"
+  },
+  "al_big": {
+   "url": "https://archive.org/download/NPC-2656/NPC-2656.mp4",
+   "mono": true,
+   "crop": "496:279:72:0",
+   "credit": "Roosevelt, Churchill, De Gaulle, Chiang Kai-shek and Stalin, 1943: Naval Photographic Center / NARA 428-NPC-2656 (public domain, via Internet Archive)"
+  },
+  "nz_guilty": {
+   "url": "https://archive.org/download/1946-10-08_21_Nazi_Chiefs_Guilty/1946-10-08_21_Nazi_Chiefs_Guilty.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 8 October 1946, 'Twenty-one Nazi Chiefs Guilty' (public domain, via Internet Archive)"
+  },
+  "ng_vru": {
+   "url": "https://archive.org/download/gov.archives.arc.39171/gov.archives.arc.39171.mpeg",
+   "mono": true,
+   "credit": "United News, 'Victory Round-Up', May 1945: Office of War Information / NARA 208-UN-1053 (public domain, via Internet Archive)"
+  },
+  "eva": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Eva_Braun-Reel_2_of_8-5HZEr9qCBVc.webm",
+   "crop": "1440:810:240:135",
+   "credit": "Eva Braun's home movies, reel 2, US National Archives 242-EB (public domain, via Wikimedia Commons)"
+  }
+ },
+ "period_audio": {
+  "butler": {
+   "file": "Universal Newsreel Hitlers Butler June 1945.mp3",
+   "url": "https://archive.org/details/1945-06-14_Allies_Sign_Control_Law_For_Germany",
+   "speaker": "Ed Herlihy, Universal Newsreel",
+   "date": "14 JUNE 1945",
+   "credit": "Ed Herlihy, Universal Newsreel, 14 June 1945 (public domain, via Internet Archive)",
+   "text": "Hitler is gone, but his butler is still on hand, Arthur Kannenberg, who with his wife took care of all der Führer's personal needs.",
+   "excerpt": "49-109 s of the newsreel's sound"
+  },
+  "control": {
+   "file": "United News Allied Control Commission June 1945.mp3",
+   "url": "https://archive.org/details/ARC-39067",
+   "speaker": "Narrator of United News (Office of War Information)",
+   "date": "JUNE 1945",
+   "credit": "United News, June 1945: Office of War Information / NARA ARC 39067 (public domain, via Internet Archive)",
+   "text": "Hitler and the monster state he created have been wiped out.",
+   "excerpt": "125-197 s of the newsreel's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "wo755",
+   "from": 114.9,
+   "to": 117.2,
+   "stamp": [
+    "1 MAY",
+    "1945"
+   ],
+   "sfx": "explosion_far"
+  }
+ ],
+ "tone": [
+  "MISCH-Rochus.jpg",
+  "Hans Baur.jpg",
+  "Bundesarchiv Bild 146-1982-044-11, Heinz Linge.jpg",
+  "Hitler portrait crop.jpg",
+  "Bundesarchiv Bild 101III-Bueschel-056-21A, Russland, Hermann Fegelein.jpg",
+  "Bundesarchiv Bild 183-2004-1220-500, Robert Ritter v. Greim.jpg",
+  "Artur Axmann.jpg"
+ ],
+ "whole": [],
+ "trims": {},
+ "thumb": {
+  "file": "Bundesarchiv Bild 146-1982-044-11, Heinz Linge.jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Hitler portrait crop.jpg",
+  "file2": "Bundesarchiv Bild 146-1982-044-11, Heinz Linge.jpg",
+  "grade": "tone",
+  "grade2": "mono",
+  "zoom": 1.55,
+  "x": 0.5,
+  "y": 0.3,
+  "x2": 0.5,
+  "y2": 0.6,
+  "plates": "HE STAYED|HIS VALET RAN",
+  "words": "WHO ESCAPED?",
+  "words_pos": "bottom",
+  "text": [
+   "HITLER'S BUNKER",
+   "WHO ESCAPED?"
+  ],
+  "key": [
+   "ESCAPED"
+  ],
+  "note": "Hitler died in the bunker; his valet Linge left in the breakout (true)",
+  "variants": [
+   {
+    "layout": "nickname",
+    "file": "MISCH-Rochus.jpg",
+    "grade": "tone",
+    "x": 0.5,
+    "y": 0.2,
+    "sub": "HITLER'S BUNKER",
+    "key": "ONE OF THE LAST OUT",
+    "words": ""
+   },
+   {
+    "layout": "split",
+    "file": "Bundesarchiv Bild 146-1982-044-11, Heinz Linge.jpg",
+    "file2": "Hans Baur.jpg",
+    "grade": "tone",
+    "grade2": "mono",
+    "x": 0.5,
+    "y": 0.6,
+    "x2": 0.5,
+    "y2": 0.5,
+    "plates": "HIS VALET|HIS PILOT",
+    "words": "AFTER THE BUNKER",
+    "words_pos": "bottom",
+    "key": "",
+    "sub": ""
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "bunker_secretary",
+   "chapter": 5,
+   "sentences": [
+    "Martin Bormann's secretary gets out of Hitler's bunker alive.",
+    "The British question her about the bunker.",
+    "And in December 1947 the questions end in an unusual way: she marries her interrogator."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "kl_ruins",
+     "from": 450,
+     "to": 453.5
+    },
+    {
+     "s": 2,
+     "film": "ng_vru",
+     "from": 332.6,
+     "to": 335.6
+    },
+    {
+     "s": 3,
+     "film": "bk_9861",
+     "from": 436,
+     "to": 439.5
+    }
+   ],
+   "top": "SHE LEFT|HITLER'S BUNKER",
+   "key": [
+    "BUNKER"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "SHE MARRIED",
+    "hidden": "HER INTERROGATOR"
+   },
+   "end": "WHAT DID SHE DO?",
+   "name": "The Secretary Who Left Hitler's Bunker Alive"
+  },
+  {
+   "id": "bunker_pilot",
+   "chapter": 7,
+   "sentences": [
+    "Hitler's pilot sits in a Soviet prison.",
+    "His interrogators believe that Hitler got away.",
+    "And they accuse the pilot of one last secret flight: taking Hitler to Spain."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Hans Baur.jpg",
+     "reveal": [
+      0.45,
+      0.2
+     ]
+    },
+    {
+     "s": 2,
+     "film": "al_big",
+     "from": 83,
+     "to": 86.5
+    },
+    {
+     "s": 3,
+     "file": "Arado Ar 96 B-x, FFS A-B 72, Schwerin-Görries, 1944.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "top": "HITLER'S PILOT|IN A SOVIET PRISON",
+   "key": [
+    "PILOT"
+   ],
+   "cta": {
+    "kind": "question"
+   },
+   "end": "WHERE DID HE FLY HITLER?",
+   "name": "The Soviets Accused Hitler's Pilot of One Last Flight"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 1 May 1945, in a bunker under Berlin, the people closest to Hitler get ready to run.",
+    "Hitler has been dead for a day, the Soviets are less than 500 metres away, and ten groups will try to break out.",
+    "Rochus Misch, the man who answers Hitler's telephone, will be one of the last to leave.",
+    "But Hitler's own cook will vanish in the middle of the city, so what happens to her?",
+    "And the first man to run does not even wait for Hitler to die."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "wo755",
+     "from": 295.3,
+     "to": 298.5,
+     "stamp": [
+      "BERLIN"
+     ],
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 1,
+     "film": "kl_ruins",
+     "from": 450,
+     "to": 453.4
+    },
+    {
+     "s": 2,
+     "film": "wo755",
+     "from": 123.4,
+     "to": 125.3,
+     "sfx": "explosion_far",
+     "punch": true
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-J31334, Berlin, Reichskanzlei, Bombenschäden.jpg",
+     "zoom": 1.1,
+     "note": "10 GROUPS"
+    },
+    {
+     "s": 2,
+     "film": "wo755",
+     "from": 266,
+     "to": 269
+    },
+    {
+     "s": 3,
+     "file": "MISCH-Rochus.jpg",
+     "reveal": [
+      0.62,
+      0.2
+     ],
+     "name": "ROCHUS MISCH",
+     "role": "BUNKER TELEPHONE OPERATOR"
+    },
+    {
+     "s": 4,
+     "film": "wo755",
+     "from": 330,
+     "to": 332.4
+    },
+    {
+     "s": 4,
+     "film": "bk_4987",
+     "from": 180,
+     "to": 183.5
+    },
+    {
+     "s": 5,
+     "film": "kl_ruins",
+     "from": 392,
+     "to": 395.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "butler",
+      "from": 1.75,
+      "to": 9.65
+     },
+     "source": "UNIVERSAL NEWSREEL · JUNE 1945",
+     "shots": [
+      {
+       "dur": 2.5,
+       "film": "al_berlin",
+       "from": 51,
+       "to": 53.5,
+       "source": "UNIVERSAL NEWSREEL · JUNE 1945"
+      },
+      {
+       "dur": 3.0,
+       "film": "al_berlin",
+       "from": 55,
+       "to": 58.0,
+       "source": "UNIVERSAL NEWSREEL · JUNE 1945"
+      },
+      {
+       "dur": 2.4,
+       "film": "al_berlin",
+       "from": 59.3,
+       "to": 61.7,
+       "source": "UNIVERSAL NEWSREEL · JUNE 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Deserter",
+   "mode": "people",
+   "stamp": [
+    "27 APRIL",
+    "1945"
+   ],
+   "sentences": [
+    "But on 27 April 1945, with Hitler still alive, one officer is missing from the bunker.",
+    "Hermann Fegelein is the liaison officer of Heinrich Himmler, and he is almost family.",
+    "He is married to Gretl, the sister of Eva Braun.",
+    "A search party finds him in his Berlin apartment, in civilian clothes.",
+    "He is ready to flee to Sweden or Switzerland, with cash and jewellery, and some of the jewels belong to Eva Braun.",
+    "By most accounts, he is also drunk.",
+    "The next night, Hitler learns from a radio report that Himmler has tried to negotiate with the Western Allies.",
+    "Suspicion falls on Himmler's man in the bunker, and that same day Fegelein is shot.",
+    "One week later, his widow gives birth to a daughter, and names her Eva.",
+    "For everyone else in the bunker, the message is clear: nobody leaves without Hitler's permission."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "kl_ruins",
+     "from": 470,
+     "to": 474
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 101III-Bueschel-056-21A, Russland, Hermann Fegelein.jpg",
+     "reveal": [
+      0.7,
+      0.22
+     ],
+     "name": "HERMANN FEGELEIN",
+     "role": "HIMMLER'S LIAISON OFFICER"
+    },
+    {
+     "s": 3,
+     "file": "Eva Braun portrait - 1 of 3 (242-EB-26-01).jpg",
+     "zoom": 1.1,
+     "y": 0.3,
+     "label": "EVA BRAUN"
+    },
+    {
+     "s": 4,
+     "film": "chanc",
+     "from": 148.5,
+     "to": 152.0,
+     "label": "BERLIN"
+    },
+    {
+     "s": 5,
+     "file": "Hermann Fegelein in the uniform of SS-Obersturmbannführer - 1937.jpg",
+     "zoom": 1.1,
+     "y": 0.3
+    },
+    {
+     "s": 5,
+     "film": "eva",
+     "from": 626,
+     "to": 629.5,
+     "note": "HER JEWELS"
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 183-J31347, Berlin, Ruinen und zerstörte Autos.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 7,
+     "film": "wo755",
+     "from": 260.5,
+     "to": 263.7
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 183-S72707, Heinrich Himmler.jpg",
+     "zoom": 1.1,
+     "y": 0.25,
+     "label": "HEINRICH HIMMLER"
+    },
+    {
+     "s": 8,
+     "film": "kl_ruins",
+     "from": 484,
+     "to": 488
+    },
+    {
+     "s": 9,
+     "film": "eva",
+     "from": 572,
+     "to": 575.5
+    },
+    {
+     "s": 10,
+     "film": "kl_ruins",
+     "from": 498,
+     "to": 502
+    }
+   ]
+  },
+  {
+   "title": "The Last Plane",
+   "mode": "action",
+   "stamp": [
+    "BRANDENBURG",
+    "GATE"
+   ],
+   "sentences": [
+    "But near the Brandenburg Gate, one small plane is about to leave with Hitler's permission.",
+    "The test pilot Hanna Reitsch has flown into Berlin with General Robert Ritter von Greim, while the Red Army is already in the city.",
+    "On the way in, a bullet hits his foot, so she reaches over him and lands the plane herself.",
+    "In the bunker, Hitler gives her two capsules of poison, one for each of them.",
+    "Then he orders them out, to send the Luftwaffe into one last attack.",
+    "Their Arado takes off from a makeshift strip in the Tiergarten, and it gets away.",
+    "The Americans arrest her and question her about the bunker.",
+    "\"It was the blackest day when we could not die at our Führer's side,\" she tells them.",
+    "But she lives, she sets new gliding records, and from 1962 she runs a gliding school in Ghana.",
+    "In August 1979 she writes to the British pilot Eric Brown: it began in the bunker, there it shall end.",
+    "Within weeks she is dead, apparently of a heart attack, at the age of 67."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "bk_4987",
+     "from": 109,
+     "to": 113
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-B02092, Hanna Reitsch.jpg",
+     "reveal": [
+      0.6,
+      0.3
+     ],
+     "name": "HANNA REITSCH",
+     "role": "TEST PILOT"
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-2004-1220-500, Robert Ritter v. Greim.jpg",
+     "y": 0.25,
+     "zoom": 1.1,
+     "label": "ROBERT RITTER VON GREIM"
+    },
+    {
+     "s": 3,
+     "film": "wo755",
+     "from": 552,
+     "to": 554.5,
+     "sfx": "ov/prop_plane"
+    },
+    {
+     "s": 3,
+     "film": "wo755",
+     "from": 558,
+     "to": 561
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv B 145 Bild-F051625-0295, Verleihung des EK an Hanna Reitsch durch Hitler.jpg",
+     "zoom": 1.1,
+     "note": "2 CAPSULES"
+    },
+    {
+     "s": 5,
+     "file": "Arado Ar 96 B-x, FFS A-B 72, Schwerin-Görries, 1944.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Arado Ar-96 (1).jpg",
+     "zoom": 1.1,
+     "label": "ARADO AR 96"
+    },
+    {
+     "s": 6,
+     "film": "bk_9861",
+     "from": 45,
+     "to": 48
+    },
+    {
+     "s": 7,
+     "film": "bk_9861",
+     "from": 262,
+     "to": 263.8
+    },
+    {
+     "s": 7,
+     "film": "bk_9861",
+     "from": 382,
+     "to": 385
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 183-B02092, Hanna Reitsch.jpg",
+     "y": 0.25,
+     "zoom": 1.5,
+     "x": 0.6
+    },
+    {
+     "s": 9,
+     "film": "bk_9861",
+     "from": 144.5,
+     "to": 148.0
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv B 145 Bild-F051625-0295, Verleihung des EK an Hanna Reitsch durch Hitler.jpg",
+     "zoom": 1.7,
+     "x": 0.75,
+     "y": 0.4
+    },
+    {
+     "s": 11,
+     "film": "eva",
+     "from": 77,
+     "to": 80.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "shots": [
+      {
+       "dur": 3.0,
+       "film": "wo755",
+       "from": 540,
+       "to": 543.0,
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 3.0,
+       "film": "wo755",
+       "from": 588.5,
+       "to": 591.5,
+       "sfx": "artillery"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ten Groups",
+   "mode": "action",
+   "stamp": [
+    "11 P.M."
+   ],
+   "sentences": [
+    "But at 11 p.m. on 1 May, everyone else has to walk.",
+    "SS General Wilhelm Mohnke, who commands the last defence of the government district, leads the first group.",
+    "With him go three secretaries, the cook and a doctor.",
+    "They start in the subway, but the way is blocked, and they have to climb back up into the street.",
+    "By morning they are hiding in a brewery, together with hundreds of other Germans.",
+    "Then the order comes that all German forces in Berlin must surrender.",
+    "Mohnke gives up, and that evening the Soviet officers treat him to a banquet.",
+    "At half past ten the guests are led into another room, and put under guard.",
+    "Mohnke spends the next ten years as a Soviet prisoner, six of them in solitary confinement.",
+    "Back in West Germany, he sells small trucks and trailers.",
+    "He is investigated for the killing of prisoners of war, but he is never charged, and he dies in 2001, aged 90."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "wo755",
+     "from": 270,
+     "to": 273,
+     "sfx": "low_rumble"
+    },
+    {
+     "s": 2,
+     "film": "wo755",
+     "from": 276,
+     "to": 279.5,
+     "sfx": "artillery"
+    },
+    {
+     "s": 2,
+     "film": "kl_ruins",
+     "from": 512,
+     "to": 515
+    },
+    {
+     "s": 3,
+     "film": "wo755",
+     "from": 87,
+     "to": 90,
+     "sfx": "explosion_far"
+    },
+    {
+     "s": 4,
+     "file": "Fotothek df pk 0000128 032.jpg",
+     "zoom": 1.15,
+     "y": 0.6
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-R71639, Berlin, Panzersperre am Potsdamer Platz.jpg",
+     "zoom": 1.1,
+     "label": "POTSDAMER PLATZ"
+    },
+    {
+     "s": 5,
+     "film": "wo755",
+     "from": 304.5,
+     "to": 307.5
+    },
+    {
+     "s": 6,
+     "film": "bk_9861",
+     "from": 63,
+     "to": 67
+    },
+    {
+     "s": 7,
+     "film": "bk_9880",
+     "from": 200,
+     "to": 203.5
+    },
+    {
+     "s": 8,
+     "film": "al_berlin",
+     "from": 119.2,
+     "to": 122.4
+    },
+    {
+     "s": 9,
+     "file": "На Лубянке.jpg",
+     "zoom": 1.1,
+     "label": "LUBYANKA, MOSCOW",
+     "note": "10 YEARS"
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv B 145 Bild-F005099-0018, Lager Friedland, Kriegsheimkehrer in Büro.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 11,
+     "film": "kl_ruins",
+     "from": 372,
+     "to": 375.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "shots": [
+      {
+       "dur": 3.0,
+       "film": "wo755",
+       "from": 281,
+       "to": 284.0,
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 3.0,
+       "film": "wo755",
+       "from": 313,
+       "to": 316.0,
+       "sfx": "ov/machine_gun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Cook",
+   "mode": "people",
+   "stamp": [
+    "PRINZENALLEE"
+   ],
+   "sentences": [
+    "But in the brewery on Prinzenallee, Mohnke gives four women one last mission.",
+    "They are to slip through the Soviet lines with a report for Admiral Karl Dönitz, Hitler's successor.",
+    "One of them is Constanze Manziarly, an Austrian of 25, and Hitler's last cook.",
+    "She had planned to be a teacher, and she compared this job to having one foot in the grave.",
+    "After Hitler's death she even cooked a meal for him, so that nobody would suspect he was gone.",
+    "Now she wears a German army jacket, and that is dangerous, so she goes to look for civilian clothes.",
+    "The secretary Traudl Junge waits for her, and by one of her accounts, she sees two Soviet soldiers leading her towards the subway.",
+    "Junge tries to stop them, but they push her back.",
+    "\"They want to see my papers,\" says the cook, and she is gone.",
+    "Her father asks one survivor after another, but none of them can tell him where she is.",
+    "In 1963, officials in Innsbruck declare her dead, with a note that she was taken away by the Russians.",
+    "What happened to Constanze Manziarly after that day, nobody knows."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "wo755",
+     "from": 343,
+     "to": 346
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-V00538-3, Karl Dönitz, Adolf Hitler.jpg",
+     "zoom": 1.35,
+     "x": 0.25,
+     "y": 0.35,
+     "label": "KARL DÖNITZ AND HITLER"
+    },
+    {
+     "s": 3,
+     "film": "wo755",
+     "from": 330.2,
+     "to": 332.4,
+     "note": "HITLER'S LAST COOK"
+    },
+    {
+     "s": 3,
+     "film": "bk_4987",
+     "from": 190,
+     "to": 192.5
+    },
+    {
+     "s": 4,
+     "film": "eva",
+     "from": 440,
+     "to": 444,
+     "label": "BERGHOF"
+    },
+    {
+     "s": 5,
+     "film": "eva",
+     "from": 264,
+     "to": 268
+    },
+    {
+     "s": 6,
+     "file": "Fotothek df pk 0000126 029 Flüchtlinge mit Handwagen.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "chanc",
+     "from": 154,
+     "to": 157.5
+    },
+    {
+     "s": 7,
+     "film": "bk_4987",
+     "from": 82,
+     "to": 86
+    },
+    {
+     "s": 8,
+     "film": "bk_4987",
+     "from": 96,
+     "to": 100
+    },
+    {
+     "s": 9,
+     "file": "Fotothek df pk 0000128 050.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 10,
+     "film": "bk_9861",
+     "from": 342,
+     "to": 346
+    },
+    {
+     "s": 11,
+     "film": "bk_9861",
+     "from": 421,
+     "to": 425,
+     "note": "DECLARED DEAD"
+    },
+    {
+     "s": 12,
+     "film": "bk_4987",
+     "from": 187,
+     "to": 189.8
+    },
+    {
+     "s": 12,
+     "film": "bk_9861",
+     "from": 100,
+     "to": 103
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "shots": [
+      {
+       "dur": 3.0,
+       "film": "bk_4987",
+       "from": 205,
+       "to": 208.0,
+       "sfx": "low_rumble"
+      },
+      {
+       "dur": 3.0,
+       "film": "bk_4987",
+       "from": 198,
+       "to": 201.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Secretaries",
+   "mode": "people",
+   "stamp": [
+    "RIVER ELBE"
+   ],
+   "sentences": [
+    "But the other three women reach the River Elbe, and there the war ends for each of them in a different way.",
+    "Else Krüger, the secretary of Martin Bormann, gets through to the British.",
+    "They question her, and in December 1947 she marries her interrogator.",
+    "The woman from the bunker spends her married life in Wallasey, in England, as Else James.",
+    "Gerda Christian is caught by the Americans in March 1946.",
+    "That same year she divorces her husband, an air force general, because he had not stayed in the bunker with her.",
+    "Traudl Junge cannot get through to the west, and goes back to Berlin under a false name.",
+    "She is arrested in June, but by the end of the year she is out of prison.",
+    "Junge had typed Hitler's will, and for years she says that she knew nothing of his crimes.",
+    "Then, in Munich, she walks past a plaque for Sophie Scholl, a young woman of her generation who was executed.",
+    "Her memoir comes out in 2002, and she dies that February, at the age of 81."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "wo755",
+     "from": 326,
+     "to": 328.6
+    },
+    {
+     "s": 1,
+     "film": "wg_752",
+     "from": 330,
+     "to": 333
+    },
+    {
+     "s": 2,
+     "film": "ng_vru",
+     "from": 332.6,
+     "to": 335.6
+    },
+    {
+     "s": 3,
+     "film": "bk_9861",
+     "from": 436,
+     "to": 440,
+     "note": "SHE MARRIED HIM"
+    },
+    {
+     "s": 4,
+     "film": "bk_9861",
+     "from": 330,
+     "to": 333.5
+    },
+    {
+     "s": 5,
+     "film": "bk_9880",
+     "from": 119,
+     "to": 122.5
+    },
+    {
+     "s": 6,
+     "film": "bk_9880",
+     "from": 268,
+     "to": 271.5
+    },
+    {
+     "s": 7,
+     "film": "wg_752",
+     "from": 363,
+     "to": 366
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 183-R98828, Berlin, Panzersperre.jpg",
+     "zoom": 1.1,
+     "label": "BERLIN · 1945"
+    },
+    {
+     "s": 8,
+     "film": "bk_9880",
+     "from": 241.5,
+     "to": 245.0
+    },
+    {
+     "s": 9,
+     "film": "kl_ruins",
+     "from": 345,
+     "to": 349,
+     "note": "HITLER'S WILL"
+    },
+    {
+     "s": 10,
+     "film": "ng_vru",
+     "from": 143,
+     "to": 147,
+     "label": "MUNICH"
+    },
+    {
+     "s": 11,
+     "film": "eva",
+     "from": 480,
+     "to": 483.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "It was no excuse that I had been so young. I could perhaps have tried to find out about things.",
+      "name": "TRAUDL JUNGE",
+      "role": "HITLER'S SECRETARY"
+     },
+     "shots": [
+      {
+       "dur": 2.8,
+       "film": "ng_vru",
+       "from": 147.8,
+       "to": 150.6
+      },
+      {
+       "dur": 2.3,
+       "film": "ng_vru",
+       "from": 150.9,
+       "to": 153.2
+      },
+      {
+       "dur": 2.6,
+       "film": "kl_ruins",
+       "from": 351,
+       "to": 353.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Chauffeur",
+   "mode": "people",
+   "stamp": [
+    "BERCHTESGADEN"
+   ],
+   "sentences": [
+    "But Hitler's driver is heading for Berchtesgaden, the old mountain home of his boss.",
+    "Erich Kempka is the man who brought the petrol to burn Hitler's body.",
+    "On the night of the breakout he finds some foreign workers in a shed, and swaps his uniform for civilian clothes.",
+    "Then Soviet soldiers walk in.",
+    "A Yugoslav girl tells them that Kempka is her husband.",
+    "The soldiers bring out the vodka, and Hitler's driver has to drink to the Soviet victory.",
+    "The same girl leads him through the checkpoints, and by 30 May he is in Wittenberg.",
+    "In Munich he gets new papers, and then he goes up into the mountains.",
+    "On 20 June, American soldiers catch him there.",
+    "He is the first witness in their hands who can confirm that Hitler is dead.",
+    "Almost thirty years later, he admits that he told his interrogators whatever they wanted to hear.",
+    "And his memoir has a title like a confession: I cremated Adolf Hitler."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "eva",
+     "from": 13,
+     "to": 16.5
+    },
+    {
+     "s": 2,
+     "file": "Hitler Polen Sep. 39 Josef Gierse.JPG",
+     "zoom": 1.1,
+     "label": "HITLER AND KEMPKA · POLAND 1939"
+    },
+    {
+     "s": 2,
+     "film": "eva",
+     "from": 803,
+     "to": 806
+    },
+    {
+     "s": 3,
+     "film": "bk_9861",
+     "from": 110.5,
+     "to": 114.5
+    },
+    {
+     "s": 4,
+     "film": "bk_9880",
+     "from": 204.6,
+     "to": 207.6
+    },
+    {
+     "s": 5,
+     "film": "bk_4987",
+     "from": 87,
+     "to": 90
+    },
+    {
+     "s": 6,
+     "film": "bk_9880",
+     "from": 152,
+     "to": 155.5,
+     "note": "VODKA"
+    },
+    {
+     "s": 7,
+     "map": {
+      "places": [
+       {
+        "label": "BERLIN",
+        "lat": 52.52,
+        "lon": 13.4,
+        "side": "red"
+       },
+       {
+        "label": "WITTENBERG",
+        "lat": 51.87,
+        "lon": 12.65,
+        "side": "blue",
+        "text": "left"
+       },
+       {
+        "label": "MUNICH",
+        "lat": 48.14,
+        "lon": 11.58,
+        "side": "blue",
+        "text": "left"
+       },
+       {
+        "label": "BERCHTESGADEN",
+        "lat": 47.63,
+        "lon": 13.0,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "red",
+        0.12
+       ],
+       [
+        2,
+        3,
+        "red",
+        0.15
+       ]
+      ],
+      "pad": 0.5
+     }
+    },
+    {
+     "s": 8,
+     "film": "al_berlin",
+     "from": 73,
+     "to": 76
+    },
+    {
+     "s": 9,
+     "film": "al_berlin",
+     "from": 141.8,
+     "to": 143.6,
+     "label": "BERCHTESGADEN · 1945"
+    },
+    {
+     "s": 9,
+     "film": "ng_vru",
+     "from": 325,
+     "to": 328
+    },
+    {
+     "s": 10,
+     "file": "Stars & Stripes & Hitler Dead2.jpg",
+     "zoom": 1.1,
+     "y": 0.1
+    },
+    {
+     "s": 11,
+     "film": "eva",
+     "from": 811,
+     "to": 814.5
+    },
+    {
+     "s": 12,
+     "file": "Bundesarchiv Bild 183-V04744, Berlin, Garten der zerstörte Reichskanzlei.jpg",
+     "zoom": 1.1,
+     "label": "CHANCELLERY GARDEN"
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "audio": {
+      "src": "butler",
+      "from": 49.95,
+      "to": 54.95
+     },
+     "source": "UNIVERSAL NEWSREEL · JUNE 1945",
+     "shots": [
+      {
+       "dur": 2.6,
+       "film": "al_berlin",
+       "from": 97,
+       "to": 99.6,
+       "source": "UNIVERSAL NEWSREEL · JUNE 1945"
+      },
+      {
+       "dur": 2.4,
+       "film": "al_berlin",
+       "from": 102,
+       "to": 104.4,
+       "source": "UNIVERSAL NEWSREEL · JUNE 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Pilot",
+   "mode": "people",
+   "stamp": [
+    "10 JUNE",
+    "1945"
+   ],
+   "sentences": [
+    "But on 10 June 1945, Hitler's pilot loses part of his right leg, as a prisoner of the Soviets.",
+    "Hans Baur first flew Hitler in 1932, and in the last days he kept a small plane ready for him.",
+    "On 29 April he pleaded with Hitler to fly out, and got a portrait of Frederick the Great instead.",
+    "In the breakout he is shot in the legs, and the Soviets take him to Moscow.",
+    "They believe that he helped Hitler to escape.",
+    "His interrogators accuse him of flying Hitler to safety in Spain.",
+    "Baur answers that he never even saw the body.",
+    "They also ask about the Amber Room, the treasure plundered near Leningrad.",
+    "And in prison, he tells two other men from the bunker: never say what really happened.",
+    "He comes home in October 1955, after ten years.",
+    "Two years later he writes his memoirs, and calls them: I flew the mighty of the Earth."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Hans Baur.jpg",
+     "reveal": [
+      0.6,
+      0.2
+     ],
+     "name": "HANS BAUR",
+     "role": "HITLER'S PILOT"
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 146-1983-028-04, Berlin, Neue Reichskanzlei nach Luftangriff.jpg",
+     "zoom": 1.1,
+     "label": "REICH CHANCELLERY · 1945"
+    },
+    {
+     "s": 3,
+     "film": "eva",
+     "from": 822,
+     "to": 825.5
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 146-1979-105-02, Berlin, Ehrenhof der Neuen Reichskanzlei.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "map": {
+      "places": [
+       {
+        "label": "BERLIN",
+        "lat": 52.52,
+        "lon": 13.4,
+        "side": "red",
+        "text": "left"
+       },
+       {
+        "label": "POZNAN",
+        "lat": 52.41,
+        "lon": 16.93,
+        "side": "blue"
+       },
+       {
+        "label": "MOSCOW",
+        "lat": 55.75,
+        "lon": 37.62,
+        "side": "blue"
+       }
+      ],
+      "routes": [
+       [
+        0,
+        1,
+        "red",
+        0.1
+       ],
+       [
+        1,
+        2,
+        "red",
+        0.15
+       ]
+      ],
+      "pad": 0.3
+     }
+    },
+    {
+     "s": 5,
+     "film": "bk_9880",
+     "from": 292,
+     "to": 295
+    },
+    {
+     "s": 6,
+     "file": "Hans Baur.jpg",
+     "zoom": 1.5,
+     "y": 0.25,
+     "note": "FLOWN TO SPAIN?"
+    },
+    {
+     "s": 7,
+     "film": "chanc",
+     "from": 435,
+     "to": 438.5
+    },
+    {
+     "s": 8,
+     "film": "al_berlin",
+     "from": 138,
+     "to": 141.3
+    },
+    {
+     "s": 9,
+     "film": "bk_9880",
+     "from": 276.5,
+     "to": 279.5
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv B 145 Bild-F003023-0009, Lager Friedland, suchende Angehörige.jpg",
+     "zoom": 1.05,
+     "label": "FRIEDLAND CAMP · OCTOBER 1955"
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv B 145 Bild-F003028-0001, Lager Friedland, Ankunft von Kriegsheimkehrern.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv B 145 Bild-F005107-0002, Lager Friedland, Kriegsheimkehrer.jpg",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "title": "Stalin's Question",
+   "mode": "people",
+   "stamp": [
+    "MOSCOW"
+   ],
+   "sentences": [
+    "But in Moscow, one question matters more than any other: is Hitler really dead?",
+    "In July 1945, Stalin says that Hitler is living in Spain or Argentina.",
+    "Two men in his prisons know better.",
+    "Heinz Linge, a former bricklayer, was Hitler's valet.",
+    "Otto Günsche, his adjutant, stood guard at the door on the last afternoon.",
+    "The Soviets torture them, keep them in solitary confinement, and then put them in one cell.",
+    "Together they have to supply the details for a secret book about Hitler.",
+    "It is written for one reader, Joseph Stalin, who gets it at the end of December 1949.",
+    "The British have the answer long before that.",
+    "A young historian, Hugh Trevor-Roper, questions people from the bunker under the name of Major Oughton, and publishes his book in 1947.",
+    "Linge is released in 1955 and Günsche in 1956, and at last the West can question them both.",
+    "That year, West Germany issues a death certificate for Adolf Hitler."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "al_big",
+     "from": 83,
+     "to": 86.5
+    },
+    {
+     "s": 2,
+     "file": "Joseph Stalin 1945.jpg",
+     "zoom": 1.15,
+     "y": 0.25,
+     "label": "JOSEPH STALIN · 1945"
+    },
+    {
+     "s": 3,
+     "file": "На Лубянке.jpg",
+     "zoom": 1.4,
+     "x": 0.6
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 146-1982-044-11, Heinz Linge.jpg",
+     "reveal": [
+      0.6,
+      0.2
+     ],
+     "name": "HEINZ LINGE",
+     "role": "HITLER'S VALET"
+    },
+    {
+     "s": 5,
+     "film": "kl_ruins",
+     "from": 505,
+     "to": 508.4
+    },
+    {
+     "s": 6,
+     "film": "bk_9880",
+     "from": 243.3,
+     "to": 246.5
+    },
+    {
+     "s": 6,
+     "film": "bk_9880",
+     "from": 272,
+     "to": 275
+    },
+    {
+     "s": 7,
+     "film": "chanc",
+     "from": 293.8,
+     "to": 297.2,
+     "note": "SECRET BOOK"
+    },
+    {
+     "s": 8,
+     "file": "Joseph Stalin 1945.jpg",
+     "zoom": 1.5,
+     "y": 0.2
+    },
+    {
+     "s": 9,
+     "film": "bk_9861",
+     "from": 72,
+     "to": 75.5
+    },
+    {
+     "s": 10,
+     "file": "Hugh Trevor-Roper (1975).jpg",
+     "y": 0.25,
+     "zoom": 1.1,
+     "name": "HUGH TREVOR-ROPER",
+     "role": "'MAJOR OUGHTON'"
+    },
+    {
+     "s": 10,
+     "film": "chanc",
+     "from": 438,
+     "to": 441
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv B 145 Bild-F003028-0007, Lager Friedland, suchende Angehörige.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv Bild 146-1987-053-38, Lager Friedland, Ankunft von Kriegsheimkehrern.jpg",
+     "zoom": 1.1,
+     "y": 0.3
+    },
+    {
+     "s": 12,
+     "film": "kl_ruins",
+     "from": 409,
+     "to": 413,
+     "note": "1956"
+    }
+   ]
+  },
+  {
+   "title": "The Man in Lübeck",
+   "mode": "people",
+   "stamp": [
+    "LÜBECK",
+    "1945"
+   ],
+   "sentences": [
+    "But in December 1945, the Americans arrest a man in Lübeck who calls himself Erich Siewert.",
+    "His real name is Artur Axmann, and he led the Hitler Youth.",
+    "In the breakout he walked along the railway tracks with Martin Bormann and an SS doctor.",
+    "They went separate ways, but Axmann ran into a Soviet patrol and turned back.",
+    "On a bridge near Lehrter station, in the moonlight, he saw both of them dead.",
+    "Without a body there is no proof, so Bormann is tried and sentenced at Nuremberg in his absence.",
+    "For years people report him everywhere, from Denmark to Australia, and West Germany offers a reward of 100,000 marks.",
+    "Then, in December 1972, workers near the old station dig up two skeletons.",
+    "A retired postal worker had named a spot only 12 metres away.",
+    "Axmann had told the truth.",
+    "He himself was sentenced to three years and three months, and later fined for indoctrinating German youth."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Arthur Axmann in Nürnberg.jpg",
+     "zoom": 1.05,
+     "label": "ARTUR AXMANN UNDER QUESTIONING"
+    },
+    {
+     "s": 2,
+     "file": "Artur Axmann.jpg",
+     "y": 0.25,
+     "zoom": 1.1,
+     "name": "ARTUR AXMANN",
+     "role": "HITLER YOUTH LEADER"
+    },
+    {
+     "s": 2,
+     "film": "wo755",
+     "from": 152,
+     "to": 155
+    },
+    {
+     "s": 3,
+     "film": "chanc",
+     "from": 160,
+     "to": 163.5
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 183-R14128A, Martin Bormann (3x4 cropped) (2).jpg",
+     "y": 0.25,
+     "zoom": 1.1,
+     "label": "MARTIN BORMANN"
+    },
+    {
+     "s": 4,
+     "film": "bk_9861",
+     "from": 125.5,
+     "to": 128.0
+    },
+    {
+     "s": 5,
+     "film": "bk_9880",
+     "from": 286,
+     "to": 289.5
+    },
+    {
+     "s": 6,
+     "film": "nz_guilty",
+     "from": 26,
+     "to": 28.6
+    },
+    {
+     "s": 6,
+     "film": "nz_guilty",
+     "from": 69,
+     "to": 72.5,
+     "note": "IN HIS ABSENCE"
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 183-R14128A, Martin Bormann (3x4 cropped) (2).jpg",
+     "y": 0.2,
+     "zoom": 1.5,
+     "note": "100,000 MARKS"
+    },
+    {
+     "s": 7,
+     "film": "bk_9880",
+     "from": 134,
+     "to": 137
+    },
+    {
+     "s": 8,
+     "film": "chanc",
+     "from": 92,
+     "to": 95.5
+    },
+    {
+     "s": 9,
+     "film": "bk_9861",
+     "from": 80,
+     "to": 83.5
+    },
+    {
+     "s": 10,
+     "file": "Arthur Axmann in Nürnberg.jpg",
+     "zoom": 1.7,
+     "x": 0.3,
+     "y": 0.25
+    },
+    {
+     "s": 11,
+     "file": "Bundesarchiv Bild 183-G0627-500-001, Auszeichnung des Hitlerjungen Willi Hübner.jpg",
+     "zoom": 1.15,
+     "y": 0.25
+    }
+   ]
+  },
+  {
+   "title": "The Last Man Out",
+   "mode": "people",
+   "stamp": [
+    "2 MAY",
+    "1945"
+   ],
+   "sentences": [
+    "But on the morning of 2 May 1945, two men are still at work in the bunker.",
+    "Rochus Misch, the telephone operator, is finally allowed to go.",
+    "The mechanic, Johannes Hentschel, stays, because the wounded in the hospital above need his power and water.",
+    "They exchange letters to their wives, in case one of them does not make it.",
+    "Misch takes the subway tunnels, and is soon caught.",
+    "Hentschel waits with his machines, until Red Army soldiers walk in and he surrenders.",
+    "He is a free man in 1949.",
+    "Misch is tortured in Moscow, spends eight years in labour camps, and comes home on the last day of 1953.",
+    "He takes over a small painting and decorating shop in Berlin.",
+    "His daughter Brigitta supports Jewish causes, and she is disappointed that he shows no remorse.",
+    "To the end of his life, he defends his old boss.",
+    "In June 2006, a board goes up in a quiet street, to mark where the bunker was, and Misch is there to see it.",
+    "He dies in 2013, aged 96, the last of Hitler's staff from the bunker.",
+    "Where the emergency exit once opened into the garden, there is now a car park."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "kl_ruins",
+     "from": 450.5,
+     "to": 454.5
+    },
+    {
+     "s": 2,
+     "film": "wo755",
+     "from": 263,
+     "to": 266
+    },
+    {
+     "s": 3,
+     "film": "wo755",
+     "from": 334,
+     "to": 338,
+     "note": "POWER AND WATER"
+    },
+    {
+     "s": 4,
+     "film": "bk_9861",
+     "from": 426,
+     "to": 429.5
+    },
+    {
+     "s": 5,
+     "file": "Fotothek df pk 0000128 032.jpg",
+     "zoom": 1.4,
+     "y": 0.35
+    },
+    {
+     "s": 6,
+     "film": "bk_9880",
+     "from": 201,
+     "to": 204
+    },
+    {
+     "s": 6,
+     "file": "Winston Churchill As Prime Minister 1940-1945 BU8961.jpg",
+     "zoom": 1.1,
+     "y": 0.6,
+     "label": "CHURCHILL AT THE BUNKER · JULY 1945"
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv B 145 Bild-F005102-0007, Lager Friedland, wartende Kriegsheimkehrer.jpg",
+     "zoom": 1.15,
+     "y": 0.5
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv B 145 Bild-F003028-0001, Lager Friedland, Ankunft von Kriegsheimkehrern.jpg",
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.4
+    },
+    {
+     "s": 8,
+     "film": "bk_4987",
+     "from": 107,
+     "to": 110
+    },
+    {
+     "s": 9,
+     "film": "chanc",
+     "from": 20,
+     "to": 24
+    },
+    {
+     "s": 10,
+     "film": "bk_9861",
+     "from": 90,
+     "to": 93.5
+    },
+    {
+     "s": 11,
+     "film": "kl_ruins",
+     "from": 425,
+     "to": 428
+    },
+    {
+     "s": 12,
+     "file": "Berlin - Fuehrerbunker place.jpg",
+     "zoom": 1.05,
+     "label": "BERLIN"
+    },
+    {
+     "s": 13,
+     "file": "Bundesarchiv Bild 183-08106-0004, Berlin, Reichskanzlei, Trümmer, Ruine.jpg",
+     "zoom": 1.15,
+     "y": 0.4
+    },
+    {
+     "s": 14,
+     "file": "Site of Fuhrerbunker in 2005.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "audio": {
+      "src": "control",
+      "from": 60.65,
+      "to": 63.95
+     },
+     "source": "UNITED NEWS · JUNE 1945",
+     "shots": [
+      {
+       "dur": 3.4,
+       "film": "bk_un67",
+       "from": 178,
+       "to": 181.4,
+       "source": "UNITED NEWS · JUNE 1945"
+      }
+     ]
+    },
+    {
+     "after": 11,
+     "quote": {
+      "text": "He was no brute. He was no monster. He was no superman.",
+      "name": "ROCHUS MISCH",
+      "role": "HITLER'S BODYGUARD"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "file": "MISCH-Rochus.jpg"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
