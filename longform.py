@@ -13,7 +13,7 @@ an outro for the end screen.
 Run: python longform.py (L_STORY=stories/long/x.json, DRY_RUN=1 = no upload);
      python longform.py check stories/long/x.json sources/a.txt [b.txt ...]  -> story check against the full articles.
 """
-import hashlib, json, math, pathlib, random, re, shutil, subprocess, sys
+import hashlib, json, math, os, pathlib, random, re, shutil, subprocess, sys
 
 import requests
 
@@ -322,8 +322,15 @@ def pack_voice(voice, text, path):
     key = hashlib.sha1(f"{voice}|{text}".encode()).hexdigest()[:16]
     mp3, js = VOICE_PACK / f"{key}.mp3", VOICE_PACK / f"{key}.json"
     if mp3.exists() and js.exists():
-        shutil.copy(mp3, path)
-        return [tuple(w) for w in json.loads(js.read_text(encoding="utf-8"))]
+        try:                                           # Dec 24: a PC that went off mid-write left both files full of
+            words = [tuple(w) for w in json.loads(js.read_text(encoding="utf-8"))]      # zero bytes: voice it again
+            with open(mp3, "rb") as f:
+                if words and f.read(4096).strip(b"\0"):
+                    shutil.copy(mp3, path)
+                    return words
+        except ValueError:
+            pass
+        print(f"voice pack: {key} is damaged, voicing it again: {text[:60]}")
     import voice_c5
     try:
         voice_c5.health()
@@ -332,8 +339,14 @@ def pack_voice(voice, text, path):
                          f"({type(e).__name__}): render the story on Andrii's PC first and commit voice/")
     words = voice_c5.speak(text, path, voice=voice)
     VOICE_PACK.mkdir(exist_ok=True)
-    shutil.copy(path, mp3)
-    js.write_text(json.dumps([[w, round(float(t), 3)] for w, t in words]), encoding="utf-8")
+    for dst, data in ((mp3, pathlib.Path(path).read_bytes()),
+                      (js, json.dumps([[w, round(float(t), 3)] for w, t in words]).encode("utf-8"))):
+        tmp = dst.with_suffix(dst.suffix + ".part")    # whole or not at all
+        with open(tmp, "wb") as f:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, dst)
     return words
 
 
