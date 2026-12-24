@@ -1,0 +1,1953 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Schutzstaffel",
+ "sources": [
+  "Schutzstaffel",
+  "Heinrich Himmler",
+  "Theodor Eicke",
+  "Odilo Globocnik",
+  "Oskar Dirlewanger",
+  "Ernst Kaltenbrunner",
+  "Reinhard Heydrich",
+  "Friedrich Jeckeln",
+  "Rudolf Höss",
+  "Jürgen Stroop",
+  "Oswald Pohl",
+  "Kurt Meyer",
+  "Sepp Dietrich",
+  "Karl Wolff",
+  "Robert H. Jackson",
+  "Nuremberg trials"
+ ],
+ "title": "How Every Feared SS Commander Died",
+ "question": "Who got off too lightly: Kurt Meyer, Sepp Dietrich or Karl Wolff?",
+ "summary": "Eicke shot down near Kharkov, Globocnik's cyanide, Dirlewanger's grave opened in 1960, Kaltenbrunner given away by an embrace, Jeckeln hanged in Riga, the commandant of Auschwitz betrayed by his wedding ring, Stroop and his cellmate, Pohl in Landsberg, and the ones who went free: Kurt Meyer, Sepp Dietrich and Karl Wolff. How the most feared commanders of the SS ended, told with US Army film of the trials and the voices of Nuremberg.",
+ "tags": [
+  "SS commanders",
+  "Waffen-SS",
+  "how they died",
+  "Heinrich Himmler",
+  "Kaltenbrunner",
+  "Dirlewanger",
+  "Rudolf Hoss",
+  "Jurgen Stroop",
+  "Sepp Dietrich",
+  "Kurt Meyer",
+  "Karl Wolff",
+  "Nuremberg trials",
+  "war criminals",
+  "WW2 history",
+  "WW2 documentary"
+ ],
+ "pronounce": {
+  "Eicke": "Eye-ke",
+  "Theodor": "Tay-oh-dor",
+  "Totenkopf": "Toh-ten-kopf",
+  "Storch": "Shtorkh",
+  "Kharkov": "Har-kov",
+  "Le Paradis": "Luh Pa-ra-dee",
+  "Globocnik": "Glo-botch-nik",
+  "Odilo": "Oh-dee-lo",
+  "Carinthia": "Ka-rin-thee-a",
+  "Paternion": "Pa-ter-nee-on",
+  "Belzec": "Bel-zhets",
+  "Sobibor": "So-bee-bor",
+  "Treblinka": "Tre-blin-ka",
+  "Dirlewanger": "Deer-le-vang-er",
+  "Altshausen": "Alts-how-zen",
+  "Kaltenbrunner": "Kal-ten-broon-er",
+  "Heydrich": "High-drikh",
+  "Altaussee": "Alt-ow-say",
+  "Mauthausen": "Mowt-how-zen",
+  "Nuremberg": "Nyoo-rem-berg",
+  "Jeckeln": "Yek-eln",
+  "Babi Yar": "Ba-bee Yar",
+  "Rumbula": "Room-boo-la",
+  "Riga": "Ree-ga",
+  "Halbe": "Hal-be",
+  "Gottrupel": "Got-troo-pel",
+  "Höss": "Hurss",
+  "Hanns": "Hans",
+  "Stroop": "Shtrohp",
+  "Jürgen": "Yoor-gen",
+  "Kazimierz Moczarski": "Ka-zhee-myesh Mo-char-skee",
+  "Moczarski": "Mo-char-skee",
+  "Oswald": "Oz-valt",
+  "Pohl": "Pole",
+  "Landsberg": "Lants-berg",
+  "Meyer": "My-er",
+  "Abbaye Ardenne": "Ab-bay Ar-den",
+  "Vokes": "Vohks",
+  "Dietrich": "Deet-rikh",
+  "Waffen": "Vaf-fen",
+  "Malmedy": "Mal-may-dee",
+  "Dachau": "Dakh-ow",
+  "Wolff": "Volf",
+  "Eichmann": "Eyekh-man",
+  "Himmler": "Him-ler"
+ },
+ "films": {
+  "ss_jack": {
+   "url": "https://archive.org/download/ADC-6094/ADC-6094.mov",
+   "mono": true,
+   "credit": "War Crimes Trials, Nuremberg, July 1946 (Justice Jackson's closing speech): US Army Signal Corps / NARA ADC-6094 (public domain, via Internet Archive)"
+  },
+  "ss_kwit": {
+   "url": "https://archive.org/download/ADC-5850/ADC-5850.mov",
+   "mono": true,
+   "credit": "War Crimes Trials, Nuremberg, 12 April 1946 (Kaltenbrunner testifies): US Army Signal Corps / NARA ADC-5850 (public domain, via Internet Archive)"
+  },
+  "ss_kdock": {
+   "url": "https://archive.org/download/ADC-5871/ADC-5871.mov",
+   "mono": true,
+   "credit": "War Crimes Trials, Nuremberg, 1946 (Kaltenbrunner in the dock): US Army Signal Corps / NARA ADC-5871 (public domain, via Internet Archive)"
+  },
+  "ss_himn": {
+   "url": "https://archive.org/download/ARC-39066/ARC-39066.mov",
+   "mono": true,
+   "credit": "United News, May 1945: Office of War Information / NARA 39066 (public domain, via Internet Archive)"
+  },
+  "ss_pohl": {
+   "url": "https://archive.org/download/111-adc-6440/111-adc-6440.mp4",
+   "mono": true,
+   "crop": "710:400:0:20",
+   "credit": "Pohl case, Nuremberg, March 1947: US Army Signal Corps / NARA 111-ADC-6440 (public domain, via Internet Archive)"
+  },
+  "ss_bunk": {
+   "url": "https://archive.org/download/ADC-6009b/ADC-6009b.mov",
+   "mono": true,
+   "credit": "SS compound and bunker, Dachau, May 1946: US Army Signal Corps / NARA ADC-6009b (public domain, via Internet Archive)"
+  },
+  "ss_land": {
+   "url": "https://archive.org/download/ADC-4196a/ADC-4196a.mov",
+   "mono": true,
+   "credit": "Landsberg prison, 30 April 1945: US Army Signal Corps / NARA ADC-4196a (public domain, via Internet Archive)"
+  },
+  "ss_mal": {
+   "url": "https://archive.org/download/ADC-6086/ADC-6086.mov",
+   "mono": true,
+   "credit": "Malmedy massacre trial, Dachau, 1946: US Army Signal Corps / NARA ADC-6086 (public domain, via Internet Archive)"
+  },
+  "ss_d45": {
+   "url": "https://archive.org/download/1945-10-22_Nazi_War_Criminal_Sentenced/1945-10-22_Nazi_War_Criminal_Sentenced.mp4",
+   "mono": true,
+   "crop": "596:336:4:50",
+   "credit": "Universal Newsreel, 22 October 1945 (public domain, via Internet Archive)"
+  },
+  "ss_w594": {
+   "url": "https://archive.org/download/1942-01-21-Die-Deutsche-Wochenschau-594/1942-01-21-DieDeutscheWochenschauNr.59422m18s720x544.mkv",
+   "mono": true,
+   "crop": "694:390:16:8",
+   "credit": "Die Deutsche Wochenschau 594 (January 1942) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w615": {
+   "url": "https://archive.org/download/1942-06-18-Die-Deutsche-Wochenschau-615/1942-06-18-DieDeutscheWochenschauNr.61529m17s720x544.mkv",
+   "mono": true,
+   "crop": "700:394:10:66",
+   "credit": "Die Deutsche Wochenschau 615 (June 1942) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w618": {
+   "url": "https://archive.org/download/1942-07-08-Die-Deutsche-Wochenschau-618/1942-07-08-DieDeutscheWochenschauNr.61831m05s720x544.mkv",
+   "mono": true,
+   "crop": "694:390:16:8",
+   "credit": "Die Deutsche Wochenschau 618 (July 1942) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w622": {
+   "url": "https://archive.org/download/1942-08-05-Die-Deutsche-Wochenschau-622/1942-08-05-DieDeutscheWochenschauNr.62224m26s720x544AuszugTonstoerungen.mkv",
+   "mono": true,
+   "crop": "630:354:20:130",
+   "credit": "Die Deutsche Wochenschau 622 (August 1942) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w654": {
+   "url": "https://archive.org/download/1943-03-17-Die-Deutsche-Wochenschau-654/1943-03-17-DieDeutscheWochenschauNr.65420m50s720x544.mkv",
+   "mono": true,
+   "crop": "700:394:10:66",
+   "credit": "Die Deutsche Wochenschau 654 (March 1943) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w719": {
+   "url": "https://archive.org/download/1944-06-14-Die-Deutsche-Wochenschau-719/1944-06-14-DieDeutscheWochenschauNr.71916m10s720x544.mkv",
+   "mono": true,
+   "crop": "700:394:10:66",
+   "credit": "Die Deutsche Wochenschau 719 (June 1944) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w729": {
+   "url": "https://archive.org/download/1944-08-23-Die-Deutsche-Wochenschau-729/1944-08-23-DieDeutscheWochenschauNr.72912m58s720x544.mkv",
+   "mono": true,
+   "crop": "700:394:10:70",
+   "credit": "Die Deutsche Wochenschau 729 (August 1944) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w731": {
+   "url": "https://archive.org/download/1944-09-06-Die-Deutsche-Wochenschau-731/1944-09-06-DieDeutscheWochenschauNr.73111m54s720x544.mkv",
+   "mono": true,
+   "crop": "700:394:10:70",
+   "credit": "Die Deutsche Wochenschau 731 (September 1944) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_w746": {
+   "url": "https://archive.org/download/1944-12-21-Die-Deutsche-Wochenschau-746/1944-12-21-DieDeutscheWochenschauNr.74613m17s720x544.mkv",
+   "mono": true,
+   "crop": "694:390:16:8",
+   "credit": "Die Deutsche Wochenschau 746 (December 1944) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ss_gcf": {
+   "url": "https://archive.org/download/GermanConfiscatedFilm/German%20Confiscated%20Film%201939-1945.mp4",
+   "mono": true,
+   "credit": "German Confiscated Film 1939-1945: US National Archives (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "jackson": {
+   "file": "Jackson Closing Speech Nuremberg July 1946.mp3",
+   "url": "https://archive.org/details/ADC-6094",
+   "speaker": "Justice Robert H. Jackson",
+   "date": "JULY 1946",
+   "credit": "Justice Robert H. Jackson, closing speech at Nuremberg, July 1946: US Army Signal Corps / NARA ADC-6094 (public domain, via Internet Archive)",
+   "text": "Kaltenbrunner, the grand inquisitor, took up the bloody mantle of Heydrich to stifle opposition and terrorize compliance",
+   "excerpt": "219.7-235 s of the reel's sound, highpass, light denoise, loudness normalised"
+  },
+  "kalt": {
+   "file": "Kaltenbrunner Testimony Nuremberg April 1946.mp3",
+   "url": "https://archive.org/details/ADC-5850",
+   "speaker": "Ernst Kaltenbrunner",
+   "date": "APRIL 1946",
+   "credit": "Ernst Kaltenbrunner testifies at Nuremberg, 12 April 1946: US Army Signal Corps / NARA ADC-5850 (public domain, via Internet Archive)",
+   "text": "Über den Zeitpunkt der Errichtung dieser beiden Konzentrationslager bin ich nicht orientiert.",
+   "excerpt": "628.8-637.1 s of the reel's sound"
+  },
+  "unhim": {
+   "file": "United News Himmler May 1945.mp3",
+   "url": "https://archive.org/details/ARC-39066",
+   "speaker": "United News narrator",
+   "date": "MAY 1945",
+   "credit": "United News, May 1945: Office of War Information / NARA 39066 (public domain, via Internet Archive)",
+   "text": "In Lüneburg lies the body of the most hated man in Europe, Heinrich Himmler, chief of the Nazi secret police and the savage SS troops.",
+   "excerpt": "350.1-358.4 s of the newsreel's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "ss_jack",
+   "from": 111.5,
+   "to": 114.3,
+   "stamp": [
+    "JULY",
+    "1946"
+   ],
+   "sfx": "low_rumble"
+  }
+ ],
+ "tone": [
+  "Bundesarchiv Bild 183-R99621, Heinrich Himmler.jpg",
+  "Bundesarchiv Bild 146-1974-160-13A, Theodor Eicke.jpg",
+  "Bundesarchiv Bild 146-2007-0188, Odilo Globocnik.jpg",
+  "Bundesarchiv Bild 183-S73495, Oskar Dirlewanger.jpg",
+  "FriedrichJeckeln.jpg",
+  "Friedrich Jeckeln in Soviet custody.JPG",
+  "Rudolf Höß immediately after his arrest in March 1946.jpg",
+  "Jürgen Stroop.jpg",
+  "Stroop-1951v.jpg",
+  "Pohl front.jpg",
+  "Bundesarchiv Bild 101III-Ludwig-006-19, Kurt Meyer.jpg",
+  "Bundesarchiv, Sepp Dietrich.jpg",
+  "Bundesarchiv Bild 146-1969-171-29, Karl Wolff.jpg"
+ ],
+ "whole": [
+  "Obwieszczenie Jurgen Stroop 23 kwietnia 1943.jpg",
+  "Pohl, Oswald.JPG",
+  "Landsberg Prison (west side).jpg"
+ ],
+ "trims": {
+  "Rudolf Höß in the Polish Court.jpg": [
+   0,
+   0,
+   0,
+   0.12
+  ],
+  "Rudolf Höß.jpg": [
+   0,
+   0,
+   0,
+   0.12
+  ],
+  "Jürgen Stroop Poland.jpg": [
+   0,
+   0.12,
+   0,
+   0
+  ]
+ },
+ "thumb": {
+  "file": "Bundesarchiv, Sepp Dietrich.jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Bundesarchiv Bild 183-R99621, Heinrich Himmler.jpg",
+  "file2": "Bundesarchiv Bild 183-S73495, Oskar Dirlewanger.jpg",
+  "grade": "tone",
+  "grade2": "tone",
+  "x": 0.5,
+  "y": 0.28,
+  "x2": 0.5,
+  "y2": 0.25,
+  "plates": "HIMMLER|DIRLEWANGER",
+  "words": "HOW THEY DIED",
+  "words_pos": "bottom",
+  "text": [
+   "HOW THEY DIED"
+  ],
+  "key": [
+   "DIED"
+  ],
+  "note": "the fate of every feared SS commander",
+  "variants": [
+   {
+    "layout": "nickname",
+    "file": "Rudolf Höß immediately after his arrest in March 1946.jpg",
+    "grade": "tone",
+    "x": 0.5,
+    "y": 0.3,
+    "sub": "BETRAYED BY HIS",
+    "key": "RING",
+    "words": "RUDOLF HÖSS · 1946"
+   },
+   {
+    "layout": "split",
+    "file": "Bundesarchiv, Sepp Dietrich.jpg",
+    "file2": "Jürgen Stroop.jpg",
+    "grade": "tone",
+    "grade2": "tone",
+    "x": 0.5,
+    "y": 0.28,
+    "x2": 0.5,
+    "y2": 0.3,
+    "plates": "DIETRICH|STROOP",
+    "words": "HOW THEY DIED",
+    "key": "",
+    "sub": "",
+    "words_pos": "bottom"
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "sscommanders_hoss",
+   "chapter": 6,
+   "sentences": [
+    "A gardener in northern Germany has a secret.",
+    "A British captain notices his wedding ring, and orders him to take it off.",
+    "Inside the ring is a name: Rudolf Höss."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 350.2,
+     "to": 352.09999999999997
+    },
+    {
+     "s": 2,
+     "film": "ss_bunk",
+     "from": 80,
+     "to": 84
+    },
+    {
+     "s": 3,
+     "file": "Rudolf Höß immediately after his arrest in March 1946.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.3
+    }
+   ],
+   "top": "BETRAYED BY|HIS RING",
+   "key": [
+    "RING"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "THE COMMANDANT OF",
+    "hidden": "AUSCHWITZ"
+   },
+   "end": "WHO WAS HE?",
+   "name": "The Gardener's Wedding Ring Gave Him Away"
+  },
+  {
+   "id": "sscommanders_meyer",
+   "chapter": 9,
+   "sentences": [
+    "A Canadian firing squad is ready to shoot an SS general.",
+    "The place is chosen, and so is the day.",
+    "Then a Canadian general makes his decision: prison for life."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Kurt Meyer detained.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "film": "ss_land",
+     "from": 116,
+     "to": 120
+    },
+    {
+     "s": 3,
+     "file": "MeyerTrial.jpg",
+     "zoom": 1.2
+    }
+   ],
+   "top": "SS GENERAL|TO BE SHOT",
+   "key": [
+    "SS"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "15,000",
+    "line": "PEOPLE AT HIS FUNERAL. WHY?"
+   },
+   "end": "WAS HE SHOT?",
+   "name": "The Firing Squad Was Ready for This SS General"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "people",
+   "sentences": [
+    "In July 1946, at Nuremberg, the American prosecutor Robert Jackson describes the men who led the terror of the SS.",
+    "The court declares the SS a criminal organisation, responsible for the murder of millions.",
+    "Its head, Heinrich Himmler, has already bitten on a cyanide pill, two days after he was detained.",
+    "But the men who carried out his orders are hiding on farms, in mountain huts and under false names. How many of them will ever pay?",
+    "The first of them never sees a court at all."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_jack",
+     "from": 14,
+     "to": 18,
+     "stamp": [
+      "NUREMBERG"
+     ]
+    },
+    {
+     "s": 2,
+     "film": "ss_kwit",
+     "from": 590,
+     "to": 594,
+     "note": "CRIMINAL"
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 183-R99621, Heinrich Himmler.jpg",
+     "reveal": [
+      0.7,
+      0.27
+     ],
+     "name": "HEINRICH HIMMLER",
+     "role": "HEAD OF THE SS"
+    },
+    {
+     "s": 4,
+     "film": "ss_bunk",
+     "from": 22,
+     "to": 26
+    },
+    {
+     "s": 4,
+     "film": "ss_bunk",
+     "from": 78,
+     "to": 81.5
+    },
+    {
+     "s": 5,
+     "film": "ss_w654",
+     "from": 1053,
+     "to": 1057
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "jackson",
+      "from": 0.2,
+      "to": 9.3
+     },
+     "source": "ROBERT H. JACKSON · CLOSING SPEECH, NUREMBERG, JULY 1946",
+     "shots": [
+      {
+       "dur": 5,
+       "film": "ss_jack",
+       "from": 209,
+       "to": 214,
+       "source": "ROBERT H. JACKSON · CLOSING SPEECH, NUREMBERG, JULY 1946"
+      },
+      {
+       "dur": 4.1,
+       "film": "ss_jack",
+       "from": 215,
+       "to": 219.1,
+       "source": "ROBERT H. JACKSON · CLOSING SPEECH, NUREMBERG, JULY 1946"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Man Who Built the Camps",
+   "mode": "action",
+   "stamp": [
+    "KHARKOV"
+   ],
+   "sentences": [
+    "But south of Kharkov, on 26 February 1943, Theodor Eicke, a division commander of the SS, is flying over the front.",
+    "Before the war, he shaped the whole system of the concentration camps, as their first inspector.",
+    "It was Eicke who introduced the striped clothes of the prisoners, and the death's head on the collars of the guards.",
+    "He told his men that any SS man with a soft heart should go to a monastery.",
+    "In 1940, soldiers of his Totenkopf Division murdered ninety-seven British prisoners at Le Paradis, in France.",
+    "One historian calls him a thug with no real military skill.",
+    "Now, at about half past four in the afternoon, his small Storch plane comes over the Soviet lines.",
+    "Anti-aircraft guns and rifles bring it down between two villages.",
+    "The Axis press calls him a hero, and one of his regiments receives his name.",
+    "When the Germans retreat, Himmler has his body moved to another cemetery in Ukraine.",
+    "It was never brought home, and the grave was probably destroyed by bulldozers."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_w654",
+     "from": 1077,
+     "to": 1079
+    },
+    {
+     "s": 1,
+     "film": "ss_w618",
+     "from": 50,
+     "to": 52,
+     "name": "THEODOR EICKE",
+     "role": "COMMANDER, SS DIVISION TOTENKOPF"
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 146-1974-160-13A, Theodor Eicke.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 3,
+     "film": "ss_bunk",
+     "from": 5,
+     "to": 9
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-B17532, Heinrich Himmler und Theodor Eicke.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 101III-Wiegand-116-03, Theodor Eicke.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "note": "97 PRISONERS"
+    },
+    {
+     "s": 6,
+     "film": "ss_w618",
+     "from": 43,
+     "to": 47
+    },
+    {
+     "s": 7,
+     "film": "ss_w654",
+     "from": 591,
+     "to": 593.5
+    },
+    {
+     "s": 8,
+     "film": "ss_w654",
+     "from": 1058.2,
+     "to": 1061.6000000000001
+    },
+    {
+     "s": 9,
+     "film": "ss_w618",
+     "from": 53,
+     "to": 55
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 146-1974-160-13A, Theodor Eicke.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.22
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 183-B17532, Heinrich Himmler und Theodor Eicke.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.3
+    },
+    {
+     "s": 11,
+     "film": "ss_w654",
+     "from": 1102.5,
+     "to": 1104.9
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "ss_w654",
+       "from": 1055,
+       "to": 1058,
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 3,
+       "film": "ss_w719",
+       "from": 933,
+       "to": 936
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Mountain Hut",
+   "mode": "people",
+   "stamp": [
+    "CARINTHIA"
+   ],
+   "sentences": [
+    "But in Carinthia, in Austria, on 31 May 1945, British soldiers climb a mountain to find a man who ran death camps.",
+    "Odilo Globocnik led Operation Reinhard, the murder of around one and a half million Jews.",
+    "The camps of Belzec, Sobibor and Treblinka were under his control.",
+    "He proposed to Himmler himself that people should be murdered as on an assembly line.",
+    "Now the soldiers find him in the high meadows, with seven other wanted Nazis.",
+    "He is taken down to Paternion, to be questioned.",
+    "Before the first question, he bites on a cyanide capsule.",
+    "Himmler had died in the same way, eight days before.",
+    "In the village, the priest reportedly refuses to have such a man in consecrated ground.",
+    "So he is buried outside the churchyard, next to the outer wall, without ceremony."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 263,
+     "to": 267
+    },
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 285,
+     "to": 287
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 146-2007-0188, Odilo Globocnik.jpg",
+     "reveal": [
+      0.7,
+      0.27
+     ],
+     "name": "ODILO GLOBOCNIK",
+     "role": "SS AND POLICE LEADER, LUBLIN"
+    },
+    {
+     "s": 3,
+     "file": "O Globocnik.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-45534-0005, Kz Mauthausen, Besuch Heinrich Himmler, Franz Ziereis.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "film": "ss_himn",
+     "from": 276,
+     "to": 280
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 183-2004-0920-500, Wien, Gauleiter Odilio Globocnik.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 7,
+     "film": "ss_himn",
+     "from": 364,
+     "to": 366.6
+    },
+    {
+     "s": 8,
+     "film": "ss_w746",
+     "from": 198,
+     "to": 199.6
+    },
+    {
+     "s": 8,
+     "film": "ss_gcf",
+     "from": 185,
+     "to": 187.6
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 183-S41858, Odilo Globocnik.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 10,
+     "file": "O Globocnik.jpg",
+     "zoom": 1.7,
+     "x": 0.5,
+     "y": 0.15
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "the vilest individual in the vilest organization ever known",
+      "name": "MICHAEL ALLEN",
+      "role": "HISTORIAN, ON GLOBOCNIK"
+     },
+     "shots": [
+      {
+       "dur": 5,
+       "film": "ss_bunk",
+       "from": 14.2,
+       "to": 19.2
+      }
+     ]
+    },
+    {
+     "after": 8,
+     "audio": {
+      "src": "unhim",
+      "from": 0.2,
+      "to": 8.1
+     },
+     "source": "UNITED NEWS · MAY 1945",
+     "shots": [
+      {
+       "dur": 3.9,
+       "film": "ss_himn",
+       "from": 256,
+       "to": 259.9,
+       "source": "UNITED NEWS · MAY 1945"
+      },
+      {
+       "dur": 4.0,
+       "film": "ss_w746",
+       "from": 170.6,
+       "to": 174.6,
+       "source": "UNITED NEWS · MAY 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Hunting Lodge",
+   "mode": "people",
+   "stamp": [
+    "ALTSHAUSEN"
+   ],
+   "sentences": [
+    "But near Altshausen, in southern Germany, a man in civilian clothes still hopes to disappear.",
+    "He is Oskar Dirlewanger, the commander of an SS unit first formed from convicted poachers.",
+    "In Belarus, his men locked villagers in barns, and set the barns on fire.",
+    "In Warsaw, in 1944, he was responsible for up to thirty thousand deaths, most of them civilians.",
+    "Even the SS general in command there wanted him removed from the city.",
+    "On 1 June 1945, the French authorities arrest him in a remote hunting lodge, under a false name.",
+    "A Jewish survivor of one of the camps has recognised him.",
+    "Within a week, he is dead.",
+    "Officially, the causes are natural; other reports say that he was beaten to death by Polish guards.",
+    "For years, rumours place him in Egypt, as a bodyguard of the president.",
+    "In 1960, the grave in Altshausen is opened.",
+    "The old war injuries on the skeleton match his.",
+    "He had been lying there since 1945."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 285,
+     "to": 287
+    },
+    {
+     "s": 1,
+     "file": "Oskar Dirlewanger in Heilbronn, 1937.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 183-S73495, Oskar Dirlewanger.jpg",
+     "reveal": [
+      0.7,
+      0.28
+     ],
+     "name": "OSKAR DIRLEWANGER",
+     "role": "COMMANDER, SS SPECIAL UNIT"
+    },
+    {
+     "s": 3,
+     "file": "SS-Obersturmbannführer Dirlewanger and Battalion Staff, 1943.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "film": "ss_w729",
+     "from": 385,
+     "to": 389,
+     "note": "30,000 DEATHS"
+    },
+    {
+     "s": 4,
+     "film": "ss_w731",
+     "from": 592,
+     "to": 596
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 183-R97906 Warschauer Aufstand, Straßenkampf, SS.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Bundesarchiv Bild 183-S73495, Oskar Dirlewanger.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 7,
+     "film": "ss_bunk",
+     "from": 98,
+     "to": 102
+    },
+    {
+     "s": 8,
+     "film": "ss_bunk",
+     "from": 31,
+     "to": 35
+    },
+    {
+     "s": 9,
+     "film": "ss_bunk",
+     "from": 176,
+     "to": 180
+    },
+    {
+     "s": 9,
+     "file": "SS-Obersturmbannführer Dirlewanger and Battalion Staff, 1943.jpg",
+     "zoom": 1.5,
+     "x": 0.45,
+     "y": 0.35
+    },
+    {
+     "s": 10,
+     "file": "Oskar Dirlewanger in Heilbronn, 1937.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 11,
+     "file": "Grave of Oskar Dirlewanger in 1960.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 12,
+     "film": "ss_w731",
+     "from": 608,
+     "to": 610.5
+    },
+    {
+     "s": 13,
+     "file": "Grave of Oskar Dirlewanger in 1960.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.6
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "ss_w731",
+       "from": 619,
+       "to": 622,
+       "sfx": "fire_burning"
+      },
+      {
+       "dur": 3,
+       "film": "ss_w729",
+       "from": 393,
+       "to": 396
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Doctor in the Cabin",
+   "mode": "people",
+   "stamp": [
+    "12 MAY",
+    "1945"
+   ],
+   "sentences": [
+    "But on 12 May 1945, in a cabin high above the Austrian town of Altaussee, the head of the SS security office says that he is a doctor.",
+    "Ernst Kaltenbrunner took over the office of Reinhard Heydrich, who was killed by Czech and Slovak soldiers in Prague.",
+    "An American patrol has climbed for six hours in the dark, over mountains and ice, to reach him.",
+    "He comes out without a shot, and shows false papers.",
+    "It almost works.",
+    "But when the prisoners are led into the town, his mistress sees him, calls out, and embraces him.",
+    "At Nuremberg, he denies almost everything.",
+    "He even says that he never visited the camp of Mauthausen, but there are documents of his visit.",
+    "People in the courtroom laugh.",
+    "On 16 October 1946, he is hanged."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 101III-Zschaeckel-112-08A, Wien, TFK-Schule, Krüger, Kaltenbrunner.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 1,
+     "file": "Bundesarchiv Bild 101III-Zschaeckel-112-08A, Wien, TFK-Schule, Krüger, Kaltenbrunner.jpg",
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.35,
+     "name": "ERNST KALTENBRUNNER",
+     "role": "HEAD OF THE REICH SECURITY MAIN OFFICE"
+    },
+    {
+     "s": 2,
+     "film": "ss_w615",
+     "from": 218,
+     "to": 220
+    },
+    {
+     "s": 2,
+     "film": "ss_w615",
+     "from": 222,
+     "to": 226
+    },
+    {
+     "s": 3,
+     "film": "ss_bunk",
+     "from": 145,
+     "to": 148.3
+    },
+    {
+     "s": 4,
+     "film": "ss_kdock",
+     "from": 465,
+     "to": 469
+    },
+    {
+     "s": 5,
+     "film": "ss_kdock",
+     "from": 421,
+     "to": 424
+    },
+    {
+     "s": 6,
+     "film": "ss_kdock",
+     "from": 426,
+     "to": 430
+    },
+    {
+     "s": 7,
+     "film": "ss_kwit",
+     "from": 609,
+     "to": 613
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 192-029, KZ Mauthausen, Himmler, Kaltenbrunner, Ziereis.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 192-029, KZ Mauthausen, Himmler, Kaltenbrunner, Ziereis.jpg",
+     "zoom": 1.6,
+     "x": 0.55,
+     "y": 0.3
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 183-V01057-3, Nürnberger Prozess, Angeklagte.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 10,
+     "file": "Ernst Kaltenbrunner.jpg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "audio": {
+      "src": "kalt",
+      "from": 0.15,
+      "to": 8.2
+     },
+     "source": "KALTENBRUNNER, 1946: 'AS TO WHEN THESE TWO CAMPS WERE SET UP, I AM NOT INFORMED.'",
+     "shots": [
+      {
+       "dur": 4.0,
+       "film": "ss_kwit",
+       "from": 629,
+       "to": 633.0,
+       "source": "KALTENBRUNNER, 1946: 'AS TO WHEN THESE TWO CAMPS WERE SET UP, I AM NOT INFORMED.'"
+      },
+      {
+       "dur": 4.0,
+       "film": "ss_kwit",
+       "from": 641,
+       "to": 645.0,
+       "source": "KALTENBRUNNER, 1946: 'AS TO WHEN THESE TWO CAMPS WERE SET UP, I AM NOT INFORMED.'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "One Day in Riga",
+   "mode": "people",
+   "stamp": [
+    "RIGA"
+   ],
+   "sentences": [
+    "But in Riga, in January 1946, one SS general does not deny what he did.",
+    "Friedrich Jeckeln commanded death squads in the occupied Soviet Union.",
+    "He invented his own system for shooting thousands of people in a day.",
+    "At Babi Yar, 33,771 people were killed with it in two days.",
+    "At Rumbula, outside Riga, he watched as twenty-five thousand more were murdered.",
+    "He received a medal for it.",
+    "The Red Army captured him in the Battle of Halbe, south of Berlin.",
+    "Now a Soviet military tribunal tries him in the city where he gave the orders.",
+    "On 3 February 1946, he is found guilty, and sentenced to death.",
+    "He is hanged the same day, in front of about four thousand people."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Friedrich Jeckeln on trial.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "file": "FriedrichJeckeln.jpg",
+     "reveal": [
+      0.6,
+      0.25
+     ],
+     "name": "FRIEDRICH JECKELN",
+     "role": "HIGHER SS AND POLICE LEADER"
+    },
+    {
+     "s": 3,
+     "film": "ss_w622",
+     "from": 501,
+     "to": 504
+    },
+    {
+     "s": 4,
+     "film": "ss_w654",
+     "from": 1054,
+     "to": 1057.5,
+     "note": "33,771 PEOPLE"
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 146-1970-043-42, Lettland-Riga, Ankunft von Hinrich Lohse mit Offizieren am Bahnhof.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "film": "ss_w746",
+     "from": 190,
+     "to": 193
+    },
+    {
+     "s": 7,
+     "film": "ss_himn",
+     "from": 265,
+     "to": 268
+    },
+    {
+     "s": 8,
+     "file": "Friedrich Jeckeln in Soviet custody.JPG",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 9,
+     "file": "Friedrich Jeckeln on trial.jpg",
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.4
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 146-1970-043-42, Lettland-Riga, Ankunft von Hinrich Lohse mit Offizieren am Bahnhof.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 10,
+     "film": "ss_bunk",
+     "from": 8,
+     "to": 11.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "quote": {
+      "text": "I have to take full responsibility for what happened in the borders of Ostland, within SS, SD and the Gestapo.",
+      "name": "FRIEDRICH JECKELN",
+      "role": "TO THE TRIBUNAL IN RIGA, 1946"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Friedrich Jeckeln in Soviet custody.JPG"
+      },
+      {
+       "dur": 5,
+       "film": "ss_kdock",
+       "from": 220,
+       "to": 225
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Gardener",
+   "mode": "people",
+   "stamp": [
+    "GOTTRUPEL"
+   ],
+   "sentences": [
+    "But in Gottrupel, in the north of Germany, a gardener called Franz Lang lives quietly for almost a year.",
+    "In 1946, British soldiers come to his house.",
+    "Their captain is Hanns Alexander, a German Jew who fled to England ten years before.",
+    "The man insists that he is only a gardener.",
+    "Alexander sees his wedding ring, and orders him to take it off.",
+    "Inside the ring is a name: Rudolf Höss.",
+    "He was the commandant of Auschwitz.",
+    "At Nuremberg, he gives a detailed account of his crimes.",
+    "An American psychologist talks to him, and finds no sign of remorse.",
+    "Then he is handed over to Poland, and sentenced to death.",
+    "On 16 April 1947, he is hanged at Auschwitz, beside the crematorium.",
+    "Former prisoners had asked for it to be done there."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 350.2,
+     "to": 352.09999999999997
+    },
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 256,
+     "to": 259
+    },
+    {
+     "s": 2,
+     "film": "ss_himn",
+     "from": 264,
+     "to": 266.6
+    },
+    {
+     "s": 3,
+     "film": "ss_bunk",
+     "from": 100,
+     "to": 103.2
+    },
+    {
+     "s": 4,
+     "film": "ss_bunk",
+     "from": 80,
+     "to": 83.8
+    },
+    {
+     "s": 5,
+     "file": "Rudolf Höß immediately after his arrest in March 1946.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 6,
+     "file": "Rudolf Höß immediately after his arrest in March 1946.jpg",
+     "zoom": 1.05,
+     "name": "RUDOLF HÖSS",
+     "role": "COMMANDANT OF AUSCHWITZ"
+    },
+    {
+     "s": 7,
+     "file": "Richard Baer, Josef Mengele, Rudolf Hoess, Auschwitz. Album Höcker.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "file": "Rudof Höss depondo no Tribunal de Nuremberg.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 9,
+     "film": "ss_kdock",
+     "from": 397,
+     "to": 401
+    },
+    {
+     "s": 10,
+     "file": "Extradition of Rudolf Höß to Poland.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 10,
+     "file": "Rudolf Höß in the Polish Court.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 11,
+     "file": "Rudolf Höß.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 12,
+     "file": "Rudolf Höß.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    }
+   ],
+   "beats": [
+    {
+     "after": 10,
+     "quote": {
+      "text": "In the solitude of my prison cell, I have come to the bitter recognition that I have sinned gravely against humanity.",
+      "name": "RUDOLF HÖSS",
+      "role": "FOUR DAYS BEFORE HIS EXECUTION"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Rudolf Höß in the Polish Court.jpg"
+      },
+      {
+       "dur": 4.5,
+       "film": "ss_land",
+       "from": 41,
+       "to": 45.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Cell in Warsaw",
+   "mode": "action",
+   "stamp": [
+    "WARSAW"
+   ],
+   "sentences": [
+    "But in Warsaw, in May 1943, another SS general is celebrating a victory over people who had almost no weapons.",
+    "Jürgen Stroop has crushed the uprising of the Warsaw Ghetto.",
+    "He reports 57,065 people captured or killed, in a book bound in black leather.",
+    "He presses the button that blows up the Great Synagogue himself.",
+    "In May 1945, he gives himself up to the Americans, with false papers and a cyanide tablet.",
+    "At Nuremberg, his own report is used as evidence.",
+    "An American court convicts him for the murder of captured airmen, and he is handed over to Poland.",
+    "In Warsaw, he spends 255 days in a cell with Kazimierz Moczarski, a man of the Polish resistance who once had orders to kill him.",
+    "Moczarski asks him why he did not take the poison.",
+    "Later, he writes these conversations down in a book.",
+    "The court calls Stroop a being devoid of human feeling.",
+    "On 6 March 1952, he is hanged in Warsaw, and says that he feels no guilt."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_w731",
+     "from": 572,
+     "to": 576
+    },
+    {
+     "s": 2,
+     "file": "Jürgen Stroop.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "JÜRGEN STROOP",
+     "role": "SS AND POLICE LEADER, WARSAW"
+    },
+    {
+     "s": 3,
+     "file": "Obwieszczenie Jurgen Stroop 23 kwietnia 1943.jpg",
+     "zoom": 1.0,
+     "note": "57,065 PEOPLE"
+    },
+    {
+     "s": 4,
+     "film": "ss_w731",
+     "from": 641,
+     "to": 645
+    },
+    {
+     "s": 5,
+     "file": "Jürgen Stroop.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.28
+    },
+    {
+     "s": 6,
+     "film": "ss_jack",
+     "from": 30,
+     "to": 34
+    },
+    {
+     "s": 7,
+     "film": "ss_d45",
+     "from": 57,
+     "to": 61
+    },
+    {
+     "s": 7,
+     "film": "ss_d45",
+     "from": 33,
+     "to": 35
+    },
+    {
+     "s": 8,
+     "file": "Jürgen Stroop Poland.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "film": "ss_bunk",
+     "from": 101,
+     "to": 103.5
+    },
+    {
+     "s": 9,
+     "film": "ss_land",
+     "from": 42,
+     "to": 46
+    },
+    {
+     "s": 10,
+     "film": "ss_land",
+     "from": 26,
+     "to": 30
+    },
+    {
+     "s": 11,
+     "file": "Stroop-1951v.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 12,
+     "file": "Stroop-1951v.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "s": 12,
+     "film": "ss_land",
+     "from": 114,
+     "to": 117.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "quote": {
+      "text": "It's really quite simple. I was afraid.",
+      "name": "JÜRGEN STROOP",
+      "role": "TO HIS CELLMATE"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Jürgen Stroop Poland.jpg"
+      }
+     ]
+    },
+    {
+     "after": 4,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "ss_w731",
+       "from": 596,
+       "to": 599,
+       "sfx": "explosion_far"
+      },
+      {
+       "dur": 3,
+       "film": "ss_w729",
+       "from": 404,
+       "to": 407
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Farmhand",
+   "mode": "people",
+   "stamp": [
+    "BREMEN"
+   ],
+   "sentences": [
+    "But near Bremen, in May 1946, British soldiers take a farmhand out of his field.",
+    "He is Oswald Pohl, the head of the SS economic office, and all the concentration camps were under him.",
+    "He rented out the prisoners as slave labour, and counted the profit.",
+    "His office collected the gold, the clothes and the hair of the dead.",
+    "An American court at Nuremberg tries him in 1947.",
+    "Pohl does not deny that he knew of the murders, but calls himself a mere administrator.",
+    "On 3 November 1947, he is sentenced to death.",
+    "He appeals again and again, for more than three years.",
+    "In prison, he returns to the Catholic Church, and publishes a book about his way to God.",
+    "Shortly after midnight on 7 June 1951, he is hanged in Landsberg prison."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Pohl, Oswald.JPG",
+     "zoom": 1.0
+    },
+    {
+     "s": 2,
+     "file": "Pohl front.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "OSWALD POHL",
+     "role": "HEAD OF THE SS ECONOMIC OFFICE"
+    },
+    {
+     "s": 3,
+     "film": "ss_pohl",
+     "from": 98,
+     "to": 102
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-45534-0005, Kz Mauthausen, Besuch Heinrich Himmler, Franz Ziereis.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.4
+    },
+    {
+     "s": 5,
+     "film": "ss_pohl",
+     "from": 455,
+     "to": 459
+    },
+    {
+     "s": 6,
+     "film": "ss_pohl",
+     "from": 8,
+     "to": 12
+    },
+    {
+     "s": 7,
+     "file": "Pohl Death Sentence.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "film": "ss_land",
+     "from": 8,
+     "to": 12
+    },
+    {
+     "s": 9,
+     "film": "ss_land",
+     "from": 44,
+     "to": 47
+    },
+    {
+     "s": 9,
+     "file": "Pohl front.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 10,
+     "film": "ss_land",
+     "from": 122,
+     "to": 126
+    },
+    {
+     "s": 10,
+     "film": "ss_land",
+     "from": 19,
+     "to": 22
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "ss_pohl",
+       "from": 345,
+       "to": 348
+      },
+      {
+       "dur": 3,
+       "film": "ss_pohl",
+       "from": 14,
+       "to": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Cancelled Execution",
+   "mode": "action",
+   "stamp": [
+    "7 JANUARY",
+    "1946"
+   ],
+   "sentences": [
+    "But on 7 January 1946, a Canadian firing squad is supposed to shoot an SS general, and it is told to wait.",
+    "Kurt Meyer led the SS division Hitler Youth in Normandy.",
+    "At his headquarters, the Abbaye Ardenne, his troops murdered eighteen Canadian prisoners.",
+    "In September 1944, he hid in a barn in Belgium, and a farmer told the resistance.",
+    "A Canadian court finds him responsible, and sentences him to be shot.",
+    "The place is chosen, and the firing party is ready.",
+    "Then the Canadian general Christopher Vokes changes the sentence to prison for life.",
+    "In 1954, Meyer is a free man.",
+    "He tells about eight thousand former SS men that, except for one massacre, their troops committed no crimes.",
+    "He dies of a heart attack on 23 December 1961, his fifty-first birthday.",
+    "Fifteen thousand people come to his funeral."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Kurt Meyer detained.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 1,
+     "film": "ss_land",
+     "from": 30,
+     "to": 33
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 101III-Ludwig-006-19, Kurt Meyer.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.25,
+     "name": "KURT MEYER",
+     "role": "COMMANDER, 12TH SS PANZER DIVISION"
+    },
+    {
+     "s": 2,
+     "film": "ss_w719",
+     "from": 728,
+     "to": 731
+    },
+    {
+     "s": 3,
+     "film": "ss_w719",
+     "from": 577,
+     "to": 581,
+     "note": "18 PRISONERS"
+    },
+    {
+     "s": 3,
+     "film": "ss_w719",
+     "from": 567,
+     "to": 568
+    },
+    {
+     "s": 4,
+     "film": "ss_w719",
+     "from": 922,
+     "to": 926
+    },
+    {
+     "s": 5,
+     "file": "MeyerTrial.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Kurt Meyer detained.jpg",
+     "zoom": 1.7,
+     "x": 0.4,
+     "y": 0.25
+    },
+    {
+     "s": 7,
+     "file": "MeyerTrial.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 8,
+     "film": "ss_land",
+     "from": 11,
+     "to": 15
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 146-1989-099-06, Frankreich, Kurt Meyer, Fritz Witt, Max Wünsche.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "film": "ss_w622",
+     "from": 568,
+     "to": 572
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 101III-Ludwig-006-19, Kurt Meyer.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 11,
+     "film": "ss_w622",
+     "from": 544,
+     "to": 548
+    }
+   ],
+   "beats": [
+    {
+     "after": 6,
+     "quote": {
+      "text": "A volley will crack out in a sandpit somewhere and my body will disappear into a nameless grave.",
+      "name": "KURT MEYER",
+      "role": "BEFORE THE PLANNED EXECUTION"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "film": "ss_land",
+       "from": 116,
+       "to": 120
+      },
+      {
+       "dur": 4,
+       "film": "ss_bunk",
+       "from": 45,
+       "to": 49
+      }
+     ]
+    },
+    {
+     "after": 3,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "ss_w719",
+       "from": 863,
+       "to": 866,
+       "sfx": "machine_gun"
+      },
+      {
+       "dur": 3,
+       "film": "ss_w719",
+       "from": 940,
+       "to": 943
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Defendant Number Eleven",
+   "mode": "people",
+   "stamp": [
+    "DACHAU"
+   ],
+   "sentences": [
+    "But at Dachau, in the summer of 1946, the first commander of Hitler's bodyguard sits in the dock as defendant number eleven.",
+    "He is Sepp Dietrich, a general of the Waffen-SS.",
+    "In 1934, he provided the firing squad for Hitler's rivals in the SA.",
+    "In December 1944, soldiers of his army murdered American prisoners near Malmedy.",
+    "An American court sentences him to prison for life, and later shortens it to twenty-five years.",
+    "After ten, he walks out of Landsberg prison.",
+    "But the shootings of 1934 come back.",
+    "A German court gives him eighteen months, and he returns to the same prison.",
+    "He is let out because of a bad heart, and dies of a heart attack in 1966.",
+    "Six thousand people come to his funeral, many of them former SS men."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_mal",
+     "from": 306,
+     "to": 310
+    },
+    {
+     "s": 1,
+     "film": "ss_bunk",
+     "from": 105.2,
+     "to": 107.8
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv, Sepp Dietrich.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.28,
+     "name": "SEPP DIETRICH",
+     "role": "GENERAL OF THE WAFFEN-SS"
+    },
+    {
+     "s": 3,
+     "film": "ss_w594",
+     "from": 172,
+     "to": 176
+    },
+    {
+     "s": 4,
+     "film": "ss_w654",
+     "from": 1159,
+     "to": 1162.5
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-J28625, Sepp Dietrich.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "film": "ss_mal",
+     "from": 353,
+     "to": 357
+    },
+    {
+     "s": 5,
+     "film": "ss_mal",
+     "from": 3,
+     "to": 6.5
+    },
+    {
+     "s": 6,
+     "file": "Landsberg Prison (west side).jpg",
+     "zoom": 1.0,
+     "trim": [
+      0,
+      0,
+      0,
+      0.1
+     ]
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 101III-Mayr-033-32, Griechenland, Heinrich Himmler mit Sepp Dietrich.jpg",
+     "zoom": 1.1,
+     "trim": [
+      0,
+      0,
+      0,
+      0.06
+     ]
+    },
+    {
+     "s": 8,
+     "film": "ss_land",
+     "from": 34,
+     "to": 37.5
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 183-J28625, Sepp Dietrich.jpg",
+     "zoom": 1.6,
+     "x": 0.45,
+     "y": 0.35
+    },
+    {
+     "s": 10,
+     "film": "ss_w622",
+     "from": 586,
+     "to": 589
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 101III-Gayk-006-07A, Russland, Sepp Dietrich mit Männern der LSSAH.jpg",
+     "zoom": 1.05
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "ss_w594",
+       "from": 167,
+       "to": 170
+      },
+      {
+       "dur": 3,
+       "film": "ss_w594",
+       "from": 181,
+       "to": 184
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Witness",
+   "mode": "people",
+   "stamp": [
+    "ITALY"
+   ],
+   "sentences": [
+    "But in Italy, in the spring of 1945, one SS general finds a better way out than poison or flight.",
+    "Karl Wolff, once the chief of Himmler's personal staff, secretly offers the Americans the surrender of the German forces there.",
+    "It ends the war in Italy several days before the rest of Europe.",
+    "At Nuremberg, he is not a defendant, but a witness.",
+    "In 1962, the trial of Adolf Eichmann brings his name back.",
+    "In 1964, a German court finds him guilty of deporting three hundred thousand Jews to Treblinka.",
+    "He is sentenced to fifteen years, and released after seven.",
+    "He appears in television documentaries about the SS, and dies in a hospital in 1984.",
+    "Of the seventy thousand SS members involved in crimes in the camps, fewer than two thousand were ever tried.",
+    "Some of the most feared men in Europe ended on the gallows, and some of them simply grew old."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "ss_himn",
+     "from": 276.5,
+     "to": 280.0
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 146-1969-171-29, Karl Wolff.jpg",
+     "reveal": [
+      0.65,
+      0.27
+     ],
+     "name": "KARL WOLFF",
+     "role": "CHIEF OF HIMMLER'S PERSONAL STAFF"
+    },
+    {
+     "s": 3,
+     "file": "Gero von Schulze-Gaevernitz visits German headquarters in Bolzano.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "film": "ss_jack",
+     "from": 50,
+     "to": 54
+    },
+    {
+     "s": 5,
+     "film": "ss_mal",
+     "from": 334,
+     "to": 338
+    },
+    {
+     "s": 6,
+     "file": "Gero von Schulze-Gaevernitz visits German headquarters in Bolzano.jpg",
+     "zoom": 1.6,
+     "x": 0.6,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "film": "ss_jack",
+     "from": 60,
+     "to": 64
+    },
+    {
+     "s": 7,
+     "film": "ss_land",
+     "from": 128,
+     "to": 132
+    },
+    {
+     "s": 8,
+     "file": "Bundesarchiv Bild 146-1969-171-29, Karl Wolff.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 9,
+     "film": "ss_mal",
+     "from": 518,
+     "to": 522,
+     "note": "70,000"
+    },
+    {
+     "s": 9,
+     "film": "ss_bunk",
+     "from": 25,
+     "to": 29
+    },
+    {
+     "s": 10,
+     "film": "ss_bunk",
+     "from": 188,
+     "to": 194
+    }
+   ]
+  }
+ ]
+}
