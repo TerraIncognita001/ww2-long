@@ -1215,6 +1215,42 @@
    "title": "Heydrich's Widow Went to Court for His Pension",
    "seconds": 12.7,
    "publish_at": "2026-12-26T05:00:00Z"
+  },
+  {
+   "id": "obJkd2TSJEw",
+   "date": "2026-12-24",
+   "format": "long",
+   "title": "The ENTIRE History of the P-51 Mustang in 12 Minutes",
+   "topic": "North American P-51 Mustang",
+   "seconds": 747.3,
+   "words": 1752,
+   "tts": "edge",
+   "release": "2026-12-26T21:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-26T21:00:00Z",
+    "q": "What made the Mustang great: the airframe, the Merlin engine, or the order to go hunting?"
+   }
+  },
+  {
+   "id": "7_sQsJ413dI",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "obJkd2TSJEw",
+   "title": "The P-51 Pilot Who Shot Down an American Plane",
+   "seconds": 12.2,
+   "publish_at": "2026-12-26T21:30:00Z"
+  },
+  {
+   "id": "LYXXMQYYJtE",
+   "date": "2026-12-24",
+   "format": "short",
+   "promo": true,
+   "long": "obJkd2TSJEw",
+   "title": "24 Hours to Learn the P-51 Mustang",
+   "seconds": 12.2,
+   "publish_at": "2026-12-27T00:00:00Z"
   }
  ],
  "metrics": {},
