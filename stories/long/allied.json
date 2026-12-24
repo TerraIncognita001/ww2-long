@@ -1,0 +1,1526 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Franklin D. Roosevelt",
+ "sources": [
+  "Franklin D. Roosevelt",
+  "George S. Patton",
+  "Joseph Stalin",
+  "Death and state funeral of Joseph Stalin",
+  "George Marshall",
+  "Douglas MacArthur",
+  "Winston Churchill",
+  "Death and state funeral of Winston Churchill",
+  "Dwight D. Eisenhower",
+  "Charles de Gaulle",
+  "Harry S. Truman",
+  "Georgy Zhukov",
+  "Chiang Kai-shek",
+  "Bernard Montgomery"
+ ],
+ "title": "How Every Major Allied Leader Died",
+ "question": "Which leader's death surprised you most, and do you think Stalin died of natural causes?",
+ "summary": "From Roosevelt's last afternoon at Warm Springs and Patton's car crash on a German road to Stalin on the floor of his dacha, Marshall and MacArthur at Walter Reed, Churchill's Operation Hope Not, Eisenhower's last words, de Gaulle in front of his television, Truman, Zhukov, Chiang Kai-shek and Montgomery, the last of them: how every major Allied leader of the Second World War died, told with newsreels, US Army film and the voices of 1945.",
+ "tags": [
+  "Allied leaders",
+  "how they died",
+  "Roosevelt",
+  "Stalin",
+  "Churchill",
+  "Eisenhower",
+  "Patton",
+  "MacArthur",
+  "de Gaulle",
+  "Truman",
+  "Zhukov",
+  "Chiang Kai-shek",
+  "Montgomery",
+  "WW2 history",
+  "WW2 documentary"
+ ],
+ "pronounce": {
+  "Speyer": "Shpy-er",
+  "Heidelberg": "Hi-del-berg",
+  "Kuntsevo": "Koon-tse-vo",
+  "Beria": "Beh-ree-a",
+  "Lavrentiy": "La-vren-tee",
+  "Khrushchev": "Kroosh-chov",
+  "Pravda": "Prav-da",
+  "Colombey-les-Deux-Églises": "Ko-lom-bay lay Duh Zay-gleez",
+  "Colombey": "Ko-lom-bay",
+  "Pompidou": "Pom-pee-doo",
+  "Notre-Dame": "Notr Dahm",
+  "Zhukov": "Zhoo-kov",
+  "Georgy": "Gay-or-gee",
+  "Odessa": "O-des-sa",
+  "Urals": "Yoo-rals",
+  "Chiang Kai-shek": "Chang Kai-shek",
+  "Chiang": "Chang",
+  "Taipei": "Tie-pay",
+  "Cihu": "Tsuh-hoo",
+  "Mao Zedong": "Mao Dzuh-dong",
+  "Isington": "Iz-ing-ton",
+  "Binsted": "Bin-sted",
+  "Alamein": "Ala-main",
+  "Abilene": "A-bi-leen",
+  "Mountbatten": "Mount-bat-ten",
+  "Yalta": "Yahl-ta",
+  "Luxembourg": "Luk-sem-burg",
+  "Warm Springs": "Warm Springs"
+ },
+ "films": {
+  "al_fdrfun": {
+   "url": "https://archive.org/download/ARC-39058/ARC-39058.mp4",
+   "mono": true,
+   "credit": "United News, April 1945, 'Funeral of President Roosevelt' / 'Harry S. Truman, New President of the U.S.': Office of War Information / NARA 208-UN-151, ARC 39058 (public domain, via Internet Archive)"
+  },
+  "al_yalta": {
+   "url": "https://archive.org/download/111-adc-9701/111-adc-9701.mp4",
+   "mono": true,
+   "crop": "720:405:0:38",
+   "credit": "The Yalta Conference, February 1945: US Army Signal Corps / NARA 111-ADC-9701 (public domain, via Internet Archive)"
+  },
+  "al_big": {
+   "url": "https://archive.org/download/NPC-2656/NPC-2656.mp4",
+   "mono": true,
+   "crop": "496:279:72:0",
+   "credit": "Roosevelt, Churchill, De Gaulle, Chiang Kai-shek and Stalin, 1943: Naval Photographic Center / NARA 428-NPC-2656 (public domain, via Internet Archive)"
+  },
+  "al_berlin": {
+   "url": "https://archive.org/download/1945-06-14_Allies_Sign_Control_Law_For_Germany/1945-06-14_Allies_Sign_Control_Law_For_Germany.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 14 June 1945, 'Allies Sign Control Law for Germany' (public domain, via Internet Archive)"
+  },
+  "al_mac": {
+   "url": "https://archive.org/download/111-lc-47725/111-lc-47725.mp4",
+   "mono": true,
+   "crop": "720:405:0:38",
+   "credit": "Funeral of General of the Army Douglas MacArthur, April 1964: US Army / NARA 111-LC-47725 (public domain, via Internet Archive)"
+  },
+  "al_dg59": {
+   "url": "https://archive.org/download/1959-01-12_5th_Republic/1959-01-12_5th_Republic.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal-International News, 12 January 1959, '5th Republic, New Era Dawns as De Gaulle Invested' (public domain, via Internet Archive)"
+  },
+  "nz_reims": {
+   "url": "https://archive.org/download/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender/1945-05-14_Beaten_Nazis_Sign_Historic_Surrender.mp4",
+   "mono": true,
+   "crop": "640:360:0:60",
+   "credit": "Universal Newsreel, 14 May 1945, 'Beaten Nazis Sign Historic Surrender' (public domain, via Internet Archive)"
+  },
+  "pt_fun": {
+   "url": "https://archive.org/download/PattonFuneral/PattonFuneral.mov",
+   "mono": true,
+   "credit": "General George S. Patton Jr. Funeral, Heidelberg, December 1945: US Army Signal Corps (public domain, via Internet Archive)"
+  },
+  "pt_un46": {
+   "url": "https://archive.org/download/ARC-39096/ARC-39096.mov",
+   "mono": true,
+   "credit": "United News, December 1945 / January 1946, 'General Patton Laid to Rest in Luxemburg': OWI / NARA 39096 (public domain, via Internet Archive)"
+  },
+  "pt_rhine": {
+   "url": "https://archive.org/download/ADC-3752c/ADC-3752c.mov",
+   "mono": true,
+   "credit": "Generals Eisenhower, Bradley, Patton tour the Rhine bridgehead, March 1945: US Army Signal Corps / NARA ADC-3752c (public domain, via Internet Archive)"
+  },
+  "pt_grave": {
+   "url": "https://archive.org/download/ADC-6219/ADC-6219.mov",
+   "mono": true,
+   "credit": "Eisenhower visits Patton's grave, Luxembourg, September 1946: US Army Signal Corps / NARA ADC-6219 (public domain, via Internet Archive)"
+  },
+  "tk_surr": {
+   "url": "https://archive.org/download/ARC-39079/ARC-39079.mp4",
+   "mono": true,
+   "credit": "United News, 'Japanese Sign Final Surrender!', September 1945: Office of War Information / NARA 39079 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "fdr": {
+   "file": "United News Funeral of President Roosevelt April 1945.mp3",
+   "url": "https://archive.org/details/ARC-39058",
+   "speaker": "United News narrator",
+   "date": "APRIL 1945",
+   "credit": "United News, 'Funeral of President Roosevelt', April 1945: OWI / NARA 208-UN-151 (public domain, via Internet Archive)",
+   "text": "From his beloved second home at Warm Springs, Georgia, the body of Franklin Delano Roosevelt moves on the first stages of his journey to his final resting place.",
+   "excerpt": "28-58 s of the newsreel's sound"
+  },
+  "truman": {
+   "file": "Truman Address to Congress 16 April 1945.mp3",
+   "url": "https://archive.org/details/ARC-39058",
+   "speaker": "President Harry S. Truman",
+   "date": "16 APRIL 1945",
+   "credit": "President Harry S. Truman before a joint session of Congress, 16 April 1945, in United News, April 1945: OWI / NARA 208-UN-151 (public domain, via Internet Archive)",
+   "text": "With great humility, I call upon all Americans to help me keep our nation united in defense of those ideals which have been so eloquently proclaimed by Franklin Roosevelt.",
+   "excerpt": "550-580 s of the newsreel's sound"
+  },
+  "un": {
+   "file": "United News Patton Laid to Rest December 1945.mp3",
+   "url": "https://archive.org/details/ARC-39096",
+   "speaker": "United News narrator",
+   "date": "DECEMBER 1945",
+   "credit": "United News, 'General Patton Laid to Rest in Luxemburg', December 1945: OWI / NARA 39096 (public domain, via Internet Archive)",
+   "text": "...the famous general who survived two wars only to die of injuries received in an automobile accident.",
+   "excerpt": "260-330 s of the film's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "al_fdrfun",
+   "from": 34.2,
+   "to": 37.0,
+   "stamp": [
+    "12 APRIL",
+    "1945"
+   ],
+   "sfx": "low_rumble"
+  }
+ ],
+ "tone": [
+  "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+  "FDR-Warm-Springs-April-1945.jpg",
+  "Harry S Truman, bw half-length photo portrait, facing front, 1945.jpg",
+  "Joseph Stalin official portrait.jpg",
+  "Joseph_Stalin_1945.jpg",
+  "Lavrentiy Beria portrait 2.jpg",
+  "General George C. Marshall, official military photo, 1946.JPEG",
+  "General of the Army Douglas MacArthur.jpg",
+  "Douglas MacArthur smoking his corncob pipe.jpg",
+  "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg",
+  "Churchill V sign HU 55521.jpg",
+  "Dwight D. Eisenhower as General of the Army.jpg",
+  "De Gaulle-OWI.jpg",
+  "Charles de Gaulle-1963.jpg",
+  "Lot 8988-19 (SC-111-27435) (22065879869).jpg",
+  "Chiang Kai-shek.jpg",
+  "Generalissimo Chiang Kai-shek, Bestanddeelnr 900-6779.jpg",
+  "Field Marshal Sir Bernard Montgomery, 1944 TR2721.jpg",
+  "George S. Patton 1945.jpg",
+  "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg"
+ ],
+ "whole": [],
+ "trims": {
+  "Veldmaarschalk Montgomery, NG-2006-50-6.jpg": [
+   0.03,
+   0.03,
+   0.03,
+   0.06
+  ]
+ },
+ "thumb": {
+  "file": "Joseph Stalin official portrait.jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg",
+  "file2": "Joseph Stalin official portrait.jpg",
+  "grade": "tone",
+  "grade2": "tone",
+  "x": 0.6,
+  "y": 0.3,
+  "x2": 0.5,
+  "y2": 0.28,
+  "plates": "CHURCHILL|STALIN",
+  "words": "HOW THEY DIED",
+  "words_pos": "bottom",
+  "text": [
+   "HOW THEY DIED"
+  ],
+  "key": [
+   "DIED"
+  ],
+  "note": "the fate of every major Allied leader of WW2",
+  "variants": [
+   {
+    "layout": "nickname",
+    "file": "Joseph Stalin official portrait.jpg",
+    "grade": "tone",
+    "x": 0.5,
+    "y": 0.28,
+    "sub": "FOUND ON",
+    "key": "THE FLOOR",
+    "words": "JOSEPH STALIN · 1953"
+   },
+   {
+    "layout": "split",
+    "file": "FDR 1944 Color Portrait.jpg",
+    "file2": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
+    "grade": "color",
+    "grade2": "color",
+    "x": 0.5,
+    "y": 0.3,
+    "x2": 0.5,
+    "y2": 0.3,
+    "plates": "ROOSEVELT|EISENHOWER",
+    "words": "HOW THEY DIED",
+    "key": "",
+    "sub": "",
+    "words_pos": "bottom"
+   }
+  ]
+ },
+ "promos": [
+  {
+   "id": "allied_stalin",
+   "chapter": 3,
+   "sentences": [
+    "All day, no sound comes from Joseph Stalin's room.",
+    "At about 11 p.m., his housekeeper finally goes in.",
+    "And she finds the Soviet leader: lying on the floor, unconscious."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "al_yalta",
+     "from": 130,
+     "to": 133
+    },
+    {
+     "s": 2,
+     "film": "al_yalta",
+     "from": 225,
+     "to": 228
+    },
+    {
+     "s": 3,
+     "file": "Joseph_Stalin_1945.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.28
+    }
+   ],
+   "top": "THE DEATH|OF STALIN",
+   "key": [
+    "STALIN"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "109",
+    "line": "DEAD AT HIS FUNERAL"
+   },
+   "end": "WHAT HAPPENED TO STALIN?",
+   "name": "What Stalin's Housekeeper Found at 11 p.m."
+  },
+  {
+   "id": "allied_churchill",
+   "chapter": 5,
+   "sentences": [
+    "Winston Churchill's funeral is planned for twelve years.",
+    "The plan has to be rewritten again and again.",
+    "Lord Mountbatten explains why: the pallbearers kept dying."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg",
+     "zoom": 1.3,
+     "x": 0.6,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "file": "The State Funeral of Sir Winston Churchill - geograph.org.uk - 7648301.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "film": "al_yalta",
+     "from": 200,
+     "to": 203
+    }
+   ],
+   "top": "CHURCHILL'S|SECRET FUNERAL",
+   "key": [
+    "CHURCHILL'S"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "CODE NAME: OPERATION",
+    "hidden": "HOPE NOT"
+   },
+   "end": "WHY WAS IT REWRITTEN?",
+   "name": "Churchill's Funeral Was Planned for 12 Years"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "action",
+   "sentences": [
+    "On 12 April 1945, at Warm Springs, in Georgia, President Franklin D. Roosevelt is sitting for a portrait when he says that he has a terrific headache.",
+    "Over the next three decades, the other men who led the Allies to victory follow him, one by one.",
+    "Among them is Joseph Stalin, the Soviet dictator, who will be found lying on the floor of his own room.",
+    "Was he murdered?",
+    "But for Roosevelt, the end comes within hours."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "FDR-Warm-Springs-April-1945.jpg",
+     "zoom": 1.1,
+     "x": 0.4,
+     "y": 0.45,
+     "stamp": [
+      "WARM SPRINGS"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "al_yalta",
+     "from": 161,
+     "to": 164.5
+    },
+    {
+     "s": 2,
+     "film": "al_yalta",
+     "from": 182,
+     "to": 186
+    },
+    {
+     "s": 3,
+     "file": "Joseph Stalin official portrait.jpg",
+     "reveal": [
+      0.72,
+      0.26
+     ],
+     "name": "JOSEPH STALIN",
+     "role": "SOVIET LEADER"
+    },
+    {
+     "s": 4,
+     "film": "al_yalta",
+     "from": 215,
+     "to": 218
+    },
+    {
+     "s": 5,
+     "film": "al_fdrfun",
+     "from": 472,
+     "to": 475.5
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "fdr",
+      "from": 6.45,
+      "to": 16.3
+     },
+     "source": "UNITED NEWS · APRIL 1945",
+     "shots": [
+      {
+       "dur": 3.3,
+       "film": "al_fdrfun",
+       "from": 42,
+       "to": 45.3,
+       "source": "UNITED NEWS · APRIL 1945"
+      },
+      {
+       "dur": 3.3,
+       "film": "al_fdrfun",
+       "from": 47.5,
+       "to": 50.8,
+       "source": "UNITED NEWS · APRIL 1945"
+      },
+      {
+       "dur": 3.25,
+       "film": "al_fdrfun",
+       "from": 62,
+       "to": 65.25,
+       "source": "UNITED NEWS · APRIL 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The President",
+   "mode": "people",
+   "stamp": [
+    "3:35 P.M."
+   ],
+   "sentences": [
+    "But at 3:35 p.m., his doctor diagnoses a massive bleeding in the brain, and pronounces him dead at the age of 63.",
+    "Since the Yalta Conference, everyone who sees him has been shocked by how old and frail he looks.",
+    "In his address to Congress after Yalta, he even has to speak sitting down.",
+    "At 7:09 p.m., in the White House, Harry S. Truman is sworn in as president.",
+    "Roosevelt has told him nothing about the Manhattan Project, the atomic bomb.",
+    "There is no state funeral in wartime, and a train carries Roosevelt's flag-draped coffin back to Washington.",
+    "Thousands flock to the route to pay their respects.",
+    "Instead of lying in state at the Capitol, he lies in the East Room of the White House, for a simple service.",
+    "On 15 April, he is buried in the rose garden of his estate at Hyde Park.",
+    "Less than a month later, Germany surrenders, while the nation is still in mourning.",
+    "Truman dedicates the victory celebrations to Roosevelt's memory."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "FDR 1944 Color Portrait.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "FRANKLIN D. ROOSEVELT",
+     "role": "PRESIDENT, 1933-1945"
+    },
+    {
+     "s": 2,
+     "film": "al_yalta",
+     "from": 295,
+     "to": 298.5
+    },
+    {
+     "s": 2,
+     "file": "Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg",
+     "zoom": 1.1,
+     "label": "YALTA · FEBRUARY 1945"
+    },
+    {
+     "s": 3,
+     "film": "al_fdrfun",
+     "from": 490,
+     "to": 493
+    },
+    {
+     "s": 4,
+     "file": "Harry S. Truman taking the oath of office.jpg",
+     "zoom": 1.05,
+     "label": "WHITE HOUSE · 12 APRIL 1945"
+    },
+    {
+     "s": 5,
+     "file": "Harry S Truman, bw half-length photo portrait, facing front, 1945.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "HARRY S. TRUMAN",
+     "role": "THE NEW PRESIDENT"
+    },
+    {
+     "s": 6,
+     "film": "al_fdrfun",
+     "from": 65,
+     "to": 68.5
+    },
+    {
+     "s": 6,
+     "film": "al_fdrfun",
+     "from": 71,
+     "to": 74
+    },
+    {
+     "s": 7,
+     "film": "al_fdrfun",
+     "from": 80,
+     "to": 83.5
+    },
+    {
+     "s": 7,
+     "film": "al_fdrfun",
+     "from": 91,
+     "to": 94
+    },
+    {
+     "s": 8,
+     "film": "al_fdrfun",
+     "from": 261,
+     "to": 264.5
+    },
+    {
+     "s": 9,
+     "film": "al_fdrfun",
+     "from": 286,
+     "to": 289.5
+    },
+    {
+     "s": 9,
+     "film": "al_fdrfun",
+     "from": 300,
+     "to": 303
+    },
+    {
+     "s": 10,
+     "film": "nz_reims",
+     "from": 47,
+     "to": 51
+    },
+    {
+     "s": 11,
+     "file": "Franklin Roosevelt funeral procession 1945.jpg",
+     "zoom": 1.1,
+     "label": "WASHINGTON · 14 APRIL 1945"
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "audio": {
+      "src": "truman",
+      "from": 7.1,
+      "to": 23.4
+     },
+     "source": "PRESIDENT TRUMAN · CONGRESS, 16 APRIL 1945",
+     "shots": [
+      {
+       "dur": 5.4,
+       "film": "al_fdrfun",
+       "from": 556,
+       "to": 561.4,
+       "source": "PRESIDENT TRUMAN · CONGRESS, 16 APRIL 1945"
+      },
+      {
+       "dur": 5.4,
+       "film": "al_fdrfun",
+       "from": 563,
+       "to": 568.4,
+       "source": "PRESIDENT TRUMAN · CONGRESS, 16 APRIL 1945"
+      },
+      {
+       "dur": 5.5,
+       "film": "al_fdrfun",
+       "from": 612,
+       "to": 617.5,
+       "source": "PRESIDENT TRUMAN · CONGRESS, 16 APRIL 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Last Drive",
+   "mode": "action",
+   "stamp": [
+    "9 DECEMBER",
+    "1945"
+   ],
+   "sentences": [
+    "But on 9 December 1945, near Speyer, in Germany, General George S. Patton sets off to hunt pheasants.",
+    "He sees wrecked cars along the side of the road, and says: How awful war is.",
+    "Moments later, his Cadillac collides with an American army truck.",
+    "Patton hits his head on the glass partition between the front and back seats.",
+    "The others are only slightly injured, but Patton's neck is broken.",
+    "In a hospital in Heidelberg, he is paralyzed from the neck down, and told that he will never ride a horse again.",
+    "For twelve days, he lies in spinal traction, and only his wife, Beatrice, is allowed to see him.",
+    "He says: This is a hell of a way to die.",
+    "On 21 December, he dies in his sleep, at the age of 60.",
+    "He is buried in Luxembourg, with the men of his Third Army, as he asked."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "GEORGE S. PATTON",
+     "role": "GENERAL, THIRD ARMY"
+    },
+    {
+     "s": 1,
+     "film": "pt_fun",
+     "from": 25,
+     "to": 28.5
+    },
+    {
+     "s": 2,
+     "film": "pt_fun",
+     "from": 41,
+     "to": 44
+    },
+    {
+     "s": 3,
+     "file": "General George S. Patton Car Accident 1945.jpg",
+     "zoom": 1.0,
+     "sfx": "explosion_close"
+    },
+    {
+     "s": 4,
+     "file": "General George S. Patton Car Accident.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.55
+    },
+    {
+     "s": 5,
+     "film": "pt_fun",
+     "from": 32,
+     "to": 35
+    },
+    {
+     "s": 6,
+     "film": "pt_fun",
+     "from": 8,
+     "to": 12,
+     "label": "HEIDELBERG · DECEMBER 1945"
+    },
+    {
+     "s": 7,
+     "film": "pt_fun",
+     "from": 14,
+     "to": 17.5
+    },
+    {
+     "s": 8,
+     "file": "George S. Patton 1945.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 9,
+     "film": "pt_fun",
+     "from": 150,
+     "to": 153
+    },
+    {
+     "s": 10,
+     "film": "pt_un46",
+     "from": 302,
+     "to": 305
+    },
+    {
+     "s": 10,
+     "file": "Gravesite of Gen. George Patton at the American Army Cemetery in Hamm, Luxembourg.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "pt_fun",
+       "from": 173,
+       "to": 176,
+       "sfx": "low_rumble"
+      },
+      {
+       "dur": 3,
+       "film": "pt_fun",
+       "from": 145,
+       "to": 148
+      }
+     ]
+    },
+    {
+     "after": 9,
+     "audio": {
+      "src": "un",
+      "from": 25.3,
+      "to": 31.7
+     },
+     "source": "UNITED NEWS · DECEMBER 1945",
+     "shots": [
+      {
+       "dur": 3.2,
+       "film": "pt_un46",
+       "from": 268,
+       "to": 271.2,
+       "source": "UNITED NEWS · DECEMBER 1945"
+      },
+      {
+       "dur": 3.2,
+       "film": "pt_un46",
+       "from": 272,
+       "to": 275.2,
+       "source": "UNITED NEWS · DECEMBER 1945"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Locked Room",
+   "mode": "action",
+   "stamp": [
+    "1 MARCH",
+    "1953"
+   ],
+   "sentences": [
+    "But on 1 March 1953, at his dacha at Kuntsevo, Joseph Stalin does not come out of his room.",
+    "The night before, he has been drinking with his inner circle until about 5 a.m.",
+    "All day, no sound comes from his room.",
+    "His room is said to be fitted with sensors that alert the guards to any movement.",
+    "At about 11 p.m., his housekeeper goes in, and finds him lying on the floor, unconscious.",
+    "Beria and the doctors are summoned only at 7 a.m. the next morning.",
+    "Stalin has had a stroke, and the doctors put leeches on his neck and face.",
+    "Pravda reports his illness only on 4 March.",
+    "At 9:50 p.m. on 5 March, Stalin dies.",
+    "Radio Moscow announces his death the next day.",
+    "Beria is later said to boast that he did him in.",
+    "But no firm evidence has ever appeared, and the autopsy is consistent with a stroke.",
+    "That same year, Beria himself is arrested, and shot.",
+    "At Stalin's funeral, mourners are crushed and trampled to death, and Khrushchev later estimates that 109 people died.",
+    "Stalin's embalmed body lies in Lenin's Mausoleum until 1961, when it is moved to the Kremlin Wall."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "al_big",
+     "from": 83,
+     "to": 86.5
+    },
+    {
+     "s": 2,
+     "film": "al_yalta",
+     "from": 222,
+     "to": 224.5
+    },
+    {
+     "s": 3,
+     "film": "al_yalta",
+     "from": 130,
+     "to": 133
+    },
+    {
+     "s": 4,
+     "film": "al_yalta",
+     "from": 125,
+     "to": 127.5
+    },
+    {
+     "s": 5,
+     "file": "Joseph_Stalin_1945.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 6,
+     "file": "Lavrentiy Beria portrait 2.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "LAVRENTIY BERIA",
+     "role": "HEAD OF THE SECRET POLICE"
+    },
+    {
+     "s": 7,
+     "film": "al_yalta",
+     "from": 155,
+     "to": 158.5
+    },
+    {
+     "s": 8,
+     "film": "al_yalta",
+     "from": 218,
+     "to": 221
+    },
+    {
+     "s": 9,
+     "file": "Joseph_Stalin_1945.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 10,
+     "film": "al_yalta",
+     "from": 291.5,
+     "to": 293.8
+    },
+    {
+     "s": 11,
+     "file": "Lavrentiy Beria portrait 2.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 12,
+     "file": "Joseph Stalin official portrait.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 13,
+     "film": "al_yalta",
+     "from": 120,
+     "to": 123.5
+    },
+    {
+     "s": 14,
+     "file": "Stalin's funeral.jpg",
+     "zoom": 1.1,
+     "label": "MOSCOW · 9 MARCH 1953"
+    },
+    {
+     "s": 14,
+     "file": "Stalin's funeral procession on Okhotny Ryad.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 15,
+     "file": "Manezhnaya Square after Stalin's funeral.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Stalin funeral. Stalin disease first reported by Pravda.jpg",
+       "focus": [
+        0.06,
+        0.31,
+        0.96,
+        0.48
+       ],
+       "sfx": "typewriter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Walter Reed",
+   "mode": "people",
+   "stamp": [
+    "WASHINGTON"
+   ],
+   "sentences": [
+    "But in Washington, on 16 October 1959, General George C. Marshall dies at Walter Reed Hospital, after a series of strokes.",
+    "Churchill called him the organizer of victory.",
+    "He is the only Army general ever to receive the Nobel Peace Prize.",
+    "As he wished, there is no eulogy at his funeral.",
+    "Five years later, General Douglas MacArthur is brought to the same hospital with stomach pains.",
+    "In 1951, after Truman relieved him of his command, he told Congress that old soldiers never die, they just fade away.",
+    "On 5 April 1964, after surgery, he dies at the age of 84.",
+    "President Johnson orders that he be buried with all the honor a grateful nation can bestow on a departed hero.",
+    "An estimated 150,000 people file past his coffin at the Capitol.",
+    "He is buried in Norfolk, Virginia, where his mother was born."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "General George C. Marshall, official military photo, 1946.JPEG",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "GEORGE C. MARSHALL",
+     "role": "U.S. ARMY CHIEF OF STAFF"
+    },
+    {
+     "s": 2,
+     "file": "General Omar Bradley and General George C. Marshall.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "file": "General George C. Marshall, official military photo, 1946.JPEG",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 4,
+     "film": "al_fdrfun",
+     "from": 330,
+     "to": 333.5
+    },
+    {
+     "s": 5,
+     "file": "General of the Army Douglas MacArthur.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "DOUGLAS MACARTHUR",
+     "role": "GENERAL OF THE ARMY"
+    },
+    {
+     "s": 6,
+     "file": "Douglas MacArthur speaking at Soldier Field HD-SN-99-03036.JPEG",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "tk_surr",
+     "from": 336,
+     "to": 339
+    },
+    {
+     "s": 7,
+     "file": "Douglas MacArthur smoking his corncob pipe.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 8,
+     "film": "al_mac",
+     "from": 157,
+     "to": 160.5
+    },
+    {
+     "s": 9,
+     "film": "al_mac",
+     "from": 87,
+     "to": 90.5,
+     "label": "APRIL 1964"
+    },
+    {
+     "s": 9,
+     "film": "al_mac",
+     "from": 12,
+     "to": 15
+    },
+    {
+     "s": 10,
+     "film": "al_mac",
+     "from": 430,
+     "to": 433.5
+    }
+   ]
+  },
+  {
+   "title": "Operation Hope Not",
+   "mode": "people",
+   "stamp": [
+    "LONDON"
+   ],
+   "sentences": [
+    "But in London, in January 1965, Winston Churchill suffers his last stroke.",
+    "It is his eighth since 1949.",
+    "His funeral has been planned since 1953, under the code name Operation Hope Not.",
+    "The plan has to be changed again and again, because, as Lord Mountbatten explains, the pallbearers kept dying.",
+    "His last words, to his son-in-law, are: I'm so bored with it all.",
+    "On 24 January, he dies at his home in London, exactly 70 years after the death of his father.",
+    "The BBC plays Beethoven's Fifth Symphony, whose opening notes spell the letter V, for victory, in Morse code.",
+    "As he lies in state, 321,360 people pay homage to him.",
+    "At St Paul's Cathedral, Clement Attlee, aged 82, stumbles on the steps, and the pallbearers almost drop the coffin.",
+    "On the Thames, dockers lower their cranes in salute as his coffin passes.",
+    "Over 350 million people watch the largest state funeral in British history."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Winston Churchill As Prime Minister 1940-1945 MH26392.jpg",
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.35,
+     "name": "WINSTON CHURCHILL",
+     "role": "PRIME MINISTER, 1940-1945"
+    },
+    {
+     "s": 2,
+     "film": "al_big",
+     "from": 110,
+     "to": 113
+    },
+    {
+     "s": 3,
+     "film": "al_yalta",
+     "from": 200,
+     "to": 203.5
+    },
+    {
+     "s": 4,
+     "file": "The State Funeral of Sir Winston Churchill - geograph.org.uk - 7648301.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "film": "al_yalta",
+     "from": 270,
+     "to": 273
+    },
+    {
+     "s": 6,
+     "film": "al_yalta",
+     "from": 312,
+     "to": 315
+    },
+    {
+     "s": 7,
+     "file": "Churchill V sign HU 55521.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 8,
+     "file": "The State Funeral of Sir Winston Churchill - geograph.org.uk - 7648290.jpg",
+     "zoom": 1.1,
+     "label": "LONDON · 30 JANUARY 1965"
+    },
+    {
+     "s": 9,
+     "file": "The State Funeral of Sir Winston Churchill - geograph.org.uk - 7648301.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 10,
+     "file": "The State Funeral of Sir Winston Churchill - geograph.org.uk - 7648306.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 11,
+     "file": "Clapham Junction Sir Winston Churchill's Funeral Train geograph-2675150-by-Ben-Brooksbank.jpg",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "title": "Last Words",
+   "mode": "people",
+   "stamp": [
+    "28 MARCH",
+    "1969"
+   ],
+   "sentences": [
+    "But on 28 March 1969, Dwight D. Eisenhower dies of heart failure at Walter Reed, the hospital of Marshall and MacArthur.",
+    "Since 1955, he has had seven heart attacks.",
+    "His last words are about his family, and his country.",
+    "He lies in state in the Capitol Rotunda.",
+    "Among the guests at his funeral is President Charles de Gaulle of France.",
+    "A funeral train carries him home to Abilene, Kansas.",
+    "As he asked, he is buried in a Government Issue casket, in his Second World War uniform.",
+    "He lies next to his son Doud, who died at the age of three."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Dwight D. Eisenhower as General of the Army.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "DWIGHT D. EISENHOWER",
+     "role": "SUPREME ALLIED COMMANDER"
+    },
+    {
+     "s": 1,
+     "film": "pt_grave",
+     "from": 33,
+     "to": 36.5
+    },
+    {
+     "s": 2,
+     "file": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 3,
+     "film": "pt_rhine",
+     "from": 74,
+     "to": 77.5
+    },
+    {
+     "s": 4,
+     "file": "Photographs of the Funeral Ceremonies of Dwight D. Eisenhower - DPLA - 885d80e9b033924c5b2e93e20ebfde8d (page 10).jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "file": "Funeral services for Dwight D. Eisenhower, March 1969.jpg",
+     "zoom": 1.1,
+     "label": "WASHINGTON · 31 MARCH 1969"
+    },
+    {
+     "s": 6,
+     "film": "pt_grave",
+     "from": 40,
+     "to": 43
+    },
+    {
+     "s": 7,
+     "file": "Dwight D. Eisenhower, Omar N. Bradley, and George S. Patton.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 8,
+     "film": "pt_grave",
+     "from": 132,
+     "to": 135
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "I've always loved my wife, my children, and my grandchildren, and I've always loved my country. I want to go. God, take me.",
+      "name": "DWIGHT D. EISENHOWER",
+      "role": "HIS LAST WORDS, 28 MARCH 1969"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg"
+      },
+      {
+       "dur": 4.0,
+       "film": "pt_grave",
+       "from": 81,
+       "to": 85.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "France Is a Widow",
+   "mode": "people",
+   "stamp": [
+    "COLOMBEY"
+   ],
+   "sentences": [
+    "But at Colombey-les-Deux-Églises, on the evening of 9 November 1970, Charles de Gaulle is watching the news on television.",
+    "An aneurysm kills him suddenly.",
+    "His wife asks to tell the family before the news is released.",
+    "The next morning, President Georges Pompidou announces it on television: General de Gaulle is dead. France is a widow.",
+    "De Gaulle wanted no presidents or ministers at his funeral, only his comrades of the Liberation.",
+    "So the world's leaders gather at a separate service, in Notre-Dame.",
+    "Eight young men of Colombey carry him to his grave, next to his daughter Anne.",
+    "As his coffin is lowered, the bells of every church in France toll.",
+    "His tombstone carries only his name, and the years of his birth and death."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Charles de Gaulle-1963.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "CHARLES DE GAULLE",
+     "role": "PRESIDENT OF FRANCE"
+    },
+    {
+     "s": 1,
+     "film": "al_dg59",
+     "from": 54,
+     "to": 57.5
+    },
+    {
+     "s": 2,
+     "film": "al_big",
+     "from": 102,
+     "to": 104.5
+    },
+    {
+     "s": 3,
+     "file": "De Gaulle-OWI.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 4,
+     "film": "al_dg59",
+     "from": 16,
+     "to": 19
+    },
+    {
+     "s": 4,
+     "film": "al_dg59",
+     "from": 23,
+     "to": 26
+    },
+    {
+     "s": 5,
+     "film": "al_dg59",
+     "from": 60,
+     "to": 63
+    },
+    {
+     "s": 6,
+     "film": "al_dg59",
+     "from": 43,
+     "to": 46.5
+    },
+    {
+     "s": 7,
+     "file": "Charles de Gaulle-1963.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 8,
+     "file": "De Gaulle-OWI.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 9,
+     "film": "al_dg59",
+     "from": 66,
+     "to": 69
+    }
+   ]
+  },
+  {
+   "title": "The Folk Hero",
+   "mode": "people",
+   "stamp": [
+    "KANSAS CITY"
+   ],
+   "sentences": [
+    "But in Kansas City, on 5 December 1972, Harry S. Truman is taken to hospital with pneumonia.",
+    "His organs fail, he falls into a coma, and on 26 December he dies, at the age of 88.",
+    "He is the oldest living president.",
+    "His wife Bess chooses a simple private service at his library, instead of a state funeral.",
+    "When he left office, he was one of the most unpopular presidents in history.",
+    "After his death, he becomes a kind of political folk hero.",
+    "He is buried at his library, in Independence, Missouri."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "al_fdrfun",
+     "from": 381,
+     "to": 384.5
+    },
+    {
+     "s": 2,
+     "film": "al_fdrfun",
+     "from": 401,
+     "to": 404.5
+    },
+    {
+     "s": 3,
+     "file": "Harry S Truman, bw half-length photo portrait, facing front, 1945.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 4,
+     "film": "al_fdrfun",
+     "from": 421,
+     "to": 424.5
+    },
+    {
+     "s": 5,
+     "file": "L to R, British Prime Minister Winston Churchill, President Harry S. Truman, and Soviet leader Josef Stalin in the... - NARA - 198958.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "film": "al_fdrfun",
+     "from": 486,
+     "to": 489
+    },
+    {
+     "s": 7,
+     "film": "al_fdrfun",
+     "from": 426,
+     "to": 429
+    }
+   ]
+  },
+  {
+   "title": "The Marshal",
+   "mode": "people",
+   "stamp": [
+    "MOSCOW"
+   ],
+   "sentences": [
+    "But in Moscow, on 18 June 1974, Marshal Georgy Zhukov dies after a stroke.",
+    "He led the Soviet victory in the Battle of Berlin, and accepted the German surrender.",
+    "After the war, Stalin sends him far from Moscow, to Odessa, and then to the Urals.",
+    "After Stalin's death, Zhukov sits on the military tribunal at Beria's trial.",
+    "His memoirs wait a decade for the censors, because he refuses to inflate Brezhnev's part in the war.",
+    "A stroke in 1967 leaves him paralysed on his left side.",
+    "His ashes are buried in the Kremlin Wall, alongside the other marshals of the Soviet Union."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Lot 8988-19 (SC-111-27435) (22065879869).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "GEORGY ZHUKOV",
+     "role": "MARSHAL OF THE SOVIET UNION"
+    },
+    {
+     "s": 2,
+     "film": "al_berlin",
+     "from": 34.6,
+     "to": 37.5,
+     "label": "BERLIN · JUNE 1945"
+    },
+    {
+     "s": 2,
+     "file": "Zhukov Eisenhower Montgomery de Lattre.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 3,
+     "file": "Marshal Zhukov at 1945 Moscow Victory Parade.jpg",
+     "zoom": 1.1,
+     "label": "MOSCOW · 24 JUNE 1945"
+    },
+    {
+     "s": 4,
+     "film": "al_berlin",
+     "from": 38.3,
+     "to": 40.5
+    },
+    {
+     "s": 5,
+     "file": "Zhukov Eisenhower Montgomery de Lattre.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "file": "Montgomery receives Order of Victory HD-SN-99-02756.JPG",
+     "zoom": 1.1
+    },
+    {
+     "s": 7,
+     "file": "Lot 8988-19 (SC-111-27435) (22065879869).jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    }
+   ]
+  },
+  {
+   "title": "The Old Rival",
+   "mode": "people",
+   "stamp": [
+    "TAIPEI"
+   ],
+   "sentences": [
+    "But in Taipei, on 5 April 1975, Chiang Kai-shek dies of kidney failure and heart failure, at the age of 87.",
+    "A month of mourning is declared.",
+    "It is the same day of the year on which MacArthur died.",
+    "26 years earlier, he came to Taiwan, after he lost the civil war to Mao's Communists.",
+    "In mainland China, the Communist papers print only a brief headline: Chiang Kai-shek Has Died.",
+    "But Mao Zedong privately takes an entire day off to mourn his old rival.",
+    "Chiang's body is put in a copper coffin, and only temporarily interred, at Cihu.",
+    "His family hopes to bury him one day at his birthplace, on the mainland."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Chiang Kai-shek.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "CHIANG KAI-SHEK",
+     "role": "LEADER OF NATIONALIST CHINA"
+    },
+    {
+     "s": 2,
+     "file": "Generalissimo Chiang Kai-shek, Bestanddeelnr 900-6779.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 3,
+     "film": "al_big",
+     "from": 89,
+     "to": 92
+    },
+    {
+     "s": 4,
+     "file": "Cairo conference.jpg",
+     "zoom": 1.1,
+     "label": "CAIRO · NOVEMBER 1943"
+    },
+    {
+     "s": 5,
+     "file": "Generalissimo Chiang Kai-shek, Bestanddeelnr 900-6779.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 6,
+     "file": "1945 Mao and Chiang.jpg",
+     "zoom": 1.1,
+     "name": "MAO ZEDONG",
+     "role": "COMMUNIST LEADER"
+    },
+    {
+     "s": 7,
+     "file": "Chiang Kai-shek.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 8,
+     "film": "al_big",
+     "from": 114,
+     "to": 116.5
+    }
+   ]
+  },
+  {
+   "title": "The Last of Them",
+   "mode": "people",
+   "stamp": [
+    "24 MARCH",
+    "1976"
+   ],
+   "sentences": [
+    "But on 24 March 1976, Field Marshal Bernard Montgomery dies at his home, Isington Mill, in Hampshire, at the age of 88.",
+    "He is Viscount Montgomery of Alamein, the commander of the Eighth Army in the desert.",
+    "In his memoirs, he attacked many of his wartime comrades, Eisenhower among them.",
+    "Once, told that his secret diary might be worth 100,000 dollars, he grinned: Well, I guess I won't die in the poor house after all.",
+    "After a funeral at St George's Chapel, Windsor, he is buried in the churchyard at Binsted.",
+    "Of all the men who led the Allies to victory, not one dies in battle."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Field Marshal Sir Bernard Montgomery, 1944 TR2721.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "name": "BERNARD MONTGOMERY",
+     "role": "FIELD MARSHAL"
+    },
+    {
+     "s": 2,
+     "file": "Teilkapitulation – 040545.jpg",
+     "zoom": 1.1,
+     "label": "LÜNEBURG HEATH · 4 MAY 1945"
+    },
+    {
+     "s": 3,
+     "file": "Gen. Bernard Law Montgomery and Lt. Gen. George S. Patton, Jr.,.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "file": "Veldmaarschalk Montgomery, NG-2006-50-6.jpg",
+     "zoom": 1.15
+    },
+    {
+     "s": 5,
+     "file": "Field Marshal Sir Bernard Montgomery, 1944 TR2721.jpg",
+     "zoom": 1.6,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 6,
+     "film": "al_yalta",
+     "from": 186,
+     "to": 190
+    }
+   ]
+  }
+ ]
+}

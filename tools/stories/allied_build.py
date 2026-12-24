@@ -480,7 +480,7 @@ STORY = {
          "text": "...the famous general who survived two wars only to die of injuries received in an automobile accident.",
          "excerpt": "260-330 s of the film's sound"}},
  "pre": [{"dur": 2.8, "film": "al_fdrfun", "from": 34.2, "to": 37.0, "stamp": ["12 APRIL", "1945"], "sfx": "low_rumble"}],
- "tone": [FDR_WS, TRUMAN, STALIN_P, STALIN45, BERIA, MARSHALL, MAC, MAC_PIPE, CHURCHILL, CH_V, IKE, DG42, DG63,
+ "tone": [NPG, FDR_WS, TRUMAN, STALIN_P, STALIN45, BERIA, MARSHALL, MAC, MAC_PIPE, CHURCHILL, CH_V, IKE, DG42, DG63,
           ZH_SURR, CHIANG, CHIANG_A, MONTY, P45, NPG],
  "whole": [],
  "trims": {MONTY_NL: [0.03, 0.03, 0.03, 0.06]},
