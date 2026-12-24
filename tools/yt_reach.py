@@ -3,7 +3,7 @@ no impressions, the YouTube Reporting API has them in the daily 'channel_reach_b
 creates the reporting job (once, kept on the channel; YouTube then also writes ~30 days of history, first files in
 ~1-2 days); every run downloads the files there are and sums them per video -> work/yt_reach.json + a table.
 Read-only otherwise. Runs in the 'stats' workflow (keys only in Secrets)."""
-import csv, io, json, pathlib, sys
+import csv, io, json, pathlib, sys, time
 from collections import defaultdict
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "lib"))
@@ -47,7 +47,11 @@ if not reports:
 creds.refresh(Request())
 imp, clicks, days = defaultdict(float), defaultdict(float), defaultdict(set)
 for rep in reports:                                    # each file = one day, CSV, at its own download URL
-    r = requests.get(rep["downloadUrl"], headers={"Authorization": "Bearer " + creds.token}, timeout=120)
+    for wait in (0, 20, 45, 90):                       # Dec 24: 95 files in a row answered 429 -> a pause between them
+        time.sleep(wait or 0.7)
+        r = requests.get(rep["downloadUrl"], headers={"Authorization": "Bearer " + creds.token}, timeout=120)
+        if r.status_code != 429:
+            break
     r.raise_for_status()
     for row in csv.DictReader(io.StringIO(r.content.decode("utf-8"))):
         n = float(row.get("video_thumbnail_impressions") or 0)
