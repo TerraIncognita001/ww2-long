@@ -67,8 +67,8 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 |---|---|---|---|---|
 | чт 24.12 21:00 | How Every Major Allied Leader Died | F5 | готовий сценарій | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
 | пт 25.12 02:00 | What Happened to the People in Hitler's Bunker | F4 | та сама аудиторія, що й хіт | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
-| пт 25.12 21:00 | The ENTIRE History of the King Tiger | F1 | наш Tiger 351 (№3) | план |
-| сб 26.12 02:00 | What Happened to the Wives of Nazi Leaders | F4 | у ніші 2,3 млн | план |
+| пт 25.12 21:00 | The ENTIRE History of the King Tiger | F1 | наш Tiger 351 (№3) | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
+| сб 26.12 02:00 | What Happened to the Wives of Nazi Leaders | F4 | у ніші 2,3 млн | ⏳ пишеться: робить сесія WW2-long, автопілот не чіпає |
 | сб 26.12 21:00 | The ENTIRE History of the Me 262 | F1 | літаки в нас 193–198 | план |
 | нд 27.12 02:00 | How Every Feared SS Commander Died | F5 | у ніші 491 тис. | план |
 | нд 27.12 21:00 | The ENTIRE History of the P-51 Mustang | F1 | після B-29 і B-17 | план |
