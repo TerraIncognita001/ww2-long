@@ -74,7 +74,7 @@ Nazi leaders (F5) — 925 переглядів за 6 днів, медіана �
 | нд 27.12 21:00 | What Happened to the Children of Nazi Leaders | F4 | у ніші 2,5 млн; лише публічні факти зі статей | ✅ SRtSyivqtzU + тизери C-ZG0QyMgPE (21:30), ufaGZEwJXmA (00:00) |
 | пн 28.12 02:00 | The ENTIRE History of the Stuka | F1 | техніка (щоб не було трьох нацистських тем поспіль) | ✅ V-XOL1ke1to + тизери dFJ9v0r-zw4 (02:30), 0FqbnmCj8bE (05:00) |
 | пн 28.12 21:00 | How Every Defendant at Nuremberg Ended | F5 | суд + долі; плівка ADC вже є | ✅ YhYFYQtrKhA + тизери vWUhbtnox4c (21:30), VdH1l_yT0As (00:00) |
-| вт 29.12 02:00 | How Every Major Fascist Leader Died | F5 | у ніші 371 тис. (Муссоліні, Чано, Антонеску…) | план |
+| вт 29.12 02:00 | How Every Major Fascist Leader Died | F5 | у ніші 371 тис. (Муссоліні, Чано, Антонеску…) | ⏳ пишеться |
 | вт 29.12 21:00 | The ENTIRE History of the Red Army in WW2 | F1 | ціла армія | план |
 | ср 30.12 02:00 | What Happened to the Enola Gay Crew | F4 | B-29 — наш сильний | план |
 | ср 30.12 21:00 | The ENTIRE History of the T-34 | F1 | танки | план |
