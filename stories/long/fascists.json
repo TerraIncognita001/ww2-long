@@ -105,6 +105,11 @@
    "crop": "600:338:20:66",
    "credit": "Descheg-Monatsschau 23 (January 1944) (public domain in the US as seized enemy property, via Internet Archive)"
   },
+  "pt_linz": {
+   "url": "https://archive.org/download/ADC-4633b/ADC-4633b.mov",
+   "mono": true,
+   "credit": "US troops at Linz, Austria, May 1945: US Army Signal Corps / NARA ADC-4633b (public domain, via Internet Archive)"
+  },
   "fl_milan": {
    "url": "https://archive.org/download/111-adc-4315/111-adc-4315.mp4",
    "mono": true,
@@ -1160,9 +1165,9 @@
     },
     {
      "s": 7,
-     "film": "fl_milan",
-     "from": 311,
-     "to": 315
+     "film": "pt_linz",
+     "from": 3,
+     "to": 6.5
     },
     {
      "s": 8,

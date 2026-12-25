@@ -36,6 +36,8 @@ FILMS = {
               "mono": True, "crop": "640:360:20:100", "credit": dw("Die Deutsche Wochenschau 722 (5 July 1944)")},
  "fl_wdesch": {"url": IA + "1944-01-xx-Descheg-Monatsschau-23/1944-01-xx-Descheg-monatsschauNr.2317m03s640x480.mkv",
                "mono": True, "crop": "600:338:20:66", "credit": dw("Descheg-Monatsschau 23 (January 1944)")},
+ "pt_linz": {"url": "https://archive.org/download/ADC-4633b/ADC-4633b.mov", "mono": True,
+             "credit": "US troops at Linz, Austria, May 1945: US Army Signal Corps / NARA ADC-4633b (public domain, via Internet Archive)"},
  "fl_milan": {"url": IA + "111-adc-4315/111-adc-4315.mp4", "mono": True, "crop": "600:338:28:68",
               "credit": cr("Milan, Italy, 30 April 1945: US Army Signal Corps / NARA 111-ADC-4315")},
  "fl_quis": {"url": IA + "111-adc-9794/111-adc-9794.mp4", "mono": True, "crop": "600:338:28:60",
@@ -278,7 +280,7 @@ C = [
   "And three days after that, the president of Hungary approves the sentence."],
   "shots": [pic(1, SZA_T, zoom=1.1, x=0.4, y=0.3), pic(2, SZA, reveal=[0.7, 0.3], name="FERENC SZÁLASI", role="LEADER OF THE ARROW CROSS"),
             pic(3, SZA_K, zoom=1.05, note="163 DAYS"), pic(4, SZA_M, zoom=1.05), pic(5, SZA_B, zoom=1.1), pic(6, SZA_P, zoom=1.05),
-            film(7, "fl_milan", 311, 4), pic(8, SZA_T2, zoom=1.05), pic(9, SZA_41, zoom=1.1, x=0.6, y=0.3), pic(10, SZA_T, zoom=1.6, x=0.42, y=0.3)],
+            film(7, "pt_linz", 3, 3.5), pic(8, SZA_T2, zoom=1.05), pic(9, SZA_41, zoom=1.1, x=0.6, y=0.3), pic(10, SZA_T, zoom=1.6, x=0.42, y=0.3)],
   "beats": [silent(4, (3.5, SZA_G, 0, {}), (3, SZA_K, 0, {}))]},
 
  {"title": "Exactly One Year", "mode": "people", "stamp": ["THE HAGUE"], "sentences": [
@@ -405,7 +407,7 @@ STORY = {
  "trims": {BONO: [0.13, 0.05, 0.05, 0.06], MSS_I: [0.04, 0.05, 0.04, 0.07], MSS_J: [0.04, 0.05, 0.04, 0.07], TIS_T: [0.02, 0.02, 0.02, 0.08],
            GS_HOT: [0, 0, 0, 0.05], DOR_C: [0.02, 0.02, 0.02, 0.08], CIA: [0, 0, 0, 0.06]},
  "thumb": {"file": MUS_40},
- "cover": {"layout": "split", "file": MUS_40, "file2": MSS, "grade": "tone", "grade2": "tone", "x": 0.5, "y": 0.1, "x2": 0.5, "y2": 0.4,
+ "cover": {"layout": "split", "file": MUS_40, "file2": DEG, "grade": "tone", "grade2": "tone", "x": 0.5, "y": 0.1, "x2": 0.5, "y2": 0.12,
            "plates": "MUSSOLINI|DEGRELLE", "words": "WHO GOT AWAY?", "words_pos": "bottom", "text": ["FASCIST LEADERS", "WHO GOT AWAY?"], "key": ["FASCIST"],
            "note": "Degrelle lived freely in Spain until 1994",
            "variants": []},
@@ -426,8 +428,6 @@ STORY = {
    "name": "The Fascist Leader Who Crashed on a Spanish Beach"}],
  "chapters": C,
 }
-STORY["cover"]["file2"] = DEG
-STORY["cover"]["y2"] = 0.12
 
 out = ROOT / "stories" / "long" / "fascists.json"
 out.write_bytes((json.dumps(STORY, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
