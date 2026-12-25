@@ -253,7 +253,9 @@ def commons_photo(name):
         return own, own.with_name(own.name + ".credit").read_text(encoding="utf-8")
     name = str(name).replace(" ", "_")
     PHOTOS.mkdir(parents=True, exist_ok=True)
-    slug = re.sub(r"[^A-Za-z0-9._-]+", "_", name)[:120]
+    slug = re.sub(r"[^A-Za-z0-9._-]+", "_", name)
+    if len(slug) > 120:      # five photos with one long name became ONE file (the beach photos, Dec 25)
+        slug = hashlib.sha1(name.encode()).hexdigest()[:10] + "_" + slug[:109]
     if len(re.sub(r"[^A-Za-z0-9]", "", pathlib.Path(slug).stem)) < 6:    # a Cyrillic name leaves '_.jpg': two such
         slug = hashlib.sha1(name.encode()).hexdigest()[:10] + "_" + slug  # files took each other's place (Dec 24)
     out = PHOTOS / (slug + ".jpg")

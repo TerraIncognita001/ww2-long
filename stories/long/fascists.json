@@ -1,0 +1,1832 @@
+{
+ "priority": 10,
+ "format": "story",
+ "voice": "andrii",
+ "intro_beats": true,
+ "topic": "Benito Mussolini",
+ "sources": [
+  "Benito Mussolini",
+  "Death of Benito Mussolini",
+  "Fall of the Fascist regime in Italy",
+  "Gran Sasso raid",
+  "Galeazzo Ciano",
+  "Verona trial",
+  "Emilio De Bono",
+  "Achille Starace",
+  "Roberto Farinacci",
+  "Jacques Doriot",
+  "Vidkun Quisling",
+  "Ferenc Szálasi",
+  "Anton Mussert",
+  "Ion Antonescu",
+  "Horia Sima",
+  "Jozef Tiso",
+  "Ante Pavelić",
+  "Léon Degrelle"
+ ],
+ "title": "How Every Major Fascist Leader Died",
+ "question": "Which of these fascist leaders got away with the most: Pavelić, Degrelle or Sima?",
+ "summary": "Mussolini hid in a German truck. His son-in-law turned to face the rifles. Starace was out for a morning run. Quisling, Szálasi, Mussert, Antonescu and Tiso went on trial. Pavelić was shot at a bus stop in Argentina, and one fascist leader fell out of the sky onto a Spanish beach and lived until 1994.",
+ "tags": [
+  "fascist leaders",
+  "how fascist leaders died",
+  "Benito Mussolini",
+  "death of Mussolini",
+  "Galeazzo Ciano",
+  "Vidkun Quisling",
+  "Ion Antonescu",
+  "Ferenc Szálasi",
+  "Ante Pavelić",
+  "Jozef Tiso",
+  "Leon Degrelle",
+  "Anton Mussert",
+  "WW2 history",
+  "WW2 documentary"
+ ],
+ "pronounce": {
+  "Ciano": "Chah-no",
+  "Szálasi": "Sah-lah-shee",
+  "Pavelić": "Pah-veh-litch",
+  "Degrelle": "Duh-grell",
+  "Doriot": "Dorry-oh",
+  "Starace": "Stah-rah-cheh",
+  "Farinacci": "Fah-ree-nah-chee",
+  "Jasenovac": "Yah-seh-no-vats",
+  "Beneš": "Beh-nesh",
+  "Tiso": "Tee-so",
+  "Jozef": "Yo-zef",
+  "Horia": "Hor-ya",
+  "Sima": "See-mah",
+  "Saint-Denis": "San Deh-nee",
+  "Léon": "Lay-on",
+  "Mussert": "Muh-sert",
+  "Perón": "Peh-ron",
+  "Málaga": "Mah-lah-gah",
+  "Dongo": "Don-go"
+ },
+ "films": {
+  "fl_fdr43": {
+   "url": "https://archive.org/download/ARC-38969/ARC-38969.mov",
+   "mono": true,
+   "credit": "United News, July 1943: Office of War Information / NARA 38969 (public domain, via Internet Archive)"
+  },
+  "fl_exec": {
+   "url": "https://archive.org/download/1945-04-30_Mussolini_Executed/1945-04-30_Mussolini_Executed.mpeg",
+   "mono": true,
+   "crop": "640:360:36:52",
+   "credit": "Universal Newsreel, 30 April 1945, 'Mussolini Executed' (public domain, via Internet Archive)"
+  },
+  "fl_romebomb": {
+   "url": "https://archive.org/download/NPC-10437/428-npc-10437_Italian_propaganda_film__Giornale_Luce_No_3.mp4",
+   "mono": true,
+   "credit": "Giornale Luce, 1943, captured film: NARA 428-NPC-10437 (public domain, via Internet Archive)"
+  },
+  "pp_italy": {
+   "url": "https://archive.org/download/1943-09-22-Die-Deutsche-Wochenschau-681/1943-09-22-DieDeutscheWochenschauNr.68124m53s720x544.mkv",
+   "mono": true,
+   "crop": "690:388:15:75",
+   "credit": "Die Deutsche Wochenschau 681 (22 September 1943) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "fl_w562": {
+   "url": "https://archive.org/download/19410611DieDeutscheWochenschauNr.56226m19s720x544/1941-06-11%20-%20Die%20Deutsche%20Wochenschau%20Nr.%20562%20%2826m%2019s%2C%20720x544%29.mp4",
+   "mono": true,
+   "crop": "600:338:16:66",
+   "credit": "Die Deutsche Wochenschau 562 (11 June 1941) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "ng_dietl": {
+   "url": "https://archive.org/download/1944-07-05-Die-Deutsche-Wochenschau-722/1944-07-05-DieDeutscheWochenschauNr.72211m53s720x544.mkv",
+   "mono": true,
+   "crop": "640:360:20:100",
+   "credit": "Die Deutsche Wochenschau 722 (5 July 1944) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "fl_wdesch": {
+   "url": "https://archive.org/download/1944-01-xx-Descheg-Monatsschau-23/1944-01-xx-Descheg-monatsschauNr.2317m03s640x480.mkv",
+   "mono": true,
+   "crop": "600:338:20:66",
+   "credit": "Descheg-Monatsschau 23 (January 1944) (public domain in the US as seized enemy property, via Internet Archive)"
+  },
+  "fl_milan": {
+   "url": "https://archive.org/download/111-adc-4315/111-adc-4315.mp4",
+   "mono": true,
+   "crop": "600:338:28:68",
+   "credit": "Milan, Italy, 30 April 1945: US Army Signal Corps / NARA 111-ADC-4315 (public domain, via Internet Archive)"
+  },
+  "fl_quis": {
+   "url": "https://archive.org/download/111-adc-9794/111-adc-9794.mp4",
+   "mono": true,
+   "crop": "600:338:28:60",
+   "credit": "Quisling in court, Oslo, 26 May 1945: US Army Signal Corps / NARA 111-ADC-9794 (public domain, via Internet Archive)"
+  },
+  "fl_oslo": {
+   "url": "https://archive.org/download/youtube-62ZU9VSkGnk/62ZU9VSkGnk.mp4",
+   "mono": true,
+   "crop": "600:338:20:66",
+   "credit": "United News, June 1945, 'Norway Returns to Freedom': Office of War Information / NARA 39067 (public domain, via Internet Archive)"
+  }
+ },
+ "period_audio": {
+  "crack": {
+   "file": "Roosevelt First Crack in the Axis July 1943.mp3",
+   "url": "https://archive.org/details/ARC-38969",
+   "speaker": "President Franklin D. Roosevelt",
+   "date": "28 JULY 1943",
+   "credit": "President Roosevelt, 28 July 1943, United News: Office of War Information / NARA 38969 (public domain, via Internet Archive)",
+   "text": "The first crack in the Axis has come. The criminal, corrupt fascist regime in Italy is going to pieces.",
+   "excerpt": "515.05-523.75 s of the newsreel's sound"
+  }
+ },
+ "pre": [
+  {
+   "dur": 2.8,
+   "film": "fl_exec",
+   "from": 9.0,
+   "to": 11.8,
+   "stamp": [
+    "25 JULY",
+    "1943"
+   ],
+   "sfx": "low_rumble"
+  }
+ ],
+ "tone": [
+  "Mussolini 1940 (retouched).jpg",
+  "Benito Mussolini 1944 (cropped).jpg",
+  "Bundesarchiv Bild 183-R99301, Münchener Abkommen, Chamberlain, Mussolini, Ciano.jpg",
+  "Général de Bono (Vianello) - btv1b53139640f.jpg",
+  "Achille Starace.jpg",
+  "Roberto Farinacci 1940.jpg",
+  "Roberto Farinacci 1925.jpg",
+  "Doriot, député de la Seine - btv1b90557709 Trim.jpg",
+  "Ferenc Szálasi.jpg",
+  "Szálasi 1941.jpg",
+  "Anton Mussert, Bestanddeelnr 900-2931.jpg",
+  "Bukarest- 1. Staatsjugendtag, Marschall Antonescu auf Tribüne, seitlich, nahe - LABW - Staatsarchiv Freiburg W 134 Nr. 032261.jpeg",
+  "Bundesarchiv Bild 146-2010-0049, Josef Tiso.jpg",
+  "Ante Pavelić StAF W 134 Nr. 026020 Bild 1 (5-92156-1).jpg",
+  "Ante Pavelić in hospital.jpg",
+  "Léon Degrelle portrait.jpg"
+ ],
+ "whole": [
+  "Galeazzo Ciano Diaries 1947 Title.jpg",
+  "Votazione odg Grandi.jpg"
+ ],
+ "trims": {
+  "Général de Bono (Vianello) - btv1b53139640f.jpg": [
+   0.13,
+   0.05,
+   0.05,
+   0.06
+  ],
+  "Inspectie door Anton Mussert NSB (serietitel), NG-2007-35-106.jpg": [
+   0.04,
+   0.05,
+   0.04,
+   0.07
+  ],
+  "Jeugdstorm begroet Mussert Jeugdstorm (serietitel), NG-2007-35-57.jpg": [
+   0.04,
+   0.05,
+   0.04,
+   0.07
+  ],
+  "Prinses Margriet Josef Tiso, Bestanddeelnr 901-9672.jpg": [
+   0.02,
+   0.02,
+   0.02,
+   0.08
+  ],
+  "Bundesarchiv Bild 101I-567-1503B-06, Gran Sasso, Hotel Campo Imperatore.jpg": [
+   0,
+   0,
+   0,
+   0.05
+  ],
+  "1er Congrès du Parti populaire français - discours de M. Doriot - btv1b90453371.jpg": [
+   0.02,
+   0.02,
+   0.02,
+   0.08
+  ],
+  "Ritratto del Conte Galeazzo Ciano.jpg": [
+   0,
+   0,
+   0,
+   0.06
+  ]
+ },
+ "thumb": {
+  "file": "Mussolini 1940 (retouched).jpg"
+ },
+ "cover": {
+  "layout": "split",
+  "file": "Mussolini 1940 (retouched).jpg",
+  "file2": "Léon Degrelle portrait.jpg",
+  "grade": "tone",
+  "grade2": "tone",
+  "x": 0.5,
+  "y": 0.1,
+  "x2": 0.5,
+  "y2": 0.12,
+  "plates": "MUSSOLINI|DEGRELLE",
+  "words": "WHO GOT AWAY?",
+  "words_pos": "bottom",
+  "text": [
+   "FASCIST LEADERS",
+   "WHO GOT AWAY?"
+  ],
+  "key": [
+   "FASCIST"
+  ],
+  "note": "Degrelle lived freely in Spain until 1994",
+  "variants": []
+ },
+ "promos": [
+  {
+   "id": "fascists_truck",
+   "chapter": 3,
+   "sentences": [
+    "The dictator of Italy hides in a German truck, under a blanket.",
+    "He even wears a German helmet.",
+    "But a partisan looks under the bench, and finds him: Mussolini."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "pp_italy",
+     "from": 1370,
+     "to": 1374
+    },
+    {
+     "s": 2,
+     "film": "pp_italy",
+     "from": 920,
+     "to": 924
+    },
+    {
+     "s": 3,
+     "film": "pp_italy",
+     "from": 1035,
+     "to": 1039.5
+    }
+   ],
+   "top": "MUSSOLINI|IN A GERMAN HELMET",
+   "key": [
+    "MUSSOLINI"
+   ],
+   "cta": {
+    "kind": "number",
+    "big": "34",
+    "line": "THE TRUCK. DID HE GET AWAY?"
+   },
+   "end": "DID HE GET AWAY?",
+   "name": "Mussolini Hid Under a Blanket in Truck Number 34"
+  },
+  {
+   "id": "fascists_beach",
+   "chapter": 11,
+   "sentences": [
+    "On the last day of the war, a German bomber crashes in Spain.",
+    "On board is a fascist leader, already sentenced to death.",
+    "And Spain makes a strange decision: it hides him."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (2 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "file": "Léon Degrelle portrait.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.15
+    },
+    {
+     "s": 3,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (5 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "top": "A FASCIST LEADER|FELL ON A BEACH",
+   "key": [
+    "FASCIST"
+   ],
+   "cta": {
+    "kind": "redacted",
+    "line": "SPAIN DECIDES TO",
+    "hidden": "HIDE HIM"
+   },
+   "end": "WHAT DID SPAIN DO?",
+   "name": "The Fascist Leader Who Crashed on a Spanish Beach"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "",
+   "mode": "people",
+   "sentences": [
+    "On 25 July 1943, in Rome, Benito Mussolini leaves a meeting with the king, and is taken away in an ambulance: he is under arrest.",
+    "After almost twenty-one years, the first fascist dictator has fallen, and from Norway to Romania, others still rule by his example.",
+    "One of them, Vidkun Quisling, has given his own name to the word for a traitor.",
+    "But one of these leaders will live in freedom until 1994. Who is he?",
+    "And the first of them to die is a member of Mussolini's own family."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "fl_romebomb",
+     "from": 215,
+     "to": 219,
+     "stamp": [
+      "ROME"
+     ]
+    },
+    {
+     "s": 1,
+     "film": "fl_romebomb",
+     "from": 225,
+     "to": 229.5
+    },
+    {
+     "s": 2,
+     "file": "Mussolini 1940 (retouched).jpg",
+     "reveal": [
+      0.75,
+      0.3
+     ],
+     "name": "BENITO MUSSOLINI",
+     "role": "DICTATOR OF ITALY"
+    },
+    {
+     "s": 2,
+     "film": "fl_exec",
+     "from": 16,
+     "to": 19.5
+    },
+    {
+     "s": 3,
+     "film": "fl_quis",
+     "from": 53,
+     "to": 57.5,
+     "name": "VIDKUN QUISLING",
+     "role": "NORWAY"
+    },
+    {
+     "s": 4,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (3 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 183-R99301, Münchener Abkommen, Chamberlain, Mussolini, Ciano.jpg",
+     "zoom": 1.15,
+     "x": 0.85,
+     "y": 0.3
+    }
+   ],
+   "beats": [
+    {
+     "after": 1,
+     "audio": {
+      "src": "crack",
+      "from": 0,
+      "to": 8.7
+     },
+     "source": "PRESIDENT ROOSEVELT · 28 JULY 1943",
+     "shots": [
+      {
+       "dur": 8.7,
+       "film": "fl_fdr43",
+       "from": 515.05,
+       "to": 523.75,
+       "source": "PRESIDENT ROOSEVELT · 28 JULY 1943"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Son-in-Law",
+   "mode": "people",
+   "stamp": [
+    "VERONA"
+   ],
+   "sentences": [
+    "But in Verona, in January 1944, one of the men on trial for his life is Mussolini's own son-in-law.",
+    "Count Galeazzo Ciano married the dictator's daughter, Edda, and in 1936, he became the foreign minister of Italy.",
+    "On the day when Mussolini went to war, he opened his diary.",
+    "In July 1943, in the Grand Council, he voted against his father-in-law.",
+    "Then he made a mistake: he asked the Germans for help.",
+    "They flew the family to Munich, and handed him over to Mussolini's new government.",
+    "Edda offers them his secret diaries in return for his life, but Hitler says no.",
+    "Next to Ciano sits an old marshal, Emilio De Bono, who once organised the March on Rome.",
+    "When he hears the sentence, he is said to joke that they barely got him: he is seventy-eight.",
+    "On 11 January, five men are tied to chairs, to be shot in the back, as traitors.",
+    "At the last moment, Ciano twists around, to face the men with the rifles.",
+    "Edda escapes to Switzerland with five of the diaries, and at Nuremberg, the prosecutors use them against Hitler's foreign minister."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "fl_exec",
+     "from": 40,
+     "to": 42.9
+    },
+    {
+     "s": 1,
+     "file": "Processo Verona 1944.png",
+     "zoom": 1.05
+    },
+    {
+     "s": 2,
+     "file": "Ritratto del Conte Galeazzo Ciano.jpg",
+     "reveal": [
+      0.6,
+      0.24
+     ],
+     "name": "GALEAZZO CIANO",
+     "role": "FOREIGN MINISTER OF ITALY"
+    },
+    {
+     "s": 3,
+     "file": "Mussolini-dichiarazione-guerra.jpg",
+     "zoom": 1.3,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 4,
+     "file": "Votazione odg Grandi.jpg",
+     "zoom": 1.05,
+     "note": "19 AGAINST 8"
+    },
+    {
+     "s": 5,
+     "file": "Mussolini-ciano-hitler-1000x600.jpg",
+     "zoom": 1.1,
+     "x": 0.8,
+     "y": 0.3
+    },
+    {
+     "s": 6,
+     "film": "pp_italy",
+     "from": 1335,
+     "to": 1339
+    },
+    {
+     "s": 7,
+     "file": "Bundesarchiv Bild 183-R99301, Münchener Abkommen, Chamberlain, Mussolini, Ciano.jpg",
+     "zoom": 1.15,
+     "x": 0.85,
+     "y": 0.3
+    },
+    {
+     "s": 8,
+     "file": "Général de Bono (Vianello) - btv1b53139640f.jpg",
+     "reveal": [
+      0.7,
+      0.38
+     ],
+     "name": "EMILIO DE BONO",
+     "role": "MARSHAL OF ITALY"
+    },
+    {
+     "s": 8,
+     "file": "Naples Fascist rally on 24 October 1922.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 9,
+     "film": "fl_wdesch",
+     "from": 131,
+     "to": 135
+    },
+    {
+     "s": 10,
+     "film": "fl_wdesch",
+     "from": 107,
+     "to": 110.5
+    },
+    {
+     "s": 10,
+     "film": "fl_wdesch",
+     "from": 138,
+     "to": 141.5
+    },
+    {
+     "s": 11,
+     "file": "Ritratto del Conte Galeazzo Ciano.jpg",
+     "zoom": 1.7,
+     "x": 0.6,
+     "y": 0.2
+    },
+    {
+     "s": 12,
+     "file": "Galeazzo Ciano Diaries 1947 Title.jpg",
+     "zoom": 1.0
+    },
+    {
+     "s": 12,
+     "file": "Signing ceremony for the Axis Powers Tripartite Pact.jpg",
+     "zoom": 1.1
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "quote": {
+      "text": "I am sad, very sad. The adventure begins. May God help Italy!",
+      "name": "GALEAZZO CIANO",
+      "role": "DIARY, JUNE 1940"
+     },
+     "shots": [
+      {
+       "dur": 3,
+       "film": "fl_exec",
+       "from": 23.2,
+       "to": 26.2
+      },
+      {
+       "dur": 3,
+       "film": "fl_exec",
+       "from": 26.3,
+       "to": 29.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Communist",
+   "mode": "people",
+   "stamp": [
+    "PARIS"
+   ],
+   "sentences": [
+    "But near Paris, one of Hitler's most loyal friends in France used to be a communist.",
+    "Jacques Doriot was the mayor of Saint-Denis, and one of the major leaders of his party.",
+    "In 1934, the party threw him out, and he wanted revenge.",
+    "Two years later, he founded a party of his own, on the model of Italy and Germany.",
+    "In the war, he put on a German uniform, and fought on the Eastern Front as a lieutenant.",
+    "When France is free again, Doriot follows the men of the old Vichy regime to Germany.",
+    "He starts his own radio station, and dreams of being the leader of all the French there.",
+    "On 22 February 1945, he is on the road to meet them, in a car.",
+    "Allied fighter planes see it, and open fire.",
+    "Jacques Doriot is dead, at the age of forty-six."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Le fasciste français Jacques Doriot descendant les Champs-Elysées, à Paris, lors d’une manifestation du Parti populaire français, août 1943.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "s": 2,
+     "file": "Doriot, député de la Seine - btv1b90557709 Trim.jpg",
+     "reveal": [
+      0.7,
+      0.33
+     ],
+     "name": "JACQUES DORIOT",
+     "role": "LEADER OF THE FRENCH POPULAR PARTY"
+    },
+    {
+     "s": 3,
+     "file": "Duclos, Cachin, Barbé, Doriot, Alloyer, Thorez.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 4,
+     "file": "Jacques Doriot 1936.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "file": "1er Congrès du Parti populaire français - discours de M. Doriot - btv1b90453371.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "Jacques Doriot in German uniform.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Jacques Doriot na froncie w Normandii. (2-364).jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 7,
+     "file": "Jacques Doriot 1936.jpg",
+     "zoom": 1.4,
+     "x": 0.55,
+     "y": 0.5
+    },
+    {
+     "s": 8,
+     "film": "fl_fdr43",
+     "from": 438.5,
+     "to": 442.5
+    },
+    {
+     "s": 9,
+     "film": "fl_fdr43",
+     "from": 444,
+     "to": 447
+    },
+    {
+     "s": 9,
+     "film": "fl_fdr43",
+     "from": 469.8,
+     "to": 472.8
+    },
+    {
+     "s": 10,
+     "file": "Doriot, député de la Seine - btv1b90557709 Trim.jpg",
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.25
+    }
+   ],
+   "beats": [
+    {
+     "after": 5,
+     "shots": [
+      {
+       "dur": 3.5,
+       "file": "Jacques Doriot na froncie w Normandii. (2-364).jpg"
+      },
+      {
+       "dur": 3,
+       "film": "ng_dietl",
+       "from": 202.3,
+       "to": 205.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Truck Number 34",
+   "mode": "action",
+   "stamp": [
+    "LAKE COMO"
+   ],
+   "sentences": [
+    "But in April 1945, on the shore of Lake Como, Mussolini himself is on the run.",
+    "German paratroopers had freed him from a hotel in the mountains, and Hitler had made him the head of a puppet state.",
+    "Now that state is finished, and he leaves Milan, in the direction of the Swiss border.",
+    "On 27 April, near the village of Dongo, partisans stop his column.",
+    "The German soldiers may go on, but they must hand over the Italians.",
+    "So Mussolini puts on a German overcoat and a helmet, and hides in the back of truck number thirty-four, under a blanket.",
+    "A partisan finds him there, under a bench.",
+    "That evening, he asks his guards to send his regards to a lady in the convoy.",
+    "She is Clara Petacci, his mistress, and she asks to join him.",
+    "The next afternoon, both of them are shot by the wall of a villa.",
+    "By the official version, the man with the gun is a communist who calls himself Colonel Valerio.",
+    "Their bodies are taken to a square in Milan, where fifteen partisans had been shot the year before.",
+    "Hitler learns of it on 29 April, and the next day, he kills himself in Berlin."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Benito Mussolini a Milano il 25 aprile 1945.jpg",
+     "zoom": 1.1,
+     "x": 0.55,
+     "y": 0.35
+    },
+    {
+     "s": 2,
+     "film": "pp_italy",
+     "from": 1230,
+     "to": 1234
+    },
+    {
+     "s": 2,
+     "film": "pp_italy",
+     "from": 1250.7,
+     "to": 1254.3,
+     "name": "BENITO MUSSOLINI",
+     "role": "SEPTEMBER 1943"
+    },
+    {
+     "s": 2,
+     "film": "pp_italy",
+     "from": 1370,
+     "to": 1373.5
+    },
+    {
+     "s": 3,
+     "file": "Brigata Nera alpina 1945.jpg",
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.3
+    },
+    {
+     "s": 4,
+     "film": "pp_italy",
+     "from": 1015,
+     "to": 1018.5
+    },
+    {
+     "s": 5,
+     "film": "pp_italy",
+     "from": 1035,
+     "to": 1038.5
+    },
+    {
+     "s": 6,
+     "file": "Benito Mussolini 1944 (cropped).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3,
+     "note": "TRUCK NO. 34"
+    },
+    {
+     "s": 6,
+     "film": "pp_italy",
+     "from": 920,
+     "to": 923.5
+    },
+    {
+     "s": 7,
+     "film": "pp_italy",
+     "from": 1290,
+     "to": 1293.5
+    },
+    {
+     "s": 8,
+     "film": "pp_italy",
+     "from": 1200,
+     "to": 1203.5
+    },
+    {
+     "s": 9,
+     "film": "pp_italy",
+     "from": 1280,
+     "to": 1283.5
+    },
+    {
+     "s": 10,
+     "file": "Benito Mussolini wśród swoich żołnierzy na froncie Adriatyckim (2-2090).jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.6
+    },
+    {
+     "s": 10,
+     "film": "fl_milan",
+     "from": 68,
+     "to": 72
+    },
+    {
+     "s": 11,
+     "film": "fl_milan",
+     "from": 32,
+     "to": 36
+    },
+    {
+     "s": 12,
+     "film": "fl_milan",
+     "from": 275,
+     "to": 279
+    },
+    {
+     "s": 12,
+     "film": "fl_milan",
+     "from": 266,
+     "to": 269.5
+    },
+    {
+     "s": 13,
+     "film": "pp_italy",
+     "from": 1375,
+     "to": 1378
+    },
+    {
+     "s": 13,
+     "film": "pp_italy",
+     "from": 1470,
+     "to": 1473
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "quote": {
+      "text": "His face was like wax and his stare glassy, but somehow blind.",
+      "name": "URBANO LAZZARO",
+      "role": "THE PARTISAN WHO ARRESTED HIM"
+     },
+     "shots": [
+      {
+       "dur": 4.5,
+       "file": "Benito Mussolini 1944 (cropped).jpg"
+      }
+     ]
+    },
+    {
+     "after": 12,
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "fl_milan",
+       "from": 293,
+       "to": 296.5
+      },
+      {
+       "dur": 3,
+       "film": "fl_milan",
+       "from": 356,
+       "to": 359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Morning Run",
+   "mode": "people",
+   "stamp": [
+    "MILAN"
+   ],
+   "sentences": [
+    "But in Milan, on the morning of 29 April, a famous fascist goes out for a run.",
+    "Achille Starace was the secretary of the Fascist Party for eight years.",
+    "He loved sport, and once he even jumped through a ring of fire, to show how fit a fascist should be.",
+    "Now he has no power left: his own old comrades had put him in a camp, and let him go again.",
+    "On the street, partisans recognise him.",
+    "They take him to the square, and show him the body of Mussolini.",
+    "Starace salutes it, and then he is shot.",
+    "The day before, Roberto Farinacci dies, the man who urged Mussolini to join Hitler's war.",
+    "Partisans stop his car, and in it, they find twelve suitcases, full of money and jewels.",
+    "He asks to be taken to Cremona: the people there, he says, will tell you that I did good.",
+    "Like Ciano, he turns around at the last second, to face the guns."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "fl_milan",
+     "from": 347,
+     "to": 351
+    },
+    {
+     "s": 2,
+     "file": "Achille Starace.jpg",
+     "reveal": [
+      0.7,
+      0.36
+     ],
+     "name": "ACHILLE STARACE",
+     "role": "SECRETARY OF THE FASCIST PARTY"
+    },
+    {
+     "s": 3,
+     "file": "Starace e Mussolini Pd-italy.jpg",
+     "zoom": 1.15,
+     "x": 0.6,
+     "y": 0.15
+    },
+    {
+     "s": 3,
+     "film": "fl_exec",
+     "from": 17,
+     "to": 19.8
+    },
+    {
+     "s": 4,
+     "file": "Achille Starace in Africa Orientale.jpg",
+     "zoom": 1.15,
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "s": 5,
+     "film": "fl_milan",
+     "from": 284,
+     "to": 288
+    },
+    {
+     "s": 6,
+     "film": "fl_milan",
+     "from": 257,
+     "to": 261
+    },
+    {
+     "s": 7,
+     "file": "Achille Starace.jpg",
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 8,
+     "file": "Roberto Farinacci 1940.jpg",
+     "reveal": [
+      0.75,
+      0.36
+     ],
+     "name": "ROBERTO FARINACCI",
+     "role": "FASCIST PARTY BOSS"
+    },
+    {
+     "s": 9,
+     "film": "fl_milan",
+     "from": 239,
+     "to": 243
+    },
+    {
+     "s": 9,
+     "film": "fl_milan",
+     "from": 212,
+     "to": 216
+    },
+    {
+     "s": 10,
+     "file": "Roberto Farinacci 1925.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 11,
+     "film": "fl_milan",
+     "from": 41,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "title": "Cell Number Twelve",
+   "mode": "people",
+   "stamp": [
+    "OSLO"
+   ],
+   "sentences": [
+    "But in Oslo, in May 1945, a cell is waiting for a man whose name is already an insult.",
+    "Five years earlier, on the first day of the German invasion, Vidkun Quisling walked into a radio studio, and declared himself prime minister.",
+    "The king refused: he would rather give up his throne.",
+    "So the Germans pushed Quisling aside, and only in 1942 did they let him lead a government.",
+    "With the help of his police, the Jews of Norway were arrested, and deported to Auschwitz.",
+    "On 9 May, he gives himself up, and moves into cell number twelve, with a tiny table and a bucket.",
+    "In court, he says that he always worked for a free Norway.",
+    "On 10 September, he is sentenced to death.",
+    "On 24 October, at twenty to three in the morning, he stands in front of a firing squad.",
+    "For decades, there is no name on his grave.",
+    "But in the dictionary, a quisling is still a traitor."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "fl_quis",
+     "from": 306,
+     "to": 310
+    },
+    {
+     "s": 2,
+     "film": "fl_quis",
+     "from": 64,
+     "to": 68.5,
+     "name": "VIDKUN QUISLING",
+     "role": "LEADER OF NATIONAL UNION"
+    },
+    {
+     "s": 2,
+     "file": "8. Parteitag. (8616649856).jpg",
+     "zoom": 1.15,
+     "x": 0.35,
+     "y": 0.35
+    },
+    {
+     "s": 3,
+     "film": "fl_oslo",
+     "from": 62,
+     "to": 66
+    },
+    {
+     "s": 4,
+     "file": "8. Parteitag – Hirdaufmarsch på Karl Johan. (8615545309).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "8. Parteitag – Gefallenenehrung (8615545057).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "film": "fl_quis",
+     "from": 17,
+     "to": 21
+    },
+    {
+     "s": 6,
+     "film": "fl_quis",
+     "from": 24,
+     "to": 28
+    },
+    {
+     "s": 7,
+     "film": "fl_quis",
+     "from": 76,
+     "to": 80.5
+    },
+    {
+     "s": 8,
+     "film": "fl_quis",
+     "from": 45,
+     "to": 49
+    },
+    {
+     "s": 8,
+     "film": "fl_quis",
+     "from": 38,
+     "to": 41
+    },
+    {
+     "s": 9,
+     "film": "fl_quis",
+     "from": 314,
+     "to": 318.5
+    },
+    {
+     "s": 10,
+     "film": "fl_quis",
+     "from": 82,
+     "to": 85.5
+    },
+    {
+     "s": 11,
+     "film": "fl_oslo",
+     "from": 74,
+     "to": 78
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "quote": {
+      "text": "I'm convicted unfairly and I die innocent.",
+      "name": "VIDKUN QUISLING",
+      "role": "HIS LAST WORDS"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "film": "fl_quis",
+       "from": 54,
+       "to": 58
+      }
+     ]
+    },
+    {
+     "after": 5,
+     "shots": [
+      {
+       "dur": 3,
+       "film": "fl_oslo",
+       "from": 50.5,
+       "to": 53.5
+      },
+      {
+       "dur": 3,
+       "film": "fl_oslo",
+       "from": 43,
+       "to": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Papers Came Late",
+   "mode": "people",
+   "stamp": [
+    "BUDAPEST"
+   ],
+   "sentences": [
+    "But in Budapest, in February 1946, a man on trial still wants to be called the Leader of the Nation.",
+    "Ferenc Szálasi was the head of the Arrow Cross, and in October 1944, the Germans put him in power.",
+    "The Red Army was already deep inside Hungary, and his rule lasted only 163 days.",
+    "It was enough: his militia murdered thousands of Jews, many of them on the banks of the Danube.",
+    "He himself left the capital before the siege.",
+    "On 1 May 1945, in Munich, he told his ministers that the war would still be won.",
+    "Five days later, American troops caught him in Austria.",
+    "In court, he talks about secret coded messages in the speeches of world leaders.",
+    "On 12 March 1946, he is hanged, with three of his men.",
+    "And three days after that, the president of Hungary approves the sentence."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Szálasi trial 1945.jpg",
+     "zoom": 1.1,
+     "x": 0.4,
+     "y": 0.3
+    },
+    {
+     "s": 2,
+     "file": "Ferenc Szálasi.jpg",
+     "reveal": [
+      0.7,
+      0.3
+     ],
+     "name": "FERENC SZÁLASI",
+     "role": "LEADER OF THE ARROW CROSS"
+    },
+    {
+     "s": 3,
+     "file": "Bundesarchiv Bild 101I-680-8283A-12A, Budapest, marschierende Pfeilkreuzler und Panzer VI.jpg",
+     "zoom": 1.05,
+     "note": "163 DAYS"
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 101I-680-8283A-13A, Budapest, marschierende Pfeilkreuzler.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "Bundesarchiv Bild 101I-680-8284A-37A, Budapest, Ferenc Szálasi.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 6,
+     "file": "Arrow Cross Party.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 7,
+     "film": "fl_milan",
+     "from": 311,
+     "to": 315
+    },
+    {
+     "s": 8,
+     "file": "Szálasi trial.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 9,
+     "file": "Szálasi 1941.jpg",
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.3
+    },
+    {
+     "s": 10,
+     "file": "Szálasi trial 1945.jpg",
+     "zoom": 1.6,
+     "x": 0.42,
+     "y": 0.3
+    }
+   ],
+   "beats": [
+    {
+     "after": 4,
+     "shots": [
+      {
+       "dur": 3.5,
+       "file": "Szálasi graffiti.jpg"
+      },
+      {
+       "dur": 3,
+       "file": "Bundesarchiv Bild 101I-680-8283A-12A, Budapest, marschierende Pfeilkreuzler und Panzer VI.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exactly One Year",
+   "mode": "people",
+   "stamp": [
+    "THE HAGUE"
+   ],
+   "sentences": [
+    "But in The Hague, another man has a great title, and almost no power.",
+    "Anton Mussert led the Dutch Nazi party, and in 1942, Hitler named him the Leader of the Dutch People.",
+    "A few months later, Hitler also told him that he would never govern the country.",
+    "In the last winter of the war, eighteen thousand people died of hunger.",
+    "Mussert said nothing, because he was afraid to lose the little power that he had.",
+    "On 7 May 1945, he is arrested in the office of his party.",
+    "His trial takes two days, and he is sentenced to death.",
+    "He asks Queen Wilhelmina for mercy.",
+    "She refuses.",
+    "On 7 May 1946, exactly one year after his arrest, he is shot, in the place where the Germans had killed hundreds of Dutch citizens."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Inspectie door Anton Mussert NSB (serietitel), NG-2007-35-106.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "s": 2,
+     "file": "Anton Mussert, Bestanddeelnr 900-2931.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45,
+     "name": "ANTON MUSSERT",
+     "role": "LEADER OF THE DUTCH NAZIS"
+    },
+    {
+     "s": 3,
+     "file": "KesslerMussert1940.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "file": "Hagespraak der Bevrijding - Anton Mussert.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "Jeugdstorm begroet Mussert Jeugdstorm (serietitel), NG-2007-35-57.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "file": "Anton Mussert in zijn cel, Bestanddeelnr 900-2940.jpg",
+     "zoom": 1.1,
+     "x": 0.4,
+     "y": 0.4
+    },
+    {
+     "s": 7,
+     "file": "Anton Mussert in zijn cel, Bestanddeelnr 900-2940.jpg",
+     "zoom": 1.7,
+     "x": 0.45,
+     "y": 0.35
+    },
+    {
+     "s": 8,
+     "file": "Anton Mussert (1945).jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.3
+    },
+    {
+     "s": 9,
+     "file": "Anton Mussert, Bestanddeelnr 900-2931.jpg",
+     "zoom": 1.7,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 10,
+     "file": "Anton Mussert, Bestanddeelnr 900-2934.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "s": 10,
+     "file": "Anton Mussert, Bestanddeelnr 900-2933.jpg",
+     "zoom": 1.2,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "title": "The Raised Hat",
+   "mode": "people",
+   "stamp": [
+    "BUCHAREST"
+   ],
+   "sentences": [
+    "But in Bucharest, on 23 August 1944, the king asks his dictator to come to the palace.",
+    "Marshal Ion Antonescu was a soldier, and at first, he ruled together with the fascists of the Iron Guard.",
+    "Then they rebelled, and he crushed them: their leader, Horia Sima, escaped, and died in exile in 1993.",
+    "Antonescu went to war beside Hitler, and under his rule, at least 280,000 Jews were killed.",
+    "Now King Michael wants to leave the war, and the marshal says no.",
+    "The guards arrest him at once.",
+    "Two days later, Romania declares war on Germany.",
+    "Antonescu is taken to Moscow, first to a mansion, and then to the Lubyanka prison.",
+    "At his trial in Bucharest, an old political enemy walks up to him, and shakes his hand.",
+    "On 1 June 1946, he refuses a blindfold.",
+    "When the order is given, he raises his hat."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "HoriaSimaIonAntonescuMiguelDeRumaniaPactoTripartito.jpeg",
+     "zoom": 1.05
+    },
+    {
+     "s": 2,
+     "file": "Bukarest- 1. Staatsjugendtag, Marschall Antonescu auf Tribüne, seitlich, nahe - LABW - Staatsarchiv Freiburg W 134 Nr. 032261.jpeg",
+     "zoom": 1.1,
+     "x": 0.55,
+     "y": 0.4,
+     "name": "ION ANTONESCU",
+     "role": "DICTATOR OF ROMANIA"
+    },
+    {
+     "s": 3,
+     "file": "AntonescuYHoriaSimaOctubre1940.jpeg",
+     "zoom": 1.6,
+     "x": 0.8,
+     "y": 0.7,
+     "name": "HORIA SIMA",
+     "role": "LEADER OF THE IRON GUARD"
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-B03212, München, Staatsbesuch Ion Antonescu bei Hitler.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.55
+    },
+    {
+     "s": 4,
+     "file": "Bundesarchiv Bild 183-B23201, Joachim von Ribbentrop und Ion Antonescu.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 5,
+     "file": "HoriaSimaIonAntonescuMiguelDeRumaniaPactoTripartito.jpeg",
+     "zoom": 1.4,
+     "x": 0.6,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "file": "Chisinau- Marschall Antonescu und Prof. Mihai Antonescu - LABW - Staatsarchiv Freiburg W 134 Nr. 032582.jpeg",
+     "zoom": 1.1,
+     "x": 0.35,
+     "y": 0.5
+    },
+    {
+     "s": 7,
+     "file": "Bukarest- 1. Staatsjugendtag, Marschall Antonescu steigt aus Auto - LABW - Staatsarchiv Freiburg W 134 Nr. 032259.jpeg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "file": "Chisinau- Marschall Antonescu kommt aus Kathedrale - LABW - Staatsarchiv Freiburg W 134 Nr. 032577.jpeg",
+     "zoom": 1.1
+    },
+    {
+     "s": 9,
+     "file": "Bundesarchiv Bild 183-B23201, Joachim von Ribbentrop und Ion Antonescu.jpg",
+     "zoom": 1.4,
+     "x": 0.75,
+     "y": 0.4
+    },
+    {
+     "s": 10,
+     "file": "Chisinau- Marschall Antonescu und Prof. Mihai Antonescu - LABW - Staatsarchiv Freiburg W 134 Nr. 032582.jpeg",
+     "zoom": 1.6,
+     "x": 0.3,
+     "y": 0.5
+    },
+    {
+     "s": 11,
+     "file": "Bukarest- 1. Staatsjugendtag, Marschall Antonescu auf Tribüne, seitlich, nahe - LABW - Staatsarchiv Freiburg W 134 Nr. 032261.jpeg",
+     "zoom": 1.5,
+     "x": 0.6,
+     "y": 0.4
+    }
+   ],
+   "beats": [
+    {
+     "after": 9,
+     "quote": {
+      "text": "Political adversaries, not cannibals.",
+      "name": "IULIU MANIU",
+      "role": "WITNESS AT THE TRIAL, 1946"
+     },
+     "shots": [
+      {
+       "dur": 4,
+       "file": "Bundesarchiv Bild 183-B03212, München, Staatsbesuch Ion Antonescu bei Hitler.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The President Was a Priest",
+   "mode": "people",
+   "stamp": [
+    "BRATISLAVA"
+   ],
+   "sentences": [
+    "But in Bratislava, in April 1947, the man who waits for the hangman is a Catholic priest.",
+    "Jozef Tiso was the president of Slovakia, a client state of Nazi Germany.",
+    "His government sent its Jews to the German camps, and more than two thirds of them were murdered.",
+    "When the Red Army came, he fled to a monastery in Bavaria.",
+    "The Americans arrested him, and sent him back.",
+    "Even his prosecutor recommends mercy.",
+    "But the president, Edvard Beneš, does not give it.",
+    "On 18 April, Tiso goes to the gallows in his priest's clothes, with a metal cross in his hand.",
+    "He is buried in secret, so that his grave cannot become a shrine.",
+    "In 2008, a DNA test proves that the bones are his, and they are buried again, in a cathedral."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Prinses Margriet Josef Tiso, Bestanddeelnr 901-9672.jpg",
+     "zoom": 1.1,
+     "x": 0.35,
+     "y": 0.65
+    },
+    {
+     "s": 2,
+     "file": "Bundesarchiv Bild 146-2010-0049, Josef Tiso.jpg",
+     "reveal": [
+      0.75,
+      0.44
+     ],
+     "name": "JOZEF TISO",
+     "role": "PRESIDENT OF SLOVAKIA"
+    },
+    {
+     "s": 3,
+     "file": "Jozef Tiso (Berlin).jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 3,
+     "file": "Jozef Tiso with Hitler in Salzburg, 1940.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 4,
+     "film": "fl_wdesch",
+     "from": 162,
+     "to": 166
+    },
+    {
+     "s": 5,
+     "file": "Jozef Tiso decorates German soldiers.jpg",
+     "zoom": 1.1,
+     "x": 0.3,
+     "y": 0.4
+    },
+    {
+     "s": 6,
+     "film": "fl_wdesch",
+     "from": 191,
+     "to": 194
+    },
+    {
+     "s": 7,
+     "film": "fl_wdesch",
+     "from": 184.5,
+     "to": 188.5
+    },
+    {
+     "s": 8,
+     "file": "Jozef Tiso celebrating a catholic mass.jpg",
+     "zoom": 1.1,
+     "x": 0.6,
+     "y": 0.3
+    },
+    {
+     "s": 9,
+     "file": "Prinses Margriet Josef Tiso, Bestanddeelnr 901-9672.jpg",
+     "zoom": 1.5,
+     "x": 0.3,
+     "y": 0.7
+    },
+    {
+     "s": 10,
+     "film": "fl_wdesch",
+     "from": 171,
+     "to": 175
+    },
+    {
+     "s": 10,
+     "file": "Bundesarchiv Bild 146-2010-0049, Josef Tiso.jpg",
+     "zoom": 1.4,
+     "x": 0.5,
+     "y": 0.25
+    }
+   ],
+   "beats": [
+    {
+     "after": 3,
+     "shots": [
+      {
+       "dur": 3.5,
+       "film": "fl_wdesch",
+       "from": 179,
+       "to": 182.5
+      },
+      {
+       "dur": 3,
+       "film": "fl_wdesch",
+       "from": 195.2,
+       "to": 198.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Man on the Bus",
+   "mode": "people",
+   "stamp": [
+    "ROME",
+    "1946"
+   ],
+   "sentences": [
+    "But in Rome, in 1946, another priest, with a passport from Peru, is no priest at all.",
+    "He is Ante Pavelić, the dictator of Croatia.",
+    "In one of his camps, Jasenovac, at least eighty thousand people died.",
+    "Yugoslavia wants him, but he hides in houses that belong to the Vatican, and then he escapes to Argentina.",
+    "There, he owns a building company, and works for President Perón as a security adviser.",
+    "On 10 April 1957, he gets off a bus near his home, in a suburb of Buenos Aires.",
+    "It is the anniversary of the state that he founded.",
+    "Someone shoots him in the back.",
+    "In the hospital, they find out who he really is.",
+    "With a bullet in his spine, he runs again, to Chile, and then to Spain.",
+    "He dies in Madrid, in December 1959, of the wounds from that day."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "film": "fl_romebomb",
+     "from": 361,
+     "to": 364.5
+    },
+    {
+     "s": 1,
+     "film": "fl_romebomb",
+     "from": 448,
+     "to": 451.5
+    },
+    {
+     "s": 2,
+     "file": "Ante Pavelić StAF W 134 Nr. 026020 Bild 1 (5-92156-1).jpg",
+     "reveal": [
+      0.75,
+      0.43
+     ],
+     "name": "ANTE PAVELIĆ",
+     "role": "DICTATOR OF CROATIA"
+    },
+    {
+     "s": 3,
+     "file": "Ante Pavelic Parlament.jpg",
+     "zoom": 1.1,
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "s": 3,
+     "film": "fl_w562",
+     "from": 108,
+     "to": 112
+    },
+    {
+     "s": 4,
+     "film": "fl_romebomb",
+     "from": 426,
+     "to": 430
+    },
+    {
+     "s": 4,
+     "film": "fl_romebomb",
+     "from": 341,
+     "to": 344.5
+    },
+    {
+     "s": 5,
+     "file": "Ante Pavelić signs a law.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "film": "fl_w562",
+     "from": 113,
+     "to": 116.5
+    },
+    {
+     "s": 7,
+     "file": "Adolf Hitler meets Ante Pavelić.1941.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 8,
+     "file": "Ante Pavelić StAF W 134 Nr. 026020 Bild 1 (5-92156-1).jpg",
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.25
+    },
+    {
+     "s": 9,
+     "file": "Ante Pavelić in hospital.jpg",
+     "reveal": [
+      0.6,
+      0.25
+     ],
+     "name": "ANTE PAVELIĆ",
+     "role": "BUENOS AIRES, 1957"
+    },
+    {
+     "s": 10,
+     "film": "fl_w562",
+     "from": 118,
+     "to": 122
+    },
+    {
+     "s": 11,
+     "file": "Ante Pavelić in hospital.jpg",
+     "zoom": 1.5,
+     "x": 0.5,
+     "y": 0.12
+    }
+   ],
+   "beats": [
+    {
+     "after": 8,
+     "shots": [
+      {
+       "dur": 3,
+       "file": "Ante Pavelic Parlament.jpg"
+      },
+      {
+       "dur": 3.5,
+       "file": "Ante Pavelić signs a law.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Plane on the Beach",
+   "mode": "people",
+   "stamp": [
+    "8 MAY",
+    "1945"
+   ],
+   "sentences": [
+    "But on 8 May 1945, the last day of the war in Europe, a German bomber crashes on a beach in Spain.",
+    "On board is Léon Degrelle, the leader of the Belgian fascists, and an officer of the Waffen-SS.",
+    "He has come all the way from Norway, and he has a broken leg.",
+    "Belgium has already sentenced him to death.",
+    "But Spain does not want to give him back, and one night in 1946, he disappears from the hospital.",
+    "The government says that he has left the country.",
+    "In fact, it helps him to hide.",
+    "In 1954, a Spanish woman adopts him, and he gets Spanish citizenship, and a new name.",
+    "He makes his money with a company that helps to build American air bases.",
+    "In 1969, at his daughter's wedding, he wears his SS uniform.",
+    "But he denies the Holocaust, and a survivor of Auschwitz, Violeta Friedman, takes him to court.",
+    "In 1991, the Supreme Court of Spain decides, and she wins.",
+    "Degrelle dies in Málaga in 1994, at the age of eighty-seven.",
+    "Belgium does not let even his remains come home.",
+    "Most of these men died in front of a wall, or under a rope.",
+    "The last of them had almost fifty years more than his victims."
+   ],
+   "shots": [
+    {
+     "s": 1,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (1 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 1,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (2 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.1
+    },
+    {
+     "s": 2,
+     "file": "Léon Degrelle portrait.jpg",
+     "reveal": [
+      0.65,
+      0.28
+     ],
+     "name": "LÉON DEGRELLE",
+     "role": "LEADER OF THE BELGIAN FASCISTS"
+    },
+    {
+     "s": 3,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (4 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.2,
+     "x": 0.55,
+     "y": 0.5
+    },
+    {
+     "s": 4,
+     "film": "ng_dietl",
+     "from": 189.5,
+     "to": 193.0
+    },
+    {
+     "s": 5,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (5 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.05
+    },
+    {
+     "s": 6,
+     "film": "ng_dietl",
+     "from": 216,
+     "to": 219.5
+    },
+    {
+     "s": 7,
+     "file": "Léon Degrelle portrait.jpg",
+     "zoom": 1.35,
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "s": 8,
+     "file": "Léon Degrelle à Charleroi - 01.jpg",
+     "zoom": 1.1,
+     "x": 0.4,
+     "y": 0.5
+    },
+    {
+     "s": 9,
+     "film": "fl_fdr43",
+     "from": 369,
+     "to": 373
+    },
+    {
+     "s": 10,
+     "file": "Léon Degrelle à Charleroi - 02.jpg",
+     "zoom": 1.15,
+     "x": 0.35,
+     "y": 0.45
+    },
+    {
+     "s": 11,
+     "film": "ng_dietl",
+     "from": 192.5,
+     "to": 196.0
+    },
+    {
+     "s": 11,
+     "film": "ng_dietl",
+     "from": 225,
+     "to": 228.5
+    },
+    {
+     "s": 12,
+     "film": "ng_dietl",
+     "from": 204,
+     "to": 207
+    },
+    {
+     "s": 13,
+     "file": "Léon Degrelle à Charleroi - 01.jpg",
+     "zoom": 1.5,
+     "x": 0.4,
+     "y": 0.4
+    },
+    {
+     "s": 14,
+     "film": "ng_dietl",
+     "from": 177,
+     "to": 180.5
+    },
+    {
+     "s": 15,
+     "film": "fl_exec",
+     "from": 6,
+     "to": 9.5
+    },
+    {
+     "s": 15,
+     "film": "fl_quis",
+     "from": 78,
+     "to": 81.5
+    },
+    {
+     "s": 16,
+     "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (2 de 5) - Fondo Car-Kutxa Fototeka.jpg",
+     "zoom": 1.35,
+     "x": 0.4,
+     "y": 0.6
+    }
+   ],
+   "beats": [
+    {
+     "after": 7,
+     "shots": [
+      {
+       "dur": 3.5,
+       "file": "Aterrizaje en la playa de la Concha del bombardero modelo Heinkel 111, que venía directamente desde Noruega de Léon Degrelle, piloto belga y cabeza del partido nazi en Bélgica en la Segunda... (3 de 5) - Fondo Car-Kutxa Fototeka.jpg"
+      },
+      {
+       "dur": 3,
+       "film": "ng_dietl",
+       "from": 231,
+       "to": 234
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
