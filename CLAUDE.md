@@ -159,6 +159,12 @@ archive film + photos only, no AI pictures).
 - FAINT LOGOS (Dec 24): `python tools/logo_scan.py <story>` BEFORE a render, then LOOK at work/logos_*.jpg (green = our crop): the IA files
   'DWS-*.mp4' (newsreels 471, 506) carry a see-through channel logo at the top right and English subtitles: crop 504:284:4:60.
   After a render: `bash tools/review_sheets.sh <story>` = sheet, intro, teasers, blank pictures.
+- LESSONS (Dec 25): photos with one long name shared one cache file (commons_photo now adds a hash); plan_check says PLAN OK even
+  with 'period audio failed' in its output: read the lines above it (a stale download may sit in %TEMP%/ww2plan_<x>/work); two voice
+  engines do not fit this PC (8 GB card): VoiceStudio crashes next to chosen-format's Qwen or CrushThroughTime's TTS, so wait for
+  > 9 GB of free commit; a generic crowd / tank shot must not show a landmark of another city than the sentence's.
+- STAMP PICTURES (Dec 25): chapter `stamp_shot` = the picture under the chapter's stamp, chosen by hand (without it the chapter's first
+  film is taken: BUDAPEST stood on a US flag). A QUOTE's plate names the SPEAKER: its picture = the speaker, or no single face.
 - EVERY 15 DAYS the results are reviewed (docs/plan/performance.md, 'LAST REVIEW:' line): stats workflow ->
   `autopilot.py perf <dir>` -> formats and topics that win get more slots, losers fewer -> topics.md + schedule.md.
 - Why (Dec 24): 31 runs of the old task stopped at their first Bash command (no Auto permission mode: 49 min of waiting

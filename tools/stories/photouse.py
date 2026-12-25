@@ -10,6 +10,7 @@ for c in d["chapters"]:
         f = sh.get("file")
         if f and norm(f) != last: n[norm(f)] += 1
         last = norm(f) if f else None
+    if (c.get("stamp_shot") or {}).get("file"): n[norm(c["stamp_shot"]["file"])] += 1
     for b in c.get("beats") or []:
         for sh in b.get("shots", []):
             if sh.get("file"): n[norm(sh["file"])] += 1

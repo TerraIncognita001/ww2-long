@@ -510,6 +510,9 @@ def plan(d, segs, films, got):
         for s in c.get("shots") or []:                 # (King Tiger, Dec 24: filler + script = a 3rd showing)
             if got.get(str(s.get("file"))):
                 later.append((ci, int(s.get("s", 1)) - 1, str(got[str(s["file"])][0])))
+        st = c.get("stamp_shot") or {}
+        if got.get(str(st.get("file"))):
+            later.append((ci, -0.5, str(got[str(st["file"])][0])))
         for bt in c.get("beats") or []:
             for s in bt.get("shots") or []:
                 if got.get(str(s.get("file"))):
@@ -643,6 +646,7 @@ def portraits(d, shots):
     from PIL import Image
     done = {}
     tone = tuple(re.sub(r"[^A-Za-z0-9.-]", "_", f) for f in d.get("tone") or [])   # story `tone`: files DDColor
+    tone += tuple(hashlib.sha1(f.replace(" ", "_").encode()).hexdigest()[:10] + "_" for f in d.get("tone") or [] if len(f) > 110)  # long names
     for sh in shots:                                   # paints badly (Dönitz cyan/red, Nov 23): the warm grade
         if sh["kind"] != "photo" or not sh.get("name") or sh.get("card"):
             continue
@@ -680,6 +684,10 @@ def chapter_stamps(d):
 def stamp_picture(d, c, films, got):
     """The chapter's opening picture for its stamp: its first film, else its first map, else its 2nd photo (so the
     photo of sentence 1 does not show twice in a row)."""
+    if c.get("stamp_shot"):                            # chosen by hand (Dec 25: the first film put a US flag under
+        m = media(c["stamp_shot"], films, got)         # BUDAPEST and the Gran Sasso hotel under LAKE COMO)
+        if m:
+            return m
     ms = [m for m in (media(s, films, got) for s in c.get("shots") or [] if int(s.get("s", 0)) != 1) if m] or \
         [m for m in (media(s, films, got) for s in c.get("shots") or []) if m]   # not the picture of sentence 1
     for kind in ("film", "map"):

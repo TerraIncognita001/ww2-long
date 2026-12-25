@@ -166,6 +166,8 @@
   "Szálasi 1941.jpg",
   "Anton Mussert, Bestanddeelnr 900-2931.jpg",
   "Bukarest- 1. Staatsjugendtag, Marschall Antonescu auf Tribüne, seitlich, nahe - LABW - Staatsarchiv Freiburg W 134 Nr. 032261.jpeg",
+  "AntonescuYHoriaSimaOctubre1940.jpeg",
+  "Bundesarchiv Bild 183-2000-0518-507, Julius Maniu.jpg",
   "Bundesarchiv Bild 146-2010-0049, Josef Tiso.jpg",
   "Ante Pavelić StAF W 134 Nr. 026020 Bild 1 (5-92156-1).jpg",
   "Ante Pavelić in hospital.jpg",
@@ -176,6 +178,12 @@
   "Votazione odg Grandi.jpg"
  ],
  "trims": {
+  "AntonescuYHoriaSimaOctubre1940.jpeg": [
+   0.56,
+   0.42,
+   0.06,
+   0.1
+  ],
   "Général de Bono (Vianello) - btv1b53139640f.jpg": [
    0.13,
    0.05,
@@ -417,6 +425,12 @@
    "stamp": [
     "VERONA"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "film": "fl_wdesch",
+    "from": 107,
+    "to": 110.5
+   },
    "sentences": [
     "But in Verona, in January 1944, one of the men on trial for his life is Mussolini's own son-in-law.",
     "Count Galeazzo Ciano married the dictator's daughter, Edda, and in 1936, he became the foreign minister of Italy.",
@@ -568,6 +582,11 @@
    "stamp": [
     "PARIS"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "file": "Jacques Doriot in German uniform.jpg",
+    "zoom": 1.05
+   },
    "sentences": [
     "But near Paris, one of Hitler's most loyal friends in France used to be a communist.",
     "Jacques Doriot was the mayor of Saint-Denis, and one of the major leaders of his party.",
@@ -680,6 +699,12 @@
    "stamp": [
     "LAKE COMO"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "film": "pp_italy",
+    "from": 1015,
+    "to": 1018.5
+   },
    "sentences": [
     "But in April 1945, on the shore of Lake Como, Mussolini himself is on the run.",
     "German paratroopers had freed him from a hotel in the mountains, and Hitler had made him the head of a puppet state.",
@@ -829,7 +854,9 @@
      "shots": [
       {
        "dur": 4.5,
-       "file": "Benito Mussolini 1944 (cropped).jpg"
+       "film": "fl_milan",
+       "from": 161,
+       "to": 165.5
       }
      ]
     },
@@ -858,6 +885,12 @@
    "stamp": [
     "MILAN"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "film": "fl_milan",
+    "from": 322,
+    "to": 325.5
+   },
    "sentences": [
     "But in Milan, on the morning of 29 April, a famous fascist goes out for a run.",
     "Achille Starace was the secretary of the Fascist Party for eight years.",
@@ -970,6 +1003,12 @@
    "stamp": [
     "OSLO"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "film": "fl_quis",
+    "from": 314,
+    "to": 317.5
+   },
    "sentences": [
     "But in Oslo, in May 1945, a cell is waiting for a man whose name is already an insult.",
     "Five years earlier, on the first day of the German invasion, Vidkun Quisling walked into a radio studio, and declared himself prime minister.",
@@ -1112,6 +1151,11 @@
    "stamp": [
     "BUDAPEST"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "file": "Bundesarchiv Bild 101I-680-8283A-13A, Budapest, marschierende Pfeilkreuzler.jpg",
+    "zoom": 1.05
+   },
    "sentences": [
     "But in Budapest, in February 1946, a man on trial still wants to be called the Leader of the Nation.",
     "Ferenc Szálasi was the head of the Arrow Cross, and in October 1944, the Germans put him in power.",
@@ -1305,6 +1349,11 @@
    "stamp": [
     "BUCHAREST"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "file": "Bukarest- 1. Staatsjugendtag, Marschall Antonescu steigt aus Auto - LABW - Staatsarchiv Freiburg W 134 Nr. 032259.jpeg",
+    "zoom": 1.05
+   },
    "sentences": [
     "But in Bucharest, on 23 August 1944, the king asks his dictator to come to the palace.",
     "Marshal Ion Antonescu was a soldier, and at first, he ruled together with the fascists of the Iron Guard.",
@@ -1336,9 +1385,10 @@
     {
      "s": 3,
      "file": "AntonescuYHoriaSimaOctubre1940.jpeg",
-     "zoom": 1.6,
-     "x": 0.8,
-     "y": 0.7,
+     "reveal": [
+      0.7,
+      0.31
+     ],
      "name": "HORIA SIMA",
      "role": "LEADER OF THE IRON GUARD"
     },
@@ -1411,7 +1461,11 @@
      "shots": [
       {
        "dur": 4,
-       "file": "Bundesarchiv Bild 183-B03212, München, Staatsbesuch Ion Antonescu bei Hitler.jpg"
+       "file": "Bundesarchiv Bild 183-2000-0518-507, Julius Maniu.jpg",
+       "reveal": [
+        0.6,
+        0.32
+       ]
       }
      ]
     }
@@ -1543,6 +1597,12 @@
     "ROME",
     "1946"
    ],
+   "stamp_shot": {
+    "s": 0,
+    "film": "fl_romebomb",
+    "from": 426,
+    "to": 429.5
+   },
    "sentences": [
     "But in Rome, in 1946, another priest, with a passport from Peru, is no priest at all.",
     "He is Ante Pavelić, the dictator of Croatia.",

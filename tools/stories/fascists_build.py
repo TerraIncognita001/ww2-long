@@ -99,7 +99,8 @@ MSS_K = "KesslerMussert1940.jpg"
 MSS_J = "Jeugdstorm begroet Mussert Jeugdstorm (serietitel), NG-2007-35-57.jpg"
 ANT_M = B + "183-B03212, München, Staatsbesuch Ion Antonescu bei Hitler.jpg"
 ANT_R = B + "183-B23201, Joachim von Ribbentrop und Ion Antonescu.jpg"
-ANT_S = "AntonescuYHoriaSimaOctubre1940.jpeg"
+ANT_S = "AntonescuYHoriaSimaOctubre1940.jpeg"      # trimmed to Sima, on the right
+MANIU = "Bundesarchiv Bild 183-2000-0518-507, Julius Maniu.jpg"
 ANT = "Bukarest- 1. Staatsjugendtag, Marschall Antonescu auf Tribüne, seitlich, nahe - LABW - Staatsarchiv Freiburg W 134 Nr. 032261.jpeg"
 ANT_C = "Chisinau- Marschall Antonescu und Prof. Mihai Antonescu - LABW - Staatsarchiv Freiburg W 134 Nr. 032582.jpeg"
 ANT_A = "Bukarest- 1. Staatsjugendtag, Marschall Antonescu steigt aus Auto - LABW - Staatsarchiv Freiburg W 134 Nr. 032259.jpeg"
@@ -135,7 +136,7 @@ def pic(s, f, **k):
 
 def bshot(d, f, x):
     if str(f).lower().endswith((".jpg", ".jpeg", ".png")):
-        return {"dur": d, "file": f}
+        return {"dur": d, "file": f, **({"reveal": x} if x else {})}
     return {"dur": d, "film": f, "from": x, "to": round(x + d, 2)}
 
 
@@ -167,7 +168,7 @@ C = [
             pic(4, HE % 3, zoom=1.1), pic(5, CIA_M, zoom=1.15, x=0.85, y=0.3)],
   "beats": [voice(1, "crack", 0, FDR_LEN, FDR_SRC, (FDR_LEN, "fl_fdr43", FDR_AT))]},
 
- {"title": "The Son-in-Law", "mode": "people", "stamp": ["VERONA"], "sentences": [
+ {"title": "The Son-in-Law", "mode": "people", "stamp": ["VERONA"], "stamp_shot": film(0, "fl_wdesch", 107, 3.5), "sentences": [
   "But in Verona, in January 1944, one of the men on trial for his life is Mussolini's own son-in-law.",
   "Count Galeazzo Ciano married the dictator's daughter, Edda, and in 1936, he became the foreign minister of Italy.",
   "On the day when Mussolini went to war, he opened his diary.",
@@ -189,7 +190,7 @@ C = [
   "beats": [quote(3, "I am sad, very sad. The adventure begins. May God help Italy!", "GALEAZZO CIANO", "DIARY, JUNE 1940",
                   (3, "fl_exec", 23.2), (3, "fl_exec", 26.3))]},
 
- {"title": "The Communist", "mode": "people", "stamp": ["PARIS"], "sentences": [
+ {"title": "The Communist", "mode": "people", "stamp": ["PARIS"], "stamp_shot": pic(0, DOR_G, zoom=1.05), "sentences": [
   "But near Paris, one of Hitler's most loyal friends in France used to be a communist.",
   "Jacques Doriot was the mayor of Saint-Denis, and one of the major leaders of his party.",
   "In 1934, the party threw him out, and he wanted revenge.",
@@ -206,7 +207,7 @@ C = [
             film(9, "fl_fdr43", 469.8, 3), pic(10, DOR, zoom=1.35, x=0.5, y=0.25)],
   "beats": [silent(5, (3.5, DOR_N, 0, {}), (3, "ng_dietl", 202.3, {}))]},
 
- {"title": "Truck Number 34", "mode": "action", "stamp": ["LAKE COMO"], "sentences": [
+ {"title": "Truck Number 34", "mode": "action", "stamp": ["LAKE COMO"], "stamp_shot": film(0, "pp_italy", 1015, 3.5), "sentences": [
   "But in April 1945, on the shore of Lake Como, Mussolini himself is on the run.",
   "German paratroopers had freed him from a hotel in the mountains, and Hitler had made him the head of a puppet state.",
   "Now that state is finished, and he leaves Milan, in the direction of the Swiss border.",
@@ -227,10 +228,10 @@ C = [
             film(11, "fl_milan", 32, 4), film(12, "fl_milan", 275, 4), film(12, "fl_milan", 266, 3.5),
             film(13, "pp_italy", 1375, 3), film(13, "pp_italy", 1470, 3)],
   "beats": [quote(7, "His face was like wax and his stare glassy, but somehow blind.", "URBANO LAZZARO", "THE PARTISAN WHO ARRESTED HIM",
-                  (4.5, MUS_44, 0)),
+                  (4.5, "fl_milan", 161)),
             silent(12, (3.5, "fl_milan", 293, {}), (3, "fl_milan", 356, {}))]},
 
- {"title": "The Morning Run", "mode": "people", "stamp": ["MILAN"], "sentences": [
+ {"title": "The Morning Run", "mode": "people", "stamp": ["MILAN"], "stamp_shot": film(0, "fl_milan", 322, 3.5), "sentences": [
   "But in Milan, on the morning of 29 April, a famous fascist goes out for a run.",
   "Achille Starace was the secretary of the Fascist Party for eight years.",
   "He loved sport, and once he even jumped through a ring of fire, to show how fit a fascist should be.",
@@ -248,7 +249,7 @@ C = [
             pic(8, FAR, reveal=[0.75, 0.36], name="ROBERTO FARINACCI", role="FASCIST PARTY BOSS"), film(9, "fl_milan", 239, 4),
             film(9, "fl_milan", 212, 4), pic(10, FAR_25, zoom=1.1, x=0.5, y=0.3), film(11, "fl_milan", 41, 4)]},
 
- {"title": "Cell Number Twelve", "mode": "people", "stamp": ["OSLO"], "sentences": [
+ {"title": "Cell Number Twelve", "mode": "people", "stamp": ["OSLO"], "stamp_shot": film(0, "fl_quis", 314, 3.5), "sentences": [
   "But in Oslo, in May 1945, a cell is waiting for a man whose name is already an insult.",
   "Five years earlier, on the first day of the German invasion, Vidkun Quisling walked into a radio studio, and declared himself prime minister.",
   "The king refused: he would rather give up his throne.",
@@ -267,7 +268,7 @@ C = [
   "beats": [quote(9, "I'm convicted unfairly and I die innocent.", "VIDKUN QUISLING", "HIS LAST WORDS", (4, "fl_quis", 54)),
             silent(5, (3, "fl_oslo", 50.5, {}), (3, "fl_oslo", 43, {}))]},
 
- {"title": "The Papers Came Late", "mode": "people", "stamp": ["BUDAPEST"], "sentences": [
+ {"title": "The Papers Came Late", "mode": "people", "stamp": ["BUDAPEST"], "stamp_shot": pic(0, SZA_M, zoom=1.05), "sentences": [
   "But in Budapest, in February 1946, a man on trial still wants to be called the Leader of the Nation.",
   "Ferenc Szálasi was the head of the Arrow Cross, and in October 1944, the Germans put him in power.",
   "The Red Army was already deep inside Hungary, and his rule lasted only 163 days.",
@@ -299,7 +300,7 @@ C = [
             pic(7, MSS_C, zoom=1.7, x=0.45, y=0.35), pic(8, MSS_45, zoom=1.1, x=0.5, y=0.3), pic(9, MSS, zoom=1.7, x=0.5, y=0.45), pic(10, MSS_34, zoom=1.1, x=0.5, y=0.4),
             pic(10, MSS_33, zoom=1.2, x=0.5, y=0.4)]},
 
- {"title": "The Raised Hat", "mode": "people", "stamp": ["BUCHAREST"], "sentences": [
+ {"title": "The Raised Hat", "mode": "people", "stamp": ["BUCHAREST"], "stamp_shot": pic(0, ANT_A, zoom=1.05), "sentences": [
   "But in Bucharest, on 23 August 1944, the king asks his dictator to come to the palace.",
   "Marshal Ion Antonescu was a soldier, and at first, he ruled together with the fascists of the Iron Guard.",
   "Then they rebelled, and he crushed them: their leader, Horia Sima, escaped, and died in exile in 1993.",
@@ -312,10 +313,10 @@ C = [
   "On 1 June 1946, he refuses a blindfold.",
   "When the order is given, he raises his hat."],
   "shots": [pic(1, ANT_K, zoom=1.05), pic(2, ANT, zoom=1.1, x=0.55, y=0.4, name="ION ANTONESCU", role="DICTATOR OF ROMANIA"),
-            pic(3, ANT_S, zoom=1.6, x=0.8, y=0.7, name="HORIA SIMA", role="LEADER OF THE IRON GUARD"), pic(4, ANT_M, zoom=1.1, x=0.5, y=0.55),
+            pic(3, ANT_S, reveal=[0.7, 0.31], name="HORIA SIMA", role="LEADER OF THE IRON GUARD"), pic(4, ANT_M, zoom=1.1, x=0.5, y=0.55),
             pic(4, ANT_R, zoom=1.05), pic(5, ANT_K, zoom=1.4, x=0.6, y=0.4), pic(6, ANT_C, zoom=1.1, x=0.35, y=0.5), pic(7, ANT_A, zoom=1.05),
             pic(8, ANT_CH, zoom=1.1), pic(9, ANT_R, zoom=1.4, x=0.75, y=0.4), pic(10, ANT_C, zoom=1.6, x=0.3, y=0.5), pic(11, ANT, zoom=1.5, x=0.6, y=0.4)],
-  "beats": [quote(9, "Political adversaries, not cannibals.", "IULIU MANIU", "WITNESS AT THE TRIAL, 1946", (4, ANT_M, 0))]},
+  "beats": [quote(9, "Political adversaries, not cannibals.", "IULIU MANIU", "WITNESS AT THE TRIAL, 1946", (4, MANIU, [0.6, 0.32]))]},
 
  {"title": "The President Was a Priest", "mode": "people", "stamp": ["BRATISLAVA"], "sentences": [
   "But in Bratislava, in April 1947, the man who waits for the hangman is a Catholic priest.",
@@ -334,7 +335,7 @@ C = [
             film(10, "fl_wdesch", 171, 4), pic(10, TIS, zoom=1.4, x=0.5, y=0.25)],
   "beats": [silent(3, (3.5, "fl_wdesch", 179, {}), (3, "fl_wdesch", 195.2, {}))]},
 
- {"title": "The Man on the Bus", "mode": "people", "stamp": ["ROME", "1946"], "sentences": [
+ {"title": "The Man on the Bus", "mode": "people", "stamp": ["ROME", "1946"], "stamp_shot": film(0, "fl_romebomb", 426, 3.5), "sentences": [
   "But in Rome, in 1946, another priest, with a passport from Peru, is no priest at all.",
   "He is Ante Pavelić, the dictator of Croatia.",
   "In one of his camps, Jasenovac, at least eighty thousand people died.",
@@ -402,9 +403,9 @@ STORY = {
             "text": "The first crack in the Axis has come. The criminal, corrupt fascist regime in Italy is going to pieces.",
             "excerpt": "515.05-523.75 s of the newsreel's sound"}},
  "pre": [{"dur": 2.8, "film": "fl_exec", "from": 9.0, "to": 11.8, "stamp": ["25 JULY", "1943"], "sfx": "low_rumble"}],
- "tone": [MUS_40, MUS_44, CIA_M, BONO, STA, FAR, FAR_25, DOR, SZA, SZA_41, MSS, ANT, TIS, PAV, PAV_57, DEG],
+ "tone": [MUS_40, MUS_44, CIA_M, BONO, STA, FAR, FAR_25, DOR, SZA, SZA_41, MSS, ANT, ANT_S, MANIU, TIS, PAV, PAV_57, DEG],
  "whole": [CIA_D, VOTE],
- "trims": {BONO: [0.13, 0.05, 0.05, 0.06], MSS_I: [0.04, 0.05, 0.04, 0.07], MSS_J: [0.04, 0.05, 0.04, 0.07], TIS_T: [0.02, 0.02, 0.02, 0.08],
+ "trims": {ANT_S: [0.56, 0.42, 0.06, 0.1], BONO: [0.13, 0.05, 0.05, 0.06], MSS_I: [0.04, 0.05, 0.04, 0.07], MSS_J: [0.04, 0.05, 0.04, 0.07], TIS_T: [0.02, 0.02, 0.02, 0.08],
            GS_HOT: [0, 0, 0, 0.05], DOR_C: [0.02, 0.02, 0.02, 0.08], CIA: [0, 0, 0, 0.06]},
  "thumb": {"file": MUS_40},
  "cover": {"layout": "split", "file": MUS_40, "file2": DEG, "grade": "tone", "grade2": "tone", "x": 0.5, "y": 0.1, "x2": 0.5, "y2": 0.12,
