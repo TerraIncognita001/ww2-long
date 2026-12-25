@@ -1046,11 +1046,7 @@
    "words": 1521,
    "tts": "edge",
    "release": "2026-12-24T21:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-24T21:00:00Z",
-    "q": "Which leader's death surprised you most, and do you think Stalin died of natural causes?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "bdK6fs7aws8",
@@ -1118,11 +1114,7 @@
    "words": 1779,
    "tts": "edge",
    "release": "2026-12-25T02:00:00Z",
-   "thumb": "ok",
-   "comment_due": {
-    "at": "2026-12-25T02:00:00Z",
-    "q": "The secretary, the cook, the pilot, the telephone operator: who from Hitler's bunker got off too lightly?"
-   }
+   "thumb": "ok"
   },
   {
    "id": "uVI6QAhDd38",
@@ -1359,6 +1351,42 @@
    "title": "His Widow Took the Nuremberg Verdict to Court",
    "seconds": 12.9,
    "publish_at": "2026-12-29T00:00:00Z"
+  },
+  {
+   "id": "V8ym6leeP9E",
+   "date": "2026-12-25",
+   "format": "long",
+   "title": "How Every Major Fascist Leader Died",
+   "topic": "Benito Mussolini",
+   "seconds": 765.1,
+   "words": 1853,
+   "tts": "edge",
+   "release": "2026-12-29T02:00:00Z",
+   "thumb": "ok",
+   "comment_due": {
+    "at": "2026-12-29T02:00:00Z",
+    "q": "Which of these fascist leaders got away with the most: Pavelić, Degrelle or Sima?"
+   }
+  },
+  {
+   "id": "CHk1o9chf_o",
+   "date": "2026-12-25",
+   "format": "short",
+   "promo": true,
+   "long": "V8ym6leeP9E",
+   "title": "Mussolini Hid Under a Blanket in Truck Number 34",
+   "seconds": 11.4,
+   "publish_at": "2026-12-29T02:30:00Z"
+  },
+  {
+   "id": "W7Rrg_B2eE4",
+   "date": "2026-12-25",
+   "format": "short",
+   "promo": true,
+   "long": "V8ym6leeP9E",
+   "title": "The Fascist Leader Who Crashed on a Spanish Beach",
+   "seconds": 12.8,
+   "publish_at": "2026-12-29T05:00:00Z"
   }
  ],
  "metrics": {},
